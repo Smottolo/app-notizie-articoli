@@ -1,5 +1,37 @@
 [
  {
+  "id": "f-2026-12-21-217",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-21T19:19",
+  "titolo": "Instinct stringe un accordo con Amazon: consiglia prodotti, l'acquisto resta su Amazon",
+  "sommario": "L'agente AI Instinct potrà includere gli annunci Amazon nei suoi consigli, senza collegare l'account. Per pagare, però, l'utente passa all'app o al sito di Amazon.",
+  "paragrafi": [
+   "Instinct, un agente AI (un assistente basato sull'intelligenza artificiale), ha un accordo con Amazon che gli permette di includere gli annunci Amazon nei consigli sui prodotti. L'integrazione non richiede configurazione né il collegamento dell'account Amazon. L'accordo è stato annunciato lunedì 21 dicembre 2026.",
+   "L'agente non completa l'acquisto. Per il pagamento (il \"checkout\") l'utente passa ad Amazon, sull'app o sul sito. Amazon spiega di fornire un link per continuare la conversazione con Alexa for Shopping, il suo assistente per gli acquisti, sul proprio sito o sulla propria app.",
+   "L'esperienza usa lo Shopping Model Context Protocol (MCP) di Amazon e non richiede login. All'inizio è riservata agli utenti Instinct negli Stati Uniti, tramite iMessage e RCS (due servizi di messaggistica), su iOS e Android.",
+   "Amazon ha invece bloccato Muse di Meta dallo shopping sulla sua piattaforma.",
+   "I termini economici dell'accordo non sono stati resi noti. Amazon ha detto a The Aisle che i venditori che pagano per promuovere i prodotti possono far apparire gli annunci anche nell'esperienza su Instinct.",
+   "Noah Shinn, fondatore di Instinct, ha dichiarato in un comunicato: «Il nostro compito non è vendere più cose alle persone, ma aiutarle a trovare le cose giuste». Ed Banti, vicepresidente AI Commerce di Amazon, ha detto che Amazon è entusiasta che Alexa for Shopping e Instinct lavorino insieme per aiutare i clienti a trovare ciò che cercano.",
+   "**Cosa si dice**",
+   "Secondo The Verge (Jess Weatherbed), è un risultato importante per Instinct, un'azienda relativamente piccola in un mercato in crescita. The Verge scrive che Instinct sembra aver aggirato alcuni problemi di privacy e sicurezza sollevati da Amazon, perché non automatizza tutto l'acquisto. Per la testata è il primo assistente AI personale di terzi con un'integrazione di shopping su Amazon approvata.",
+   "Secondo TechCrunch (Sarah Perez), Amazon usa Instinct per generare contatti con potenziali clienti e accetta il commercio tramite agenti solo alle proprie condizioni. Questo, scrive TechCrunch, potrebbe spiegare perché non c'è ancora un accordo con Meta per Muse. La testata aggiunge che gli utenti rischiano di restare delusi dal dover passare a un altro agente per fare qualcosa sul sito."
+  ]
+ },
+ {
+  "id": "f-2026-12-21-209",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-21T19:19",
+  "titolo": "OpenAI annuncia Voyager, programma per accedere al modello GPT-Ada",
+  "sommario": "OpenAI ha presentato Voyager, un programma che dà ad aziende e istituti di ricerca accesso a modelli di intelligenza artificiale non ancora rilasciati. Il primo modello è GPT-Ada.",
+  "paragrafi": [
+   "OpenAI ha annunciato Voyager, un programma che dà ad aziende e istituti di ricerca l'accesso a modelli di intelligenza artificiale (IA) non ancora rilasciati. Lo riportano DDay.it e TechCrunch.",
+   "Il modello al centro del programma si chiama GPT-Ada, dal nome della matematica Ada Lovelace.",
+   "Tra i risultati citati c'è un test sull'efficienza del software sui chip, i processori che eseguono i calcoli dell'IA. Secondo OpenAI, con il software ottimizzato per i chip, a parità di traffico una spesa hardware di 100 milioni di dollari potrebbe scendere a 28 milioni di dollari nel caso più favorevole. Il test è stato fatto con i benchmark di SemiAnalysis. I benchmark sono prove standard che permettono di confrontare le prestazioni di sistemi diversi.",
+   "Noam Brown, ricercatore di OpenAI, ha scritto sui social di aver chiesto a GPT-Ada di costruire un bot di poker. Secondo Brown, il modello ha trovato un approccio che lui stesso aveva ritenuto un vicolo cieco.",
+   "Brown ha anche commentato le capacità del modello nella ricerca sull'IA. Secondo lui, oggi si trovano più o meno al punto in cui erano gli LLM in matematica all'inizio dell'anno, quando hanno iniziato a risolvere i problemi aperti di Erdős. Gli LLM sono i modelli linguistici, cioè i sistemi alla base dei chatbot come ChatGPT. Brown ritiene \"molto possibile, forse probabile\" che la ricerca sull'IA segua una traiettoria simile a quella della matematica."
+  ]
+ },
+ {
   "id": "f-2026-12-21-033",
   "sezione": "tecnologia",
   "uscito": "2026-12-21T12:01",
