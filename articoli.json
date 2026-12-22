@@ -1,5 +1,36 @@
 [
  {
+  "id": "f-2026-12-22-101",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-22T07:25",
+  "titolo": "Anthropic annuncia Claude Opus 5.6 e Sonnet 5.6, con nuove salvaguardie",
+  "sommario": "I due modelli sono stati annunciati il 21 dicembre 2026 a prezzi invariati. Portano un nuovo strumento per creare modelli 3D e limiti sull'aiuto alla ricerca sull'intelligenza artificiale.",
+  "paragrafi": [
+   "Il 21 dicembre 2026 Anthropic ha annunciato Claude Opus 5.6 e Claude Sonnet 5.6, due nuovi modelli della sua intelligenza artificiale. Arrivano circa tre mesi dopo le versioni 5.5 di settembre, a prezzi invariati, come confermato da Anthropic.",
+   "Tramite API, l'interfaccia per gli sviluppatori, Opus 5.6 costa 4 dollari per milione di token in input e 20 in output. I token sono le unità di testo che il modello legge e scrive. Sonnet 5.6 costa 2 dollari in input e 10 in output. Sonnet 5.6 diventa anche il modello predefinito del piano gratuito di claude.ai.",
+   "La novità è il 3D Build, un nuovo tipo di artefatto, cioè un contenuto che Claude crea in una finestra dedicata. Serve a creare modelli 3D, che si possono modificare ed esportare.",
+   "Il lancio porta nuove salvaguardie. Sulla ricerca AI sul pretraining, la fase iniziale di addestramento dei modelli, c'è un classificatore (un sistema automatico che riconosce le richieste) solo su Opus 5.6. Il classificatore reindirizza a Opus 5.5. Sonnet 5.6 non lo ha. Il blocco sulla crittanalisi, lo studio di come violare i codici di cifratura, vale per entrambi i modelli e coinvolge meno dello 0,1% delle sessioni. Quello sulla biologia riguarda meno dello 0,5%.",
+   "Le restrizioni sono state presentate il 18 dicembre dal cofondatore e Responsible Scaling Officer Sam McCandlish, in un post sul blog dell'azienda. I modelli di ricerca interni di Anthropic non hanno queste limitazioni.",
+   "In un articolo separato Anthropic descrive un progetto pilota: un periodo di attesa di 14 giorni applicato a un modello interno chiamato \"Model 8\", il cui addestramento è finito il 3 dicembre. Secondo i risultati preliminari, lo 0,3% dell'uso di Model 8 è andato a ricerca sulle capacità, contro circa il 12% del modello precedente nei primi 14 giorni.",
+   "Sulle restrizioni ci sono posizioni diverse. Emily Dalton Smith, head of product safeguards di Anthropic, ha detto a The Verge che la decisione è stata guidata interamente dalla sicurezza, per evitare che altri costruiscano e rilascino modelli simili senza salvaguardie. McCandlish ha scritto: \"Ci aspettiamo che questo approccio sia impopolare\", ma ritiene che sia la scelta giusta.",
+   "Tejas Kumar, ingegnere AI di IBM, si chiede se sia \"censura dell'AI\" e osserva che, se Anthropic non limita se stessa, dell'eccezione resta solo un \"fidatevi di noi\". Secondo The Verge, dopo l'annuncio ci sono state critiche diffuse: per i critici i limiti siano un modo per frenare i concorrenti."
+  ]
+ },
+ {
+  "id": "f-2026-12-21-197",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-22T07:25",
+  "titolo": "Meta presenta Interests: gli interessi dalle chat Muse a Facebook e Instagram",
+  "sommario": "Il connettore facoltativo di Muse invierà ai due social un riepilogo dei gusti dell'utente. Meta non lo userà per personalizzare gli annunci prima del 31 marzo 2027.",
+  "paragrafi": [
+   "Meta ha presentato Interests, un connettore di Muse, cioè una funzione che collega il servizio ad altre piattaforme. Il connettore è facoltativo e invia a Facebook e Instagram un riepilogo di interessi, preferenze di acquisto e gusti ricavati dalle chat dell'utente con Muse. Lo riportano Engadget e Digital Trends.",
+   "Sul fronte pubblicitario c'è una data precisa: Meta non userà il connettore per personalizzare gli annunci prima del 31 marzo 2027. Lo scrivono Engadget e MacRumors, che cita Axios.",
+   "Il rilascio di Interests avviene nei prossimi giorni nella maggior parte delle regioni, secondo gli articoli di Engadget e Digital Trends del 18 dicembre 2026.",
+   "L'impostazione cambia a seconda dell'utente. Per i nuovi utenti Muse che hanno altri profili nell'account Meta il connettore è attivo di default, cioè senza bisogno di accenderlo. Gli utenti esistenti devono invece attivarlo da soli, riferiscono Engadget e MacRumors.",
+   "Spegnere Interests interrompe la condivisione delle nuove chat. Le informazioni già condivise, però, possono ancora essere usate. Lo ha detto Vishal Shah, responsabile dei prodotti AI (intelligenza artificiale) di Meta, come riportano Engadget e MacRumors."
+  ]
+ },
+ {
   "id": "f-2026-12-21-217",
   "sezione": "tecnologia",
   "uscito": "2026-12-21T19:19",
