@@ -169,12 +169,12 @@
   "immagine": {
    "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-032.jpg",
    "tipo": "foto",
-   "didascalia": "Lo stadio Maradona di Napoli nell'agosto 2025",
-   "inquadratura": "centro",
-   "autore": "Calciopedia",
-   "licenza": "CC0",
-   "url_licenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Stadio_Maradona_(Napoli),_Agosto_2025_(1).jpg"
+   "didascalia": "Massimiliano Allegri, allenatore del Napoli, in una foto del 2018",
+   "inquadratura": "alto",
+   "autore": "All-Pro Reels from District of Columbia, USA",
+   "licenza": "CC BY-SA 2.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Icc-4_43826041582_o_(50121485051).jpg"
   }
  },
  {
@@ -331,12 +331,12 @@
   "immagine": {
    "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-119.jpg",
    "tipo": "foto",
-   "didascalia": "Lo stadio San Siro di Milano durante una partita, nel 2022",
+   "didascalia": "Gli spalti dello stadio San Siro di Milano, foto del 2014",
    "inquadratura": "centro",
-   "autore": "POAN68",
+   "autore": "Ank Kumar",
    "licenza": "CC BY-SA 4.0",
    "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Milano_-_stadio_Giuseppe_Meazza_-_202209050049.jpeg"
+   "pagina": "https://commons.wikimedia.org/wiki/File:Milan,_San_Siro(_Ank_Kumar,_Infosys)_08.jpg"
   }
  }
 ]
