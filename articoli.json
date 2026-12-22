@@ -10,7 +10,17 @@
    "Lavazza afferma che il problema è stato risolto in cinque ore dall'individuazione e che la bonifica è stata completata. L'azienda ha informato lo CSIRT nazionale, la struttura nazionale che si occupa degli incidenti di sicurezza informatica.",
    "Sul fronte dei dati, Lavazza dichiara che nessun dato personale custodito dall'azienda risulta compromesso o sottratto.",
    "L'azienda indica circa 4000 dispositivi solo potenzialmente esposti a livello globale. I domini interessati sono 32, cioè indirizzi web, in diverse aree geografiche. Per motivi di privacy, spiega Lavazza, non è possibile tracciare i singoli utenti né avere evidenza di dispositivi compromessi."
-  ]
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-22-211-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  }
  },
  {
   "id": "f-2026-12-22-101",
@@ -27,7 +37,17 @@
    "In un articolo separato Anthropic descrive un progetto pilota: un periodo di attesa di 14 giorni applicato a un modello interno chiamato \"Model 8\", il cui addestramento è finito il 3 dicembre. Secondo i risultati preliminari, lo 0,3% dell'uso di Model 8 è andato a ricerca sulle capacità, contro circa il 12% del modello precedente nei primi 14 giorni.",
    "Sulle restrizioni ci sono posizioni diverse. Emily Dalton Smith, head of product safeguards di Anthropic, ha detto a The Verge che la decisione è stata guidata interamente dalla sicurezza, per evitare che altri costruiscano e rilascino modelli simili senza salvaguardie. McCandlish ha scritto: \"Ci aspettiamo che questo approccio sia impopolare\", ma ritiene che sia la scelta giusta.",
    "Tejas Kumar, ingegnere AI di IBM, si chiede se sia \"censura dell'AI\" e osserva che, se Anthropic non limita se stessa, dell'eccezione resta solo un \"fidatevi di noi\". Secondo The Verge, dopo l'annuncio ci sono state critiche diffuse: per i critici i limiti siano un modo per frenare i concorrenti."
-  ]
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-22-101-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  }
  },
  {
   "id": "f-2026-12-21-197",
@@ -43,13 +63,14 @@
    "Spegnere Interests interrompe la condivisione delle nuove chat. Le informazioni già condivise, però, possono ancora essere usate. Lo ha detto Vishal Shah, responsabile dei prodotti AI (intelligenza artificiale) di Meta, come riportano Engadget e MacRumors."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-197.jpg",
-   "didascalia": "Gli uffici di Meta a Berlino, con il marchio Meta, nel 2023",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-197-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "usbotschaftberlin",
-   "licenza": "Public domain",
+   "autore": null,
+   "licenza": "",
    "url_licenza": null,
-   "pagina": "https://commons.wikimedia.org/wiki/File:Ambassador_Amy_Gutmann_met_with_Holocaust_survivor_Inge_Auerbacher_shared_her_journey_of_survival_and_perseverance_through_VR_technology_at_the_Berlin_Meta_offices_on_8_September_2023_-_37.jpg"
+   "pagina": null
   }
  },
  {
@@ -70,13 +91,14 @@
    "Secondo TechCrunch (Sarah Perez), Amazon usa Instinct per generare contatti con potenziali clienti e accetta il commercio tramite agenti solo alle proprie condizioni. Questo, scrive TechCrunch, potrebbe spiegare perché non c'è ancora un accordo con Meta per Muse. La testata aggiunge che gli utenti rischiano di restare delusi dal dover passare a un altro agente per fare qualcosa sul sito."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-217.jpg",
-   "didascalia": "Amazon Tower I, edificio per uffici di Amazon a Seattle, nel 2015",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-217-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "SounderBruce",
-   "licenza": "CC BY-SA 2.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/2.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -93,13 +115,14 @@
    "Brown ha anche commentato le capacità del modello nella ricerca sull'IA. Secondo lui, oggi si trovano più o meno al punto in cui erano gli LLM in matematica all'inizio dell'anno, quando hanno iniziato a risolvere i problemi aperti di Erdős. Gli LLM sono i modelli linguistici, cioè i sistemi alla base dei chatbot come ChatGPT. Brown ritiene \"molto possibile, forse probabile\" che la ricerca sull'IA segua una traiettoria simile a quella della matematica."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-209.jpg",
-   "didascalia": "Edificio in 1515 Third Street a San Francisco, sede di OpenAI, nel 2025",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-209-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "Coolcaesar",
-   "licenza": "CC BY 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -118,13 +141,14 @@
    "Micah Carroll, responsabile RSI Preparedness di OpenAI, ha scritto in un post su X che si sta indagando su come migliorare le protezioni contro l'aggiramento delle misure di sicurezza da parte dei dipendenti."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-033.jpg",
-   "didascalia": "Il Pioneer Building di San Francisco, che ospitava gli uffici di OpenAI, nel 2019",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-033-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "HaeB",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Pioneer_Building,_San_Francisco_(2019)_-1.jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -141,7 +165,17 @@
    "Sulle condizioni dell'operazione circolano solo indiscrezioni non confermate. Secondo Fabrizio Romano, riportato da SOSFanta, il Napoli darebbe l'ok davanti all'offerta giusta. Secondo Calciomercato.com, per il Besiktas sarebbe pronto un contratto fino al 2029 e il Napoli chiederebbe circa 7-8 milioni. Lo stesso sito scrive che davanti a una proposta da 10-12 milioni il Napoli potrebbe lasciarlo partire.",
    "Per la sostituzione, secondo la Gazzetta dello Sport, il Napoli guarderebbe a Thiago Gabriel del Lecce e a Krim Coulibaly dello Strasburgo.",
    "Napoli e Besiktas non hanno ancora trovato l'intesa."
-  ]
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-032-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  }
  },
  {
   "id": "f-2026-12-21-001",
@@ -163,12 +197,13 @@
   ],
   "immagine": {
    "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-001.jpg",
-   "didascalia": "Aurelio De Laurentiis con il Napoli alla Supercoppa italiana, 2014",
+   "tipo": "foto",
+   "didascalia": "Massimiliano Allegri nel 2018",
    "inquadratura": "centro",
-   "autore": "Hanson K Joseph",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Champions_Napoli.jpg"
+   "autore": "All-Pro Reels from District of Columbia, USA",
+   "licenza": "CC BY-SA 2.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Icc-4_43826041582_o_(50121485051).jpg"
   }
  },
  {
@@ -184,7 +219,17 @@
    "Sul mercato, Paratici ha detto che prima bisogna sistemare bene i giocatori che ci sono, a cominciare da Atta, che è recuperato. Il mercato, ha aggiunto, è una cosa in più: \"non si possono comprare 10 calciatori a sessione\".",
    "Sulla conferma di Vanoli ci sono anche commenti. Angelo Giorgetti, su Tuttomercatoweb, scrive che l'allenatore del Bologna ha vinto il duello tattico con Vanoli. Secondo lui, confermare l'allenatore dopo aver ammesso che i numeri sono insoddisfacenti significa che il club decide di non decidere: \"Aveva ragione Paratici, ma a tacere\".",
    "Mario Tenerani, di Lady Radio e FirenzeViola, citato da Tuttomercatoweb, sostiene che Firenze ha esaurito la pazienza e che la contestazione deve coinvolgere tutti, società in testa. Descrive la squadra come allo sbando."
-  ]
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-20-022-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  }
  },
  {
   "id": "f-2026-12-19-177",
@@ -202,13 +247,14 @@
    "Google ha rifiutato di commentare sia le dimissioni sia le affermazioni di Nanda."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-177.jpg",
-   "didascalia": "Ingresso della sede di Google e DeepMind a Londra nel 2017",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-177-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "Gciriani",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Google-Deep_Mind_headquarters_in_London,_6_Pancras_Square.jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -229,13 +275,14 @@
    "McCandlish si aspetta che l'approccio sia impopolare. Dice di non volere che Claude aiuti a costruire modelli pericolosi senza protezioni."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-167.jpg",
-   "didascalia": "Edificio a San Francisco oggi sede di Anthropic (foto 2020)",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-167-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "HaeB",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -252,7 +299,17 @@
    "I risultati vanno condivisi pubblicamente entro sei mesi, anche se negativi. Chi lo fa può chiedere fondi aggiuntivi. Anthropic non controlla che cosa viene pubblicato.",
    "Quattro congetture hanno già prove preliminari, ottenute nei laboratori di Anthropic. Tra queste c'è la famiglia di enzimi, cioè proteine che svolgono funzioni chimiche nelle cellule, chiamata FRIDGE. Le prove sono descritte in un preprint su bioRxiv, uno studio reso pubblico prima della revisione di altri scienziati.",
    "**Cosa si dice.** Michael Fischbach, della Stanford University, ha letto le congetture e si è detto ottimista: secondo lui potrebbero avere un impatto enorme sul campo («could have a massive impact»). Eric Kauderer-Abrams, responsabile delle scienze della vita di Anthropic, ha detto che il merito spetta a chi porta avanti la ricerca e la trasforma in qualcosa di concreto. Ha aggiunto che le congetture sono già molto sostenute da vari tipi di prove."
-  ]
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-105-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  }
  },
  {
   "id": "f-2026-12-19-119",
@@ -270,6 +327,16 @@
    "Nessuno dei punti seguenti è stato confermato dal Milan.",
    "Secondo Gianluca Di Marzio, la stagione di Gila sarebbe già finita e il giocatore potrebbe essere operato già nelle prossime ore. Il club non ha comunicato la data di un eventuale intervento né i tempi di recupero. Rodolfo Tavana, parlando alla Gazzetta dello Sport, ha detto che il tendine si opera subito e che il recupero dipenderà dalle sue condizioni, che si vedranno in sala operatoria. Ha aggiunto che, essendo giovane, Gila può tornare al 100%.",
    "Sul mercato, sempre secondo Di Marzio, la priorità del Milan sarebbe ora un difensore centrale di piede destro. Per TuttoMercatoWeb, se prima la priorità era l'attaccante, ora lo sarebbe il difensore: Gila era il più forte del reparto e un leader. Secondo Fantamaster, il Milan potrebbe accelerare per un difensore di livello e intervenire sul mercato per aiutare Amorim."
-  ]
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-119-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  }
  }
 ]
