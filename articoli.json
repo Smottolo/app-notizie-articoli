@@ -1,5 +1,18 @@
 [
  {
+  "id": "f-2026-12-22-211",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-22T13:18",
+  "titolo": "Lavazza conferma un problema di sicurezza sui suoi siti web",
+  "sommario": "Secondo l'azienda, l'obiettivo era diffondere malware su dispositivi con versioni obsolete di iOS. Lavazza dice che il problema è stato risolto in cinque ore e che nessun dato personale risulta compromesso.",
+  "paragrafi": [
+   "Lavazza ha rilevato un problema di sicurezza informatica che ha interessato alcuni dei suoi siti web. L'azienda lo ha dichiarato al Sole 24 Ore. Secondo Lavazza, l'obiettivo era diffondere malware, cioè software dannosi, su dispositivi con versioni obsolete di iOS, il sistema operativo dell'iPhone.",
+   "Lavazza afferma che il problema è stato risolto in cinque ore dall'individuazione e che la bonifica è stata completata. L'azienda ha informato lo CSIRT nazionale, la struttura nazionale che si occupa degli incidenti di sicurezza informatica.",
+   "Sul fronte dei dati, Lavazza dichiara che nessun dato personale custodito dall'azienda risulta compromesso o sottratto.",
+   "L'azienda indica circa 4000 dispositivi solo potenzialmente esposti a livello globale. I domini interessati sono 32, cioè indirizzi web, in diverse aree geografiche. Per motivi di privacy, spiega Lavazza, non è possibile tracciare i singoli utenti né avere evidenza di dispositivi compromessi."
+  ]
+ },
+ {
   "id": "f-2026-12-22-101",
   "sezione": "tecnologia",
   "uscito": "2026-12-22T07:25",
