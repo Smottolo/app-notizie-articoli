@@ -63,14 +63,14 @@
    "Spegnere Interests interrompe la condivisione delle nuove chat. Le informazioni già condivise, però, possono ancora essere usate. Lo ha detto Vishal Shah, responsabile dei prodotti AI (intelligenza artificiale) di Meta, come riportano Engadget e MacRumors."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-197-ai.jpg",
-   "tipo": "illustrazione",
-   "didascalia": "Illustrazione AI",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-197.jpg",
+   "tipo": "foto",
+   "didascalia": "Gli uffici di Meta a Berlino, con il marchio Meta, nel 2023",
    "inquadratura": "centro",
-   "autore": null,
-   "licenza": "",
+   "autore": "usbotschaftberlin",
+   "licenza": "Public domain",
    "url_licenza": null,
-   "pagina": null
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ambassador_Amy_Gutmann_met_with_Holocaust_survivor_Inge_Auerbacher_shared_her_journey_of_survival_and_perseverance_through_VR_technology_at_the_Berlin_Meta_offices_on_8_September_2023_-_37.jpg"
   }
  },
  {
@@ -91,14 +91,14 @@
    "Secondo TechCrunch (Sarah Perez), Amazon usa Instinct per generare contatti con potenziali clienti e accetta il commercio tramite agenti solo alle proprie condizioni. Questo, scrive TechCrunch, potrebbe spiegare perché non c'è ancora un accordo con Meta per Muse. La testata aggiunge che gli utenti rischiano di restare delusi dal dover passare a un altro agente per fare qualcosa sul sito."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-217-ai.jpg",
-   "tipo": "illustrazione",
-   "didascalia": "Illustrazione AI",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-217.jpg",
+   "tipo": "foto",
+   "didascalia": "Amazon Tower I, edificio per uffici di Amazon a Seattle, nel 2015",
    "inquadratura": "centro",
-   "autore": null,
-   "licenza": "",
-   "url_licenza": null,
-   "pagina": null
+   "autore": "SounderBruce",
+   "licenza": "CC BY-SA 2.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg"
   }
  },
  {
@@ -115,14 +115,14 @@
    "Brown ha anche commentato le capacità del modello nella ricerca sull'IA. Secondo lui, oggi si trovano più o meno al punto in cui erano gli LLM in matematica all'inizio dell'anno, quando hanno iniziato a risolvere i problemi aperti di Erdős. Gli LLM sono i modelli linguistici, cioè i sistemi alla base dei chatbot come ChatGPT. Brown ritiene \"molto possibile, forse probabile\" che la ricerca sull'IA segua una traiettoria simile a quella della matematica."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-209-ai.jpg",
-   "tipo": "illustrazione",
-   "didascalia": "Illustrazione AI",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-209.jpg",
+   "tipo": "foto",
+   "didascalia": "Edificio in 1515 Third Street a San Francisco, sede di OpenAI, nel 2025",
    "inquadratura": "centro",
-   "autore": null,
-   "licenza": "",
-   "url_licenza": null,
-   "pagina": null
+   "autore": "Coolcaesar",
+   "licenza": "CC BY 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg"
   }
  },
  {
@@ -141,14 +141,14 @@
    "Micah Carroll, responsabile RSI Preparedness di OpenAI, ha scritto in un post su X che si sta indagando su come migliorare le protezioni contro l'aggiramento delle misure di sicurezza da parte dei dipendenti."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-033-ai.jpg",
-   "tipo": "illustrazione",
-   "didascalia": "Illustrazione AI",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-033.jpg",
+   "tipo": "foto",
+   "didascalia": "Il Pioneer Building di San Francisco, che ospitava gli uffici di OpenAI, nel 2019",
    "inquadratura": "centro",
-   "autore": null,
-   "licenza": "",
-   "url_licenza": null,
-   "pagina": null
+   "autore": "HaeB",
+   "licenza": "CC BY-SA 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pioneer_Building,_San_Francisco_(2019)_-1.jpg"
   }
  },
  {
@@ -198,12 +198,12 @@
   "immagine": {
    "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-001.jpg",
    "tipo": "foto",
-   "didascalia": "Massimiliano Allegri nel 2018",
+   "didascalia": "Aurelio De Laurentiis con il Napoli alla Supercoppa italiana, 2014",
    "inquadratura": "centro",
-   "autore": "All-Pro Reels from District of Columbia, USA",
-   "licenza": "CC BY-SA 2.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/2.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Icc-4_43826041582_o_(50121485051).jpg"
+   "autore": "Hanson K Joseph",
+   "licenza": "CC BY-SA 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Champions_Napoli.jpg"
   }
  },
  {
@@ -247,14 +247,14 @@
    "Google ha rifiutato di commentare sia le dimissioni sia le affermazioni di Nanda."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-177-ai.jpg",
-   "tipo": "illustrazione",
-   "didascalia": "Illustrazione AI",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-177.jpg",
+   "tipo": "foto",
+   "didascalia": "Ingresso della sede di Google e DeepMind a Londra nel 2017",
    "inquadratura": "centro",
-   "autore": null,
-   "licenza": "",
-   "url_licenza": null,
-   "pagina": null
+   "autore": "Gciriani",
+   "licenza": "CC BY-SA 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Google-Deep_Mind_headquarters_in_London,_6_Pancras_Square.jpg"
   }
  },
  {
@@ -275,14 +275,14 @@
    "McCandlish si aspetta che l'approccio sia impopolare. Dice di non volere che Claude aiuti a costruire modelli pericolosi senza protezioni."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-167-ai.jpg",
-   "tipo": "illustrazione",
-   "didascalia": "Illustrazione AI",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-167.jpg",
+   "tipo": "foto",
+   "didascalia": "Edificio a San Francisco oggi sede di Anthropic (foto 2020)",
    "inquadratura": "centro",
-   "autore": null,
-   "licenza": "",
-   "url_licenza": null,
-   "pagina": null
+   "autore": "HaeB",
+   "licenza": "CC BY-SA 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg"
   }
  },
  {
