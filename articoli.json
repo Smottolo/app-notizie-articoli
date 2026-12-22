@@ -12,14 +12,14 @@
    "L'azienda indica circa 4000 dispositivi solo potenzialmente esposti a livello globale. I domini interessati sono 32, cioè indirizzi web, in diverse aree geografiche. Per motivi di privacy, spiega Lavazza, non è possibile tracciare i singoli utenti né avere evidenza di dispositivi compromessi."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-22-211.jpg",
-   "tipo": "foto",
-   "didascalia": "Nuvola Lavazza e Museo Lavazza a Torino nel 2019",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-22-211-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "AnTOn!0",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Retro_museo_Lavazza.jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -39,14 +39,14 @@
    "Tejas Kumar, ingegnere AI di IBM, si chiede se sia \"censura dell'AI\" e osserva che, se Anthropic non limita se stessa, dell'eccezione resta solo un \"fidatevi di noi\". Secondo The Verge, dopo l'annuncio ci sono state critiche diffuse: per i critici i limiti siano un modo per frenare i concorrenti."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-22-101.jpg",
-   "tipo": "foto",
-   "didascalia": "Dario Amodei, CEO di Anthropic, a TechCrunch Disrupt nel 2023",
-   "inquadratura": "alto",
-   "autore": "TechCrunch",
-   "licenza": "CC BY 2.0",
-   "url_licenza": "https://creativecommons.org/licenses/by/2.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_07.jpg"
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-22-101-uff.jpg",
+   "tipo": "ufficiale",
+   "didascalia": "Claude Opus 5.6 e Sonnet 5.6, i nuovi modelli di Anthropic",
+   "inquadratura": "centro",
+   "autore": "Anthropic",
+   "licenza": "Immagine ufficiale",
+   "url_licenza": null,
+   "pagina": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6"
   }
  },
  {
@@ -63,14 +63,14 @@
    "Spegnere Interests interrompe la condivisione delle nuove chat. Le informazioni già condivise, però, possono ancora essere usate. Lo ha detto Vishal Shah, responsabile dei prodotti AI (intelligenza artificiale) di Meta, come riportano Engadget e MacRumors."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-197.jpg",
-   "tipo": "foto",
-   "didascalia": "Gli uffici di Meta a Berlino, con il marchio Meta, nel 2023",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-197-uff.jpg",
+   "tipo": "ufficiale",
+   "didascalia": "Muse, l'agente AI di Meta, con i suoi connettori",
    "inquadratura": "centro",
-   "autore": "usbotschaftberlin",
-   "licenza": "Public domain",
+   "autore": "Meta",
+   "licenza": "Immagine ufficiale",
    "url_licenza": null,
-   "pagina": "https://commons.wikimedia.org/wiki/File:Ambassador_Amy_Gutmann_met_with_Holocaust_survivor_Inge_Auerbacher_shared_her_journey_of_survival_and_perseverance_through_VR_technology_at_the_Berlin_Meta_offices_on_8_September_2023_-_37.jpg"
+   "pagina": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
   }
  },
  {
@@ -91,14 +91,14 @@
    "Secondo TechCrunch (Sarah Perez), Amazon usa Instinct per generare contatti con potenziali clienti e accetta il commercio tramite agenti solo alle proprie condizioni. Questo, scrive TechCrunch, potrebbe spiegare perché non c'è ancora un accordo con Meta per Muse. La testata aggiunge che gli utenti rischiano di restare delusi dal dover passare a un altro agente per fare qualcosa sul sito."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-217.jpg",
-   "tipo": "foto",
-   "didascalia": "Amazon Tower I, edificio per uffici di Amazon a Seattle, nel 2015",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-217-uff.jpg",
+   "tipo": "ufficiale",
+   "didascalia": "Instinct e Amazon: consigli sui prodotti in chat, con link ad Amazon",
    "inquadratura": "centro",
-   "autore": "SounderBruce",
-   "licenza": "CC BY-SA 2.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/2.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg"
+   "autore": "Amazon",
+   "licenza": "Immagine ufficiale",
+   "url_licenza": null,
+   "pagina": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping?utm_source=rss"
   }
  },
  {
@@ -115,14 +115,14 @@
    "Brown ha anche commentato le capacità del modello nella ricerca sull'IA. Secondo lui, oggi si trovano più o meno al punto in cui erano gli LLM in matematica all'inizio dell'anno, quando hanno iniziato a risolvere i problemi aperti di Erdős. Gli LLM sono i modelli linguistici, cioè i sistemi alla base dei chatbot come ChatGPT. Brown ritiene \"molto possibile, forse probabile\" che la ricerca sull'IA segua una traiettoria simile a quella della matematica."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-209.jpg",
-   "tipo": "foto",
-   "didascalia": "Edificio in 1515 Third Street a San Francisco, sede di OpenAI, nel 2025",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-209-uff.jpg",
+   "tipo": "ufficiale",
+   "didascalia": "OpenAI Voyager, il nuovo programma di accesso anticipato ai modelli IA",
    "inquadratura": "centro",
-   "autore": "Coolcaesar",
-   "licenza": "CC BY 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg"
+   "autore": "OpenAI",
+   "licenza": "Immagine ufficiale",
+   "url_licenza": null,
+   "pagina": "https://openai.com/it-IT/index/voyager"
   }
  },
  {
@@ -141,14 +141,14 @@
    "Micah Carroll, responsabile RSI Preparedness di OpenAI, ha scritto in un post su X che si sta indagando su come migliorare le protezioni contro l'aggiramento delle misure di sicurezza da parte dei dipendenti."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-033.jpg",
-   "tipo": "foto",
-   "didascalia": "Il Pioneer Building di San Francisco, che ospitava gli uffici di OpenAI, nel 2019",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-033-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "HaeB",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Pioneer_Building,_San_Francisco_(2019)_-1.jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -167,14 +167,14 @@
    "Napoli e Besiktas non hanno ancora trovato l'intesa."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-032.jpg",
-   "tipo": "foto",
-   "didascalia": "Massimiliano Allegri, allenatore del Napoli, in una foto del 2018",
-   "inquadratura": "alto",
-   "autore": "All-Pro Reels from District of Columbia, USA",
-   "licenza": "CC BY-SA 2.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/2.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Icc-4_43826041582_o_(50121485051).jpg"
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-032-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -196,14 +196,14 @@
    "Valon Behrami, a DAZN, ha detto che gli atteggiamenti di Allegri nei momenti difficili danno fastidio ai giocatori. Se servono a spostare l'attenzione, ha spiegato, \"ormai è un gioco che non vale più\"."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-001.jpg",
-   "tipo": "foto",
-   "didascalia": "Aurelio De Laurentiis con il Napoli alla Supercoppa italiana, 2014",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-21-001-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "Hanson K Joseph",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Champions_Napoli.jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -221,14 +221,14 @@
    "Mario Tenerani, di Lady Radio e FirenzeViola, citato da Tuttomercatoweb, sostiene che Firenze ha esaurito la pazienza e che la contestazione deve coinvolgere tutti, società in testa. Descrive la squadra come allo sbando."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-20-022.jpg",
-   "tipo": "foto",
-   "didascalia": "Il campo dello stadio Artemio Franchi di Firenze nel 2019",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-20-022-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "Sailko",
-   "licenza": "CC BY 3.0",
-   "url_licenza": "https://creativecommons.org/licenses/by/3.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Firenze,_stadio_artemio_franchi,_campo_da_gioco,_10,0.jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -247,14 +247,14 @@
    "Google ha rifiutato di commentare sia le dimissioni sia le affermazioni di Nanda."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-177.jpg",
-   "tipo": "foto",
-   "didascalia": "Ingresso della sede di Google e DeepMind a Londra nel 2017",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-177-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "Gciriani",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Google-Deep_Mind_headquarters_in_London,_6_Pancras_Square.jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -275,14 +275,14 @@
    "McCandlish si aspetta che l'approccio sia impopolare. Dice di non volere che Claude aiuti a costruire modelli pericolosi senza protezioni."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-167.jpg",
-   "tipo": "foto",
-   "didascalia": "Edificio a San Francisco oggi sede di Anthropic (foto 2020)",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-167-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "HaeB",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  },
  {
@@ -301,14 +301,14 @@
    "**Cosa si dice.** Michael Fischbach, della Stanford University, ha letto le congetture e si è detto ottimista: secondo lui potrebbero avere un impatto enorme sul campo («could have a massive impact»). Eric Kauderer-Abrams, responsabile delle scienze della vita di Anthropic, ha detto che il merito spetta a chi porta avanti la ricerca e la trasforma in qualcosa di concreto. Ha aggiunto che le congetture sono già molto sostenute da vari tipi di prove."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-105.jpg",
-   "tipo": "foto",
-   "didascalia": "Dario Amodei, capo di Anthropic, a TechCrunch Disrupt nel 2023",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-105-uff.jpg",
+   "tipo": "ufficiale",
+   "didascalia": "Claude Conjectures, il catalogo di congetture di biologia di Anthropic",
    "inquadratura": "centro",
-   "autore": "TechCrunch",
-   "licenza": "CC BY 2.0",
-   "url_licenza": "https://creativecommons.org/licenses/by/2.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_08.jpg"
+   "autore": "Anthropic",
+   "licenza": "Immagine ufficiale",
+   "url_licenza": null,
+   "pagina": "https://www.anthropic.com/conjectures"
   }
  },
  {
@@ -329,14 +329,14 @@
    "Sul mercato, sempre secondo Di Marzio, la priorità del Milan sarebbe ora un difensore centrale di piede destro. Per TuttoMercatoWeb, se prima la priorità era l'attaccante, ora lo sarebbe il difensore: Gila era il più forte del reparto e un leader. Secondo Fantamaster, il Milan potrebbe accelerare per un difensore di livello e intervenire sul mercato per aiutare Amorim."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-119.jpg",
-   "tipo": "foto",
-   "didascalia": "Gli spalti dello stadio San Siro di Milano, foto del 2014",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-19-119-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "Ank Kumar",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Milan,_San_Siro(_Ank_Kumar,_Infosys)_08.jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   }
  }
 ]
