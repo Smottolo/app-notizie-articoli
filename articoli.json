@@ -10,7 +10,16 @@
    "Lavazza afferma che il problema è stato risolto in cinque ore dall'individuazione e che la bonifica è stata completata. L'azienda ha informato lo CSIRT nazionale, la struttura nazionale che si occupa degli incidenti di sicurezza informatica.",
    "Sul fronte dei dati, Lavazza dichiara che nessun dato personale custodito dall'azienda risulta compromesso o sottratto.",
    "L'azienda indica circa 4000 dispositivi solo potenzialmente esposti a livello globale. I domini interessati sono 32, cioè indirizzi web, in diverse aree geografiche. Per motivi di privacy, spiega Lavazza, non è possibile tracciare i singoli utenti né avere evidenza di dispositivi compromessi."
-  ]
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-22-211.jpg",
+   "didascalia": "Distributore di caffè Lavazza a Byala, in Bulgaria, nel 2018",
+   "inquadratura": "centro",
+   "autore": "Kritzolina",
+   "licenza": "CC BY-SA 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Byala,_behind_the_harbour_04.jpg"
+  }
  },
  {
   "id": "f-2026-12-22-101",
