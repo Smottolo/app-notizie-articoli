@@ -12,7 +12,17 @@
    "Chivu, allenatore dell'Inter, ha detto: «Non abbiamo sfruttato le occasioni».",
    "Per l'Inter la serata ha avuto anche un costo fisico: Dimarco è uscito all'intervallo, sostituito da Diouf, per un problema muscolare alla coscia sinistra. Farà gli esami nei prossimi giorni. L'Inter torna in campo il 3 gennaio contro il Sassuolo.",
    "Per la Lazio è la sesta Supercoppa Italiana, mentre Isaksen è arrivato a otto gol in stagione."
-  ]
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-23-054-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  }
  },
  {
   "id": "f-2026-12-23-023",
