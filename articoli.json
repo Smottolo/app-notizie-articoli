@@ -1,5 +1,31 @@
 [
  {
+  "id": "f-2026-12-22-367",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-23T19:29",
+  "titolo": "FTC, Pennsylvania e Utah fanno causa a Roblox e al suo CEO",
+  "sommario": "La Federal Trade Commission, insieme alla Pennsylvania e allo Utah, ha citato in giudizio Roblox e il CEO David Baszucki. Roblox e Baszucki respingono la posizione della FTC.",
+  "paragrafi": [
+   "Il 22 dicembre 2026 la Federal Trade Commission (FTC), il Procuratore generale della Pennsylvania e la Divisione per la tutela dei consumatori dello Utah hanno fatto causa a Roblox e al suo CEO (l'amministratore delegato) David Baszucki. La causa è presso la Corte distrettuale degli Stati Uniti per il Distretto dello Utah, un tribunale federale.",
+   "La Commissione ha autorizzato la denuncia con un voto 2-0. La causa accusa Roblox di violare il FTC Act, la COPPA Rule (la regola statunitense sulla privacy online dei minori) e le leggi di tutela dei consumatori di Pennsylvania e Utah. Il comunicato della FTC non specifica richieste di sanzioni, risarcimenti o ingiunzioni.",
+   "Andrew N. Ferguson, presidente della FTC, ha dichiarato che Roblox sapeva da anni che la mancanza di un reale controllo da parte dei genitori esponeva i bambini a predatori sessuali. Secondo Ferguson, l'azienda non ha preso misure di base per risolvere il problema.",
+   "Secondo la FTC, le protezioni di sicurezza pubblicizzate da Roblox, come i filtri della chat e il rispetto della COPPA, sono «promesse vuote». La FTC le attribuisce a scelte di design che privilegiavano interazione e ricavi.",
+   "Roblox ha risposto con una dichiarazione via email a TechCrunch. L'azienda dice di essere certificata da molti anni da un programma approvato dalla FTC e dedicato alla privacy online dei minori, e di esserlo ancora oggi. Aggiunge di essere «una delle prime del settore» a richiedere un reale controllo dell'età prima che gli utenti possano usare la chat.",
+   "Baszucki ha replicato con un post su X. Secondo il CEO la proposta della FTC è viziata, perché prendere di mira solo Roblox spingerebbe i ragazzi verso altre piattaforme senza restrizioni simili. Servirebbero, ha sostenuto, regole valide per tutto il settore.",
+   "Secondo The Verge e TechCrunch, esistono altre azioni legali contro Roblox, tra cui quelle dei procuratori generali di Texas e Louisiana."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-22-367-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  }
+ },
+ {
   "id": "f-2026-12-22-248",
   "sezione": "calcio",
   "uscito": "2026-12-23T19:28",
