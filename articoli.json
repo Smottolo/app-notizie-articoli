@@ -1,5 +1,51 @@
 [
  {
+  "id": "f-2026-12-20-024",
+  "sezione": "calcio",
+  "uscito": "2026-12-23T19:46",
+  "titolo": "Milan, Cardinale: l'infortunio di Gila peserà sulle scelte del club",
+  "sommario": "Il proprietario rossonero commenta il grave infortunio di Mario Gila. Secondo i giornali, per la difesa il Milan valuterebbe diversi profili.",
+  "paragrafi": [
+   "Mario Gila si è infortunato gravemente, e il proprietario del Milan, Gerry Cardinale, ha detto che il suo stop avrà conseguenze sulle decisioni della società. \"L'infortunio di Gila avrà un peso nelle nostre scelte\", ha dichiarato, come riporta la Gazzetta dello Sport.",
+   "In campo il posto di Gila è stato preso da Fikayo Tomori, che ha anche fornito l'assist del gol del vantaggio rossonero. Nel reparto resta poi il problema di Gabbia, ancora in recupero dal suo infortunio. Secondo la Gazzetta, serve un difensore subito pronto all'uso.",
+   "Le scelte spettano al direttore sportivo Markus Krosche e all'allenatore Ruben Amorim. I giornali hanno fatto diversi nomi.",
+   "Secondo TuttoMercatoWeb, il preferito sarebbe Gonçalo Inacio dello Sporting, valutato circa 40 milioni. Le alternative sarebbero Tiago Gabriel del Lecce e Simakan. Secondo la Gazzetta, invece, tra i profili ci sarebbero ancora Tiago Gabriel, Marcandalli del Genoa e Ganiou del Lens, valutato 30 milioni. Si tratta di indiscrezioni non confermate dal club.",
+   "Sempre secondo Calciomercato.com, Tomori non sarebbe più sul mercato a gennaio, mentre il rinnovo del suo contratto, in scadenza a luglio, resterebbe da definire."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-20-024-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.gazzetta.it/Calcio/Calciomercato/Milan/21-12-2026/milan-ganiou-obiettivo-difesa-infortunio-gila.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Il Milan corre ai ripari in difesa: c'è Tiago Gabriel, spunta l'idea Ganiou. Ma occhi anche su..."
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/milan-difesa-acquisti-guarda-all-estero-guinou-sylla-solo-punto-2306171",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Milan, per la difesa ora due acquisti. Si guarda sempre all’estero con Ganiou e Sylla nel mirino"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/milan-decisione-presa-tomori-non-e-piu-sul-mercato-ma-il-rinnovo-del-contratto-e-un-rebus/blt4b78d097426d1559",
+    "sito": "Calciomercato.com",
+    "titolo": "Milan, decisione presa: Tomori non è più sul mercato. Ma il rinnovo del contratto è un rebus"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-i-stop-indiscrezioni-trattative-retroscena-21-dicembre-2306191",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 21 dicembre"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-22-367",
   "sezione": "tecnologia",
   "uscito": "2026-12-23T19:29",
