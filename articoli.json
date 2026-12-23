@@ -1,5 +1,73 @@
 [
  {
+  "id": "f-2026-12-23-054",
+  "sezione": "calcio",
+  "uscito": "2026-12-23T07:24",
+  "titolo": "Supercoppa Italiana, Inter-Lazio 1-2: doppietta di Isaksen a San Siro",
+  "sommario": "La Lazio vince la finale di Supercoppa Italiana a Milano con due gol di Isaksen. Per l'Inter segna Spence al 76'.",
+  "paragrafi": [
+   "### Inter-Lazio 1-2",
+   "Martedì 22 dicembre, alle 21, allo stadio Meazza di Milano, la Lazio ha vinto la finale di Supercoppa Italiana. Isaksen ha segnato al 29' e al 56'. Per l'Inter ha accorciato Spence al 76'.",
+   "Nel primo tempo Lautaro Martinez ha colpito un palo. Nel finale Mandas ha parato su Pio Esposito e su Curtis Jones. Nessuna espulsione: ammoniti Pavard e Akanji per l'Inter, Rovella e Floriani per la Lazio.",
+   "Dimarco ha lasciato il campo all'intervallo, sostituito da Diouf. Ha detto l'allenatore dell'Inter, Chivu: \"Oggi abbiamo perso Dimarco\". Il tecnico della Lazio, Gattuso, ha dichiarato: \"Immensa gioia per quello che abbiamo creato\".",
+   "Isaksen è salito a quota 8 gol stagionali. Per la Lazio è la sesta Supercoppa Italiana.",
+   "## Classifica",
+   "Non ci sono state partite di campionato in questa giornata: la Lazio resta prima in Serie A con 5 punti di vantaggio sull'Inter."
+  ]
+ },
+ {
+  "id": "f-2026-12-23-023",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-23T07:24",
+  "titolo": "SpaceX recupera per la prima volta Starship e Super Heavy insieme",
+  "sommario": "Nel sedicesimo volo di prova SpaceX ha riportato a terra sia il booster Super Heavy sia la navicella Starship. Secondo Il Sole 24 Ore e TechCrunch è il primo recupero completo di entrambi gli stadi.",
+  "paragrafi": [
+   "SpaceX ha recuperato nello stesso volo il booster Super Heavy e la navicella Starship. È successo durante il sedicesimo volo di prova del sistema. Secondo Il Sole 24 Ore e TechCrunch è il primo recupero completo di entrambi gli stadi.",
+   "Il booster è il primo stadio del razzo, quello che lo spinge nella fase iniziale del volo. Starship è la navicella che sta in cima al razzo. Il booster è stato catturato dalla torre di lancio.",
+   "Prima del rientro Starship ha volato attorno alla Terra. La navicella è poi scesa con i propri motori sulla stessa torre di lancio che aveva catturato il booster.",
+   "Elon Musk, amministratore delegato (CEO) di SpaceX, ha scritto sul social X: «Sia la navetta che il propulsore sono in buone condizioni e verranno riutilizzati». Ha aggiunto: «Oggi segna la prima volta nella storia in cui un razzo orbitale è stato recuperato integralmente».",
+   "Kate Tice, ingegnera di SpaceX, ha commentato durante la diretta dell'azienda: «Starship è ufficialmente entrata nell'era della riutilizzabilità piena e rapida. Abbiamo completato il sacro graal dell'ingegneria missilistica».",
+   "Secondo TechCrunch, firmato da Tim Fernholz, la «piena riutilizzabilità» richiede più del solo recupero dei due stadi. Bisogna vedere un veicolo già volato rilanciato davvero, con una preparazione minima tra un lancio e l'altro. Per la testata, questo è il prossimo ostacolo per gli ingegneri di SpaceX."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-23-023-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  }
+ },
+ {
+  "id": "f-2026-12-22-146",
+  "sezione": "calcio",
+  "uscito": "2026-12-23T07:24",
+  "titolo": "Frosinone, accordo con l'Hammarby per l'attaccante Paulos Abraham",
+  "sommario": "Il Frosinone ha raggiunto l'accordo con l'Hammarby per Paulos Abraham, attaccante classe 2002. L'operazione vale circa quattro milioni di euro.",
+  "paragrafi": [
+   "L'Hammarby, club svedese, e il Frosinone hanno raggiunto l'accordo per Paulos Abraham. Il valore dell'operazione è di circa quattro milioni di euro.",
+   "Abraham è un attaccante classe 2002 e ha origini eritree. È stato convocato nella nazionale maggiore svedese per la Nations League.",
+   "Il Frosinone è allenato da Alvini. In attacco ha già Raimondo, Bobcek e Birligea.",
+   "**Cosa si dice**",
+   "Secondo Calciomercato.com, con l'arrivo di Abraham il futuro di Raimondo rischia di cambiare e il suo ruolo potrebbe essere ridimensionato.",
+   "Fantamaster scrive che Abraham partirà leggermente indietro rispetto a Raimondo e Bobcek, ma si ritaglierà il suo spazio. Sempre secondo Fantamaster, Alvini potrebbe usare il doppio centravanti.",
+   "**Indiscrezioni non confermate**",
+   "Secondo Fantacalcio.it, uno dei tre attaccanti attuali (Raimondo, Bobcek, Birligea) potrebbe essere in uscita. Fantamaster riferisce che Birligea potrebbe lasciare il club davanti a un'offerta irrinunciabile."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-22-146-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  }
+ },
+ {
   "id": "f-2026-12-22-211",
   "sezione": "tecnologia",
   "uscito": "2026-12-22T13:18",
