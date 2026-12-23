@@ -9,7 +9,7 @@
    "La Lazio ha vinto la Supercoppa Italiana battendo l'Inter 2-1 nella finale giocata martedì 22 dicembre allo stadio Meazza di Milano. Hanno deciso due gol di Isaksen, mentre l'Inter non ha sfruttato le occasioni più nette.",
    "I nerazzurri erano partiti meglio: nelle prime battute hanno avuto una tripla occasione, ma Mandas e i difensori della Lazio hanno salvato la porta. La partita è cambiata al 29', quando la Lazio ha recuperato palla su Sucic: un doppio rimpallo ha mandato Isaksen davanti al portiere, e lui ha segnato con un tocco sotto.",
    "Nella ripresa Isaksen ha segnato ancora, al 56', con un tiro dal limite dell'area. L'Inter ha accorciato al 76' con Spence, con un sinistro sotto la traversa, ma nel finale Mandas ha fermato Pio Esposito e Curtis Jones.",
-   "Chivu, allenatore dell'Inter, ha detto: «Non abbiamo sfruttato le occasioni».",
+   "Chivu, allenatore dell'Inter, ha detto: «Abbiamo avuto delle occasioni che non abbiamo concretizzato all'inizio».",
    "Per l'Inter la serata ha avuto anche un costo fisico: Dimarco è uscito all'intervallo, sostituito da Diouf, per un problema muscolare alla coscia sinistra. Farà gli esami nei prossimi giorni. L'Inter torna in campo il 3 gennaio contro il Sassuolo.",
    "Per la Lazio è la sesta Supercoppa Italiana, mentre Isaksen è arrivato a otto gol in stagione."
   ],
@@ -22,7 +22,34 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.inter.it/it/notizie/inter-lazio-supercoppa-italiana-2026-27",
+    "sito": "Inter",
+    "titolo": "Inter sconfitta a San Siro, la Supercoppa è della Lazio"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/22-12-2026/isaksen-gol-esultanza-supercoppa.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Isaksen in lacrime: \"Senza parole, è il mio primo trofeo\". Perché esulta con il gesto della corona"
+   },
+   {
+    "url": "https://www.365scores.com/it/news/serie-a/inter-dimarco-si-ferma-problema-alla-coscia-sinistra/",
+    "sito": "365Scores",
+    "titolo": "Inter, Dimarco si ferma: problema alla coscia sinistra"
+   },
+   {
+    "url": "https://m.gianlucadimarzio.com/news-calcio/supercoppa-inter-lazio-montepremi-quanto-vale-501034",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Supercoppa, trionfo Lazio: il premio dei biancocelesti"
+   },
+   {
+    "url": "https://www.inter.it/it/notizie/chivu-intervista-post-inter-lazio-supercoppa-italiana-2026-27",
+    "sito": "Inter",
+    "titolo": "Chivu: \"Voltiamo pagina e alziamo il livello\""
+   }
+  ]
  },
  {
   "id": "f-2026-12-23-023",
@@ -47,7 +74,20 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.ilsole24ore.com/art/l-impresa-spacex-riuscito-primo-doppio-recupero-AJOwqnuC",
+    "sito": "Il Sole 24 Ore",
+    "titolo": "L’impresa di SpaceX: riuscito il primo doppio recupero"
+   },
+   {
+    "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+    "sito": "TechCrunch",
+    "titolo": "SpaceX recovered Starship and its booster together for the first time",
+    "lingua": "in inglese"
+   }
+  ]
  },
  {
   "id": "f-2026-12-22-146",
@@ -74,7 +114,29 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.gianlucadimarzio.com/interviste-e-storie/frosinone-abraham-possibile-affare-gennaio-serie-499647",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Un nuovo bomber per Alvini: Frosinone, chi è Paulos Abraham"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/frosinone-arriva-abraham-cambia-il-futuro-di-raimondo-cosa-puo-succedere/bltb4db2f79055f1df7",
+    "sito": "Calciomercato.com",
+    "titolo": "Frosinone, arriva Abraham: cambia il futuro di Raimondo? Cosa può succedere"
+   },
+   {
+    "url": "https://www.fantacalcio.it/news/calcio-italia/21_12_2026/frosinone-colpo-chiuso-attacco-fatta-paulos-abraham-502350",
+    "sito": "Fantacalcio",
+    "titolo": "Frosinone, colpo chiuso in attacco: fatta per Paulos Abraham"
+   },
+   {
+    "url": "https://www.fantamaster.it/flash-frosinone-e-fatta-abraham-arriva-subito-19-gol-in-stagione/",
+    "sito": "Fantamaster",
+    "titolo": "Frosinone, è fatta: Abraham arriva subito, 19 gol in stagione"
+   }
+  ]
  },
  {
   "id": "f-2026-12-22-211",
@@ -97,7 +159,14 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.ilsole24ore.com/art/iphone-sotto-attacco-cosa-sappiamo-finora-e-come-difendersi-AJjpU5sC",
+    "sito": "Il Sole 24 Ore",
+    "titolo": "iPhone sotto attacco. Cosa sappiamo finora e come difendersi"
+   }
+  ]
  },
  {
   "id": "f-2026-12-22-101",
@@ -124,7 +193,33 @@
    "licenza": "Immagine ufficiale",
    "url_licenza": null,
    "pagina": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6"
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6",
+    "sito": "Anthropic",
+    "titolo": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "sito": "The Verge",
+    "titolo": "Anthropic debuts new models with controversial restrictions on AI research",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "sito": "Anthropic",
+    "titolo": "Expanding our safeguards on AI research",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "sito": "Anthropic",
+    "titolo": "Piloting a speed limit on AI self-improvement",
+    "lingua": "in inglese"
+   }
+  ]
  },
  {
   "id": "f-2026-12-21-197",
@@ -148,7 +243,27 @@
    "licenza": "Immagine ufficiale",
    "url_licenza": null,
    "pagina": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+    "sito": "Engadget",
+    "titolo": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://digitaltrends.com/computing/metas-muse-will-soon-share-what-it-knows-about-you-with-facebook-and-instagram",
+    "sito": "Digital Trends",
+    "titolo": "Meta’s Muse will soon share what it knows about you with Facebook and Instagram",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
+    "sito": "MacRumors",
+    "titolo": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
+    "lingua": "in inglese"
+   }
+  ]
  },
  {
   "id": "f-2026-12-21-217",
@@ -176,7 +291,21 @@
    "licenza": "Immagine ufficiale",
    "url_licenza": null,
    "pagina": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping?utm_source=rss"
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+    "sito": "The Verge",
+    "titolo": "Instinct is the first AI agent given access to Amazon listings",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "sito": "TechCrunch",
+    "titolo": "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
+    "lingua": "in inglese"
+   }
+  ]
  },
  {
   "id": "f-2026-12-21-209",
@@ -200,7 +329,20 @@
    "licenza": "Immagine ufficiale",
    "url_licenza": null,
    "pagina": "https://openai.com/it-IT/index/voyager"
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "sito": "TechCrunch",
+    "titolo": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.dday.it/redazione/59988/arrivano-i-modelli-voyager-di-openai-il-primo-e-il-potentissimo-gpt-6-ada",
+    "sito": "DDay.it",
+    "titolo": "Arrivano i modelli Voyager di OpenAI, il primo è il potentissimo GPT-Ada"
+   }
+  ]
  },
  {
   "id": "f-2026-12-21-033",
@@ -226,7 +368,15 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "sito": "The Verge",
+    "titolo": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "lingua": "in inglese"
+   }
+  ]
  },
  {
   "id": "f-2026-12-21-032",
@@ -252,7 +402,49 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.gianlucadimarzio.com/calciomercato/napoli-agente-rrahmani-incontro-500902",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Rrahmani-Besiktas, incontro tra l’agente e il Napoli: le ultime"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/18-12-2026/napoli-rrahmani-besiktas-cessione-cifre-dettagli.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Rrahmani verso l'addio al Napoli: c'è il Besiktas di Italiano, ecco le cifre. Poi toccherà a..."
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/napoli-rrahmani-non-convocato-contro-l-atalanta-l-addio-si-avvicina-chi-lo-vuole-le-cifre-dell-operazione/blt2b93cebeec759cf9",
+    "sito": "Calciomercato.com",
+    "titolo": "Napoli, Rrahmani non convocato contro l’Atalanta: l’addio si avvicina, chi lo vuole, le cifre dell’operazione"
+   },
+   {
+    "url": "https://www.sosfanta.com/news/rrahmani-romano-napoli-addio-gennaio/",
+    "sito": "SOS Fanta",
+    "titolo": "Romano - Rrahmani, ecco chi si è mosso davvero e la posizione del Napoli"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/rrahmani-besiktas-chiesta-la-cessione-al-napoli-contatti-con-il-club-turco/bltfa94447171543b89",
+    "sito": "Calciomercato.com",
+    "titolo": "Rrahmani-Besiktas, chiesta la cessione al Napoli: contatti con il club turco"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/20-12-2026/atalanta-napoli-allegri-il-tweet-del-presidente-non-commento.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Manna: \"Rrahmani e De Bruyne hanno deciso di andarsene\". Allegri: \"Il tweet del presidente? Non commento\""
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/news-calcio/napoli-allegri-dichiarazioni-post-atalanta-serie-a-500992",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Napoli, Allegri: \"Rrahmani voleva andare via, poi Lucca e De Bruyne. La società farà le proprie valutazioni\""
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/napoli-cosa-succede-con-de-bruyne-lucca-e-rrahmani-le-ultime-sul-futuro-dopo-le-parole-di-manna/bltb6bcfcf7193699ee",
+    "sito": "Calciomercato.com",
+    "titolo": "Napoli, cosa succede con De Bruyne, Lucca e Rrahmani: le ultime sul futuro dopo le parole di Manna"
+   }
+  ]
  },
  {
   "id": "f-2026-12-21-001",
@@ -283,7 +475,54 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.calciomercato.com/notizie/napoli-allegri-il-mio-futuro-chiedete-al-presidente-e-de-laurentiis-telefona-a-dazn-in-diretta-max-resta/blt64daf766c08e37b1",
+    "sito": "Calciomercato.com",
+    "titolo": "Incredibile Napoli, De Laurentiis telefona in diretta a DAZN: \"Allegri rimane con noi\""
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/20-12-2026/de-laurentiis-conferma-allegri-e-chiama-diletta-leotta-in-diretta.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "De Laurentiis show, chiama Leotta in diretta: \"Allegri resta!\". Punge Ferrara e twitta contro Rafa Marin e Lang"
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/news-calcio/napoli-de-laurentiis-conferma-allegri-500994",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "De Laurentiis conferma Allegri: \"Rimane al Napoli\""
+   },
+   {
+    "url": "https://www.ilnapolista.it/2026/12/anche-lang-spara-su-allegri-napoli-difensivo-non-adatto-al-mio-gioco-vedremo-cosa-portera-il-mercato-invernale/",
+    "sito": "Il Napolista",
+    "titolo": "Anche Lang spara su Allegri: \"Napoli difensivo, non adatto al mio gioco. Vedremo cosa porterà il mercato invernale\""
+   },
+   {
+    "url": "https://sport.quotidiano.net/calcio/atalanta/atalanta-napoli-2-2-hojlund-e-mctominay-illudono-gli-azzurri-allegri-a-rischio-95e3e430",
+    "sito": "Quotidiano Sportivo",
+    "titolo": "Napoli, De Laurentiis show: attacca Marin e Lang sui social, chiama Diletta Leotta in diretta tv e conferma Allegri"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/napoli-sfogo-di-de-laurentiis-ferrara-lo-spogliatoio-una-polveriera/blt21e23184fb9f5786",
+    "sito": "Calciomercato.com",
+    "titolo": "Napoli, sfogo di De Laurentiis. Ferrara: \"Lo spogliatoio una polveriera\""
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/napoli-spinazzola-il-tweet-di-de-laurentiis-difendero-sempre-i-miei-compagni/blt330358010cb130b8",
+    "sito": "Calciomercato.com",
+    "titolo": "Napoli, Spinazzola: \"Il tweet di De Laurentiis? Difenderò sempre i miei compagni\""
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/napoli-adani-sul-tweet-di-de-laurentiis-non-e-stato-un-brutto-gesto-vi-spiego-perche-poi-la-frecciata-ad-allegri/blt8cee4f7a8bc0037d",
+    "sito": "Calciomercato.com",
+    "titolo": "Napoli, Adani sul tweet di De Laurentiis: \"Non è stato un brutto gesto, vi spiego perché\". Poi la frecciata ad Allegri"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/atalanta-napoli-behrami-su-allegri-gli-piace-essere-protagonista-ma-ai-giocatori-da-fastidio/bltf1ec042220f18dc7",
+    "sito": "Calciomercato.com",
+    "titolo": "Atalanta-Napoli, Behrami su Allegri: \"Gli piace essere protagonista, ma ai giocatori dà fastidio\""
+   }
+  ]
  },
  {
   "id": "f-2026-12-20-022",
@@ -310,7 +549,49 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.acffiorentina.com/news/le-parole-del-ds-paratici-dopo-il-bologna",
+    "sito": "Fiorentina",
+    "titolo": "Le parole del DS Paratici dopo il Bologna"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/20-12-2026/fiorentina-vanoli-esonerato-paratici-conferma-allenatore.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Paratici: \"Vanoli resta. Niente panico, ma avere solo 12 punti è inaccettabile\""
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/fiorentina-sconfitta-e-contestata-paratici-vanoli-resta-non-siamo-spaventati-e-sul-mercato/bltf5a4284a658f6bc1",
+    "sito": "Calciomercato.com",
+    "titolo": "Fiorentina sconfitta e contestata, Paratici: \"Vanoli resta, non siamo spaventati. E sul mercato...\""
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/fiorentina-crisi-paratici-raffredda-mercato-non-posso-10-acquisti-sessione-2305708",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Fiorentina in crisi ma Paratici raffredda sul mercato: \"Non posso fare 10 acquisti a sessione\""
+   },
+   {
+    "url": "https://www.fantamaster.it/esonero-vanoli-fiorentina-annuncio-paratici-allenatore/",
+    "sito": "Fantamaster",
+    "titolo": "Fiorentina, esonero Vanoli: arriva l’annuncio di Paratici"
+   },
+   {
+    "url": "https://tg24.sky.it/sport/2026/09/07/fiorentina-vanoli-allenatore",
+    "sito": "Sky TG24",
+    "titolo": "Fiorentina, ufficiale Vanoli nuovo allenatore al posto di Grosso"
+   },
+   {
+    "url": "https://www.365scores.com/it/news/serie-a/fiorentina-paratici-conferma-vanoli-viola-17a-con-34-gol-subiti/",
+    "sito": "365Scores",
+    "titolo": "Fiorentina, Paratici conferma Vanoli: viola 17ª con 34 gol subiti"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/altre-notizie/fragile-spenta-contestata-punto-ritorno-fiorentina-2305929",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Fragile, spenta e contestata: il punto di non ritorno della Fiorentina"
+   }
+  ]
  },
  {
   "id": "f-2026-12-19-177",
@@ -336,7 +617,24 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/ricercatore-di-google-si-dimette-e-lancia-lallarme-su-una-chernobyl-dellia_9e70cd2d-d738-4d99-8069-74a0d814983f.html",
+    "sito": "ANSA",
+    "titolo": "Ricercatore di Google si dimette e lancia l'allarme su una 'Chernobyl dell'IA'"
+   },
+   {
+    "url": "https://www.ilfattoquotidiano.it/2026/12/19/chernobyl-intelligenza-artificiale-neel-nanda-deepmind-google/8607796/",
+    "sito": "Il Fatto Quotidiano",
+    "titolo": "\"Rischiamo una Chernobyl dell'IA\": si dimette da Google DeepMind"
+   },
+   {
+    "url": "https://www.adnkronos.com/economia/ia-allarme-chernobyl-ricercatore-google_7wy0PYfVnDcByNQ5uJGJ36",
+    "sito": "Adnkronos",
+    "titolo": "Ai, ritorna l'allarme 'Chernobyl': si dimette ricercatore Google che decifra il linguaggio dei modelli"
+   }
+  ]
  },
  {
   "id": "f-2026-12-19-167",
@@ -364,7 +662,15 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "sito": "TechCrunch",
+    "titolo": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "lingua": "in inglese"
+   }
+  ]
  },
  {
   "id": "f-2026-12-19-105",
@@ -390,7 +696,27 @@
    "licenza": "Immagine ufficiale",
    "url_licenza": null,
    "pagina": "https://www.anthropic.com/conjectures"
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.anthropic.com/conjectures",
+    "sito": "Anthropic",
+    "titolo": "Introducing Claude Conjectures",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/",
+    "sito": "Fortune",
+    "titolo": "Anthropic’s AI agents make tens of thousands of possible biology breakthroughs",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
+    "sito": "The Next Web",
+    "titolo": "Anthropic offers $100M to test hundreds of biology ideas found by Claude",
+    "lingua": "in inglese"
+   }
+  ]
  },
  {
   "id": "f-2026-12-19-119",
@@ -418,6 +744,53 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "fonti": [
+   {
+    "url": "https://www.fantacalcio.it/news/calcio-italia/19_12_2026/milan-grave-infortunio-al-ginocchio-per-gila-la-nota-ufficiale-dei-rossoneri-502274",
+    "sito": "Fantacalcio",
+    "titolo": "Milan, grave infortunio al ginocchio per Gila: la nota ufficiale dei rossoneri"
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/news-calcio/milan-grave-infortunio-gila-barella-500927",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Milan-Como, grave infortunio per Gila: esce in barella"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/pari-milan-como-felice-inter-lazio-dramma-mario-gila-stagione-finita-2305509",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Il pari tra Milan e Como fa felice Inter e Lazio. Dramma Mario Gila, stagione finita"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Milan/19-12-2026/infortunio-mario-gila-rodolfo-tavana-fuori-almeno-sei-mesi-operato-subito.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Tavana: \"Gila, brutto infortunio. È lo stesso di Ronaldo il Fenomeno. Può tornare al 100%, ma dipende da...\""
+   },
+   {
+    "url": "https://www.repubblica.it/sport/calcio/serie-a/milan/2026/12/19/news/gila_infortunio_milan_como-425810968/",
+    "sito": "la Repubblica",
+    "titolo": "Gila si rompe il tendine rotuleo in Milan-Como. Duro Maignan: “L’arbitro doveva intervenire prima”"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/nico-paz-non-sono-d-accordo-con-maignan-su-gila-sono-cose-che-succedono-caqueret-non-l-ha-fatto-apposta/blt8bfd73ed5a5c9f25",
+    "sito": "Calciomercato.com",
+    "titolo": "Nico Paz: \"Non sono d'accordo con Maignan su Gila, sono cose che succedono. Caqueret non l'ha fatto apposta\""
+   },
+   {
+    "url": "https://www.fantamaster.it/infortunio-gila-milan-prima-diagnosi-ultime-notizie-2026-2027/",
+    "sito": "Fantamaster",
+    "titolo": "FLASH | Milan, novità sulle condizioni di Gila: il comunicato del club rossonero"
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/news-calcio/gila-milan-infortunio-tempi-di-recupero-mercato-500948",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Milan, stop di 8-10 mesi per Gila: sul mercato si cerca un centrale di piede destro"
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/news-calcio/milan-amorim-dichiarazioni-post-milan-serie-a-500926",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Milan, Amorim: \"Non parlo di arbitri. Gila è la nota dolente di oggi\""
+   }
+  ]
  }
 ]
