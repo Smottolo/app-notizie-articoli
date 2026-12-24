@@ -1,5 +1,44 @@
 [
  {
+  "id": "f-2026-12-24-039",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-24T12:03",
+  "titolo": "Tesla consegna il primo Cybercab a un cliente privato a Austin",
+  "sommario": "Il 23 dicembre 2026 Tesla ha consegnato il primo Cybercab a un cliente esterno. L'auto è arrivata da sola a casa dell'acquirente, Matt Holm.",
+  "paragrafi": [
+   "Tesla ha consegnato il primo Cybercab a un cliente esterno. L'annuncio è di Elon Musk, CEO di Tesla, che lo ha dato il 23 dicembre 2026 su X. L'acquirente è Matt Holm, fondatore del Tesla Owners Club of Austin, e la consegna è avvenuta a Austin, in Texas.",
+   "Il Cybercab è arrivato da solo dalla Gigafactory fino a casa di Holm, che ha pubblicato su X un video dell'arrivo. Il veicolo ha due posti e non ha i comandi tradizionali. Prevede un abbonamento all'autonomia da 299 dollari al mese e può circolare solo nell'area del servizio robotaxi di Tesla, cioè il servizio di taxi senza conducente dell'azienda.",
+   "Holm ha scritto su X che vuole usare il Cybercab per accompagnare clienti a Austin.",
+   "La consegna arriva due mesi dopo l'annuncio fatto da Tesla nella presentazione dei risultati trimestrali: l'azienda aveva detto che avrebbe iniziato a vendere il Cybercab entro fine anno, partendo in piccolo.",
+   "Sulla certificazione del veicolo c'è un'indagine in corso. La NHTSA ha annunciato che esaminerà il processo e i dati tecnici con cui Tesla ha certificato il Cybercab.",
+   "Sul significato della consegna ci sono valutazioni diverse. Secondo The Verge, firmata da Andrew J. Hawkins, la consegna soddisfa «tecnicamente» la promessa di Musk di vendere ai privati prima del 2027. Lo stesso articolo sostiene che l'utilità di un'auto con questi limiti non sia chiara e che restino molte domande su un veicolo senza comandi di emergenza umani messo in mani private. Musk, riporta TechCrunch, aveva detto che il Cybercab è pensato come veicolo da ride-hailing, cioè per il servizio di trasporto su richiesta, e non come auto da possedere."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-24-039.jpg",
+   "tipo": "foto",
+   "didascalia": "Un Tesla Cybercab, fotografato nel novembre 2026",
+   "inquadratura": "centro",
+   "autore": "매일 누군가가 도둑맞을 때마다",
+   "licenza": "CC0",
+   "url_licenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_font_right_20261126.jpg"
+  },
+  "fonti": [
+   {
+    "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+    "sito": "The Verge",
+    "titolo": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+    "sito": "TechCrunch",
+    "titolo": "Tesla delivers its first Cybercab to a private customer",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-24-001",
   "sezione": "calcio",
   "uscito": "2026-12-24T12:02",
