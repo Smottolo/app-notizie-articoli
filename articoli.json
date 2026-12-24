@@ -1,5 +1,45 @@
 [
  {
+  "id": "f-2026-12-20-024",
+  "sezione": "calcio",
+  "uscito": "2026-12-24T12:05",
+  "titolo": "Milan, Gila operato al ginocchio: fuori fino alla prossima stagione",
+  "sommario": "Al difensore del Milan è stato riparato il tendine rotuleo del ginocchio sinistro: non rientrerà prima della prossima stagione. Secondo i giornali, il club cerca un sostituto a gennaio.",
+  "paragrafi": [
+   "Mario Gila è stato operato al ginocchio sinistro e resterà fuori per il resto della stagione. Il Milan lo ha comunicato il 20 dicembre, definendo l'intervento \"perfettamente riuscito\". Il difensore si era fatto male in Milan-Como, finita 1-1 a San Siro, dopo uno scontro con Caqueret, ed era uscito dal campo in barella.",
+   "L'operazione si è svolta all'Ospedale Galeazzi-Sant'Ambrogio di Milano. Il dottor Roberto Pozzoni, assistito dai dottori Marco Galli e Giovanni Ravasio, ha riparato il tendine rotuleo, che sta nella parte anteriore del ginocchio. Ha poi eseguito una plastica capsulare, cioè un intervento sulla capsula che avvolge l'articolazione. La riabilitazione comincia nei prossimi giorni. Il club prevede il ritorno all'attività agonistica nella prossima stagione, senza indicare una data più precisa.",
+   "Con Gila fuori, la difesa del Milan resta corta. Contro il Como il suo posto lo ha preso Fikayo Tomori, che ha anche fornito l'assist per il gol di Pulisic. Inoltre Gabbia è ancora in recupero dal suo infortunio. Dopo la partita il proprietario Gerry Cardinale ha detto: \"L'infortunio di Gila avrà un peso nelle nostre scelte\". Secondo la Gazzetta dello Sport, per qualità tecniche e leadership Gila è di fatto insostituibile.",
+   "Il mercato di gennaio è quindi il passaggio in cui il direttore sportivo Markus Krosche e l'allenatore Ruben Amorim potrebbero intervenire. Per ora si tratta solo di indiscrezioni, e il club non ha confermato nulla. Secondo la Gazzetta, il Milan guarderebbe a Tiago Gabriel del Lecce, a Marcandalli del Genoa e a Ganiou del Lens, 21 anni, valutato 30 milioni. Secondo TuttoMercatoWeb, invece, il club potrebbe prendere due difensori e il preferito sarebbe Gonçalo Inacio dello Sporting, valutato circa 40 milioni."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-20-024-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.acmilan.com/it/news/articoli/media/2026-12-20/comunicato-ufficiale-mario-gila",
+    "sito": "Milan",
+    "titolo": "Operazione Mario Gila: il comunicato ufficiale"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Calciomercato/Milan/21-12-2026/milan-ganiou-obiettivo-difesa-infortunio-gila.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Il Milan corre ai ripari in difesa: c'è Tiago Gabriel, spunta l'idea Ganiou. Ma occhi anche su..."
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/milan-difesa-acquisti-guarda-all-estero-guinou-sylla-solo-punto-2306171",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Milan, per la difesa ora due acquisti. Si guarda sempre all’estero con Ganiou e Sylla nel mirino"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-24-039",
   "sezione": "tecnologia",
   "uscito": "2026-12-24T12:03",
