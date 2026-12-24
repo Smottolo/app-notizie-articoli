@@ -1,5 +1,62 @@
 [
  {
+  "id": "f-2026-12-24-001",
+  "sezione": "calcio",
+  "uscito": "2026-12-24T12:02",
+  "titolo": "Fiorentina, Mastantuono scontento dell'impiego: contatto con il Real Madrid",
+  "sommario": "Il giocatore ha espresso alla società il proprio malcontento dopo due panchine iniziali. La Fiorentina ha sentito il Real Madrid per capire la soluzione migliore.",
+  "paragrafi": [
+   "Franco Mastantuono ha espresso alla Fiorentina il proprio malcontento per l'impiego, e il club viola ha avuto un contatto con il Real Madrid per capire quale sia la soluzione migliore. Il giocatore, classe 2007, è arrivato in estate in prestito secco dal club spagnolo.",
+   "Il malumore arriva dopo le ultime due partite, contro Napoli e Bologna, in cui Mastantuono non è partito titolare. Con la Fiorentina ha segnato 4 gol in stagione ed è il sesto giocatore più impiegato della rosa allenata da Paolo Vanoli.",
+   "Sul futuro del prestito circolano indiscrezioni non confermate. Secondo la Gazzetta dello Sport, dalla Spagna non escludono che il Real Madrid voglia interromperlo già a gennaio e fargli finire la stagione altrove, sempre a titolo temporaneo. Anche Gianlucadimarzio.com scrive che il prestito può concludersi in anticipo. Secondo Calciomercato.com, che cita violanews.com, la Fiorentina starebbe verificando con il Real se ci siano i margini per tenere il giocatore fino a giugno. In caso di rientro a Madrid, i viola dovrebbero cercare un esterno offensivo.",
+   "Fantamaster, che cita Sky Sport, parla di un addio anticipato a gennaio come ipotesi al momento remota ma non da escludere. Sempre secondo questa ricostruzione, Vanoli vorrebbe continuare a puntare su di lui.",
+   "Il giornalista Matteo Moretto, sul canale YouTube di Fabrizio Romano, ha detto che non è questa la notizia: Mastantuono non lascerà la Fiorentina a gennaio. Ci saranno però valutazioni e dialoghi tra i club sul rendimento del giocatore, che per il Real Madrid è stato \"altalenante\": ha fatto bene, ma non benissimo.",
+   "Finora non ci sono conferme ufficiali né dalla Fiorentina né dal Real Madrid."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-24-001-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/23-12-2026/mastantuono-addio-fiorentina-cosa-succede-real-madrid.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Mastantuono-Fiorentina, è già finita? Esplode il caso e il Real Madrid..."
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/contatto-fiorentina-real-mastantuono-scontento-tornare-spagna-2306814",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Contatto tra Fiorentina e Real: Mastantuono è scontento e può già tornare in Spagna"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/fiorentina-esplode-il-caso-mastantuono-il-giocatore-non-e-soddisfatto-del-suo-impiego-contatto-tra-paratici-e-il-real-madrid/blt0b04a488beba33e4",
+    "sito": "Calciomercato.com",
+    "titolo": "Fiorentina, esplode il caso Mastantuono: il giocatore non è soddisfatto del suo impiego, contatto tra Paratici e il Real Madrid"
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/calciomercato/mastantuono-impiego-fiorentina-prestito-interrotto-real-madrid-501098",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Mastantuono scontento del proprio impiego alla Fiorentina: il prestito può essere interrotto"
+   },
+   {
+    "url": "https://www.fantamaster.it/caso-mastantuono-fiorentina-real-madrid-contatti-addio-gennaio/",
+    "sito": "Fantamaster",
+    "titolo": "Scoppia il caso Mastantuono: contatti tra Fiorentina e Real Madrid"
+   },
+   {
+    "url": "https://www.sosfanta.com/squadra/fiorentina/real-non-felice-gestione-mastantuono-contatti-fiorentina-situazione-gennaio/",
+    "sito": "SOS Fanta",
+    "titolo": "Real non contento della gestione di Mastantuono, contatti con la Fiorentina"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-23-177",
   "sezione": "calcio",
   "uscito": "2026-12-24T11:59",
