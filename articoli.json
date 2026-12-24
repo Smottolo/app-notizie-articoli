@@ -1,5 +1,45 @@
 [
  {
+  "id": "f-2026-12-24-038",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-24T07:24",
+  "titolo": "SpaceX ha limitato Starlink in Ucraina a ottobre per i droni",
+  "sommario": "SpaceX ha spiegato di aver limitato a ottobre i collegamenti Starlink in Ucraina per i dispositivi in rapido movimento, parlando di «uso non autorizzato». L'ambasciata ucraina a Washington contesta la ricostruzione.",
+  "paragrafi": [
+   "SpaceX ha limitato a ottobre i collegamenti Starlink, il servizio di internet via satellite dell'azienda, in Ucraina per i dispositivi in rapido movimento. Lo ha spiegato in un post ufficiale, di cui riferisce The Verge. Secondo The Verge e Al Jazeera, il limite è entrato in vigore a metà ottobre.",
+   "Nel post SpaceX distingue il servizio commerciale Starlink dallo Space Data Network del governo USA, che usa satelliti Starshield di proprietà del governo. Tra i contratti specifici c'è l'accordo «Starshield Roaming», con 3.500 linee gestite dall'US Air Force per l'Ucraina. Le linee valgono per l'uso terrestre e marittimo, ma non per gli aerei.",
+   "Secondo SpaceX, le linee chiamate «Ukraine Group Service Plan» (UGSP) potevano servire alla guerra con i droni. L'azienda dice che l'uso non autorizzato era «extensive», cioè esteso, anche con Starlink Mini comprati al dettaglio.",
+   "SpaceX ha portato a 80 miglia orarie (mph), circa 129 chilometri orari, la velocità di tutte le comunicazioni basate su Starlink. Ha fatto anche «minor adjustments», cioè piccoli aggiustamenti, sulle linee civili già soggette a limiti più bassi. Poi ha tolto il limite di 80 mph sulle linee UGSP, andando oltre quanto previsto dal contratto, per proteggere i civili ucraini. Restano limiti nelle aree sotto controllo russo.",
+   "L'Ucraina contesta la ricostruzione. Denys Sienik, diplomatico dell'ambasciata ucraina a Washington, ha detto che l'ambasciata non ha ricevuto preavviso. A suo avviso, l'uso con piattaforme aeree a bassa velocità rientra nel contratto tra US Air Force e SpaceX. Sienik ha aggiunto che le limitazioni sono coincise con una significativa escalation degli attacchi aerei russi contro l'Ucraina.",
+   "Secondo Al Jazeera, Elon Musk ha scritto su X che l'esercito ucraino ha violato i termini di servizio di Starlink usandolo per attacchi con droni offensivi.",
+   "Il post di SpaceX non dice chi abbia preso la decisione."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-24-038-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+    "sito": "The Verge",
+    "titolo": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+    "sito": "aljazeera.com",
+    "titolo": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-20-024",
   "sezione": "calcio",
   "uscito": "2026-12-23T19:46",
