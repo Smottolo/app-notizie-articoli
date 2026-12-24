@@ -1,5 +1,35 @@
 [
  {
+  "id": "f-2026-12-24-002",
+  "sezione": "calcio",
+  "uscito": "2026-12-24T19:20",
+  "titolo": "Mercato, Inter e Napoli su Varela del Monza, secondo la Gazzetta",
+  "sommario": "Secondo la Gazzetta dello Sport, Inter e Napoli sono le società italiane più interessate all'attaccante del Monza. Il Monza vorrebbe tenerlo almeno fino a fine stagione.",
+  "paragrafi": [
+   "Gustavo Varela, attaccante del Monza, è nel mirino di Inter e Napoli. Secondo la Gazzetta dello Sport, riportata da Calciomercato.com, sono le due società italiane più interessate al giocatore.",
+   "Sempre secondo la Gazzetta, le due società si sono già mosse e avrebbero sondato le richieste del Monza e del giocatore. Si tratta di un'indiscrezione, non confermata dai club.",
+   "Il Monza, scrive la Gazzetta, vorrebbe tenere Varela almeno fino a fine stagione.",
+   "L'Inter, per il quotidiano, vorrebbe chiudere l'affare a gennaio e lasciare Varela in prestito al Monza fino a giugno. La Gazzetta definisce questa formula \"la migliore per le parti in causa\"."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-24-002-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.calciomercato.com/notizie/l-inter-vuole-varela-per-giugno-il-napoli-a-gennaio-chi-e-la-favorita-e-le-condizioni-del-monza/blt5832a90b59d713f1",
+    "sito": "Calciomercato.com",
+    "titolo": "L'Inter vuole Varela per giugno, il Napoli a gennaio: chi è la favorita e le condizioni del Monza"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-24-146",
   "sezione": "tecnologia",
   "uscito": "2026-12-24T13:21",
