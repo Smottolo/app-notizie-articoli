@@ -1,5 +1,46 @@
 [
  {
+  "id": "f-2026-12-23-177",
+  "sezione": "calcio",
+  "uscito": "2026-12-24T11:59",
+  "titolo": "Figc, primo Consiglio con Galliani: rinviata l'elezione dei vicepresidenti",
+  "sommario": "Il 23 dicembre si è tenuto il primo Consiglio Federale con Adriano Galliani presidente. La scelta dei vicepresidenti slitta alla prossima riunione. Galliani ha parlato anche di Nazionale e Club Italia.",
+  "paragrafi": [
+   "Il 23 dicembre 2026 si è tenuto il primo Consiglio Federale della Figc con Adriano Galliani presidente. L'elezione dei vicepresidenti è stata rinviata al prossimo Consiglio Federale. Alla riunione ha partecipato anche Andrea Abodi, ministro per lo Sport.",
+   "Sul rinvio ha parlato lo stesso Galliani. Ha spiegato che non c'era un larghissimo consenso e che ha preferito rimandare la scelta. Ha aggiunto di non voler votare per restare super partes e di essersi «autodefinito un presidente pacificatore». Se non ci sarà unanimità, ha detto, ci saranno una maggioranza e una minoranza.",
+   "Galliani ha poi parlato della Nazionale. Ha detto di sentire Roberto Mancini tre volte al giorno e di avergli chiesto di pensare a vincere l'Europeo del 2028. «Senza un po' di follia non vinci. Siamo l'Italia e dobbiamo pensare in grande», ha dichiarato, richiamando Berlusconi e il Milan.",
+   "Sempre sulla Nazionale, Galliani ha detto di voler aumentare il minutaggio dei giovani convocabili, con criteri premiali, anche aggressivi.",
+   "Galliani ha deciso inoltre di tenere la presidenza del Club Italia."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-23-177-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.gazzetta.it/Calcio/Nazionale/23-12-2026/galliani-italia-sento-mancini-tre-volte-al-giorno.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Galliani: \"Dico 3 volte al giorno a Mancini che deve vincere l'Europeo. Faremo come i romani con Cartagine...\""
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/news-calcio/galliani-consiglio-federale-figc-dichiarazioni-501082",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Galliani: \"Mancini ogni giorno deve pensare di vincere gli Europei. In primavera la lista di stadi per Euro2032\""
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/ricetta-galliani-italia-mondiale-serve-follia-berlusconi-milan-2306730",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "La ricetta di Galliani per l'Italia al Mondiale: \"Serve follia, come con Berlusconi al Milan\""
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-23-303",
   "sezione": "tecnologia",
   "uscito": "2026-12-24T11:57",
