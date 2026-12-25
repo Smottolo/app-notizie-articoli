@@ -1,5 +1,106 @@
 [
  {
+  "id": "f-2026-12-25-186",
+  "sezione": "economia",
+  "uscito": "2026-12-25T20:25",
+  "titolo": "Inflazione Usa al 3,8% a novembre, core ai massimi da tre anni",
+  "sommario": "L'indice Pce generale è sceso di un decimale rispetto a ottobre, ma supera il 3,7% atteso dagli analisti. La componente core, che esclude energia e alimentari, è al 3,4%, il livello più alto da tre anni.",
+  "paragrafi": [
+   "A novembre l'indice Pce, che misura i prezzi della spesa per consumi personali negli Stati Uniti, è salito del 3,8% su base annua. Il dato, diffuso mercoledì 23 dicembre dal Bureau of Economic Analysis, supera il 3,7% atteso dagli analisti. Rispetto a ottobre, rivisto al rialzo al 3,9%, l'indice generale è però sceso di un decimale.",
+   "A crescere è la componente core, cioè quella che esclude energia e alimentari: a novembre è al 3,4%, contro il 3,3% atteso, il livello più alto da tre anni. L'obiettivo di inflazione della Federal Reserve, la banca centrale americana, è il 2%.",
+   "Secondo RTÉ, tra le cause ci sono l'energia dopo la guerra in Iran, i dazi e il boom degli investimenti in intelligenza artificiale, che ha spinto i prezzi di hardware e costruzioni. Anche per Il Messaggero pesano guerra e dazi.",
+   "La Fed ha alzato i tassi di un quarto di punto a dicembre, portandoli al 4-4,25%, dopo un rialzo già a settembre. Indica almeno altri due rialzi nel 2027. La prossima riunione è il 26-27 gennaio. Il presidente della Fed, Kevin Warsh, ha detto che l'inflazione «è stata elevata», ma non sta «deteriorando».",
+   "L'economia intanto cresce: il Pil del terzo trimestre è confermato a +4,3% annualizzato, cioè calcolato come se il ritmo fosse costante per un anno. Il rendimento del Treasury a 10 anni, il titolo di Stato americano a dieci anni, è a 5,02%.",
+   "Sul dato sono arrivati diversi commenti. Chris Zaccarelli, di Northlight Asset Management, ha detto che l'ultimo dato importante dell'anno «conferma ciò che si temeva»: l'inflazione resta molto sopra l'obiettivo e non sembra ancora migliorare. Bret Kenwell, analista di eToro, citato da Il Messaggero, ha spiegato che il rialzo di fine anno dei mercati resta possibile, ma che i dati non giustificano una pausa della Fed a gennaio. Secondo HuffPost Italia, i dati consegnano a Trump l'opposto di ciò che chiede da mesi: un'inflazione di fondo che non scende e una Fed pronta ad alzare ancora i tassi."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-25-186-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+    "sito": "cnbc.com",
+    "titolo": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.rte.ie/news/business/2026/1223/1603931-us-gdpinflation-figures/",
+    "sito": "rte.ie",
+    "titolo": "US Fed's preferred inflation gauge near three year high",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.ilgiornale.it/news/politica-economica/stati-uniti-consumi-in-rialzo-e-linflazione-arriva-al-38/",
+    "sito": "ilgiornale.it",
+    "titolo": "Stati Uniti, consumi in rialzo e l’inflazione arriva al 3,8%"
+   },
+   {
+    "url": "https://www.ilmessaggero.it/economia/news/l_inflazione_usa_sopra_le_stime_ma_non_ferma_rally_di_natale-9969422.html",
+    "sito": "ilmessaggero.it",
+    "titolo": "L’inflazione Usa sopra le stime, ma non ferma il rally di Natale"
+   },
+   {
+    "url": "https://www.expansion.com/economia/2026/12/23/indice-favorito-fed-seguir-inflacion-sube-3-8-noviembre.html",
+    "sito": "expansion.com",
+    "titolo": "El índice favorito de la Fed para seguir la inflación sube al 3,8% en noviembre",
+    "lingua": "in spagnolo"
+   },
+   {
+    "url": "https://www.huffingtonpost.it/economia/2026/12/23/news/inflazione_usa_pil_tassi_fed-23887675/",
+    "sito": "huffingtonpost.it",
+    "titolo": "Buon Natale, Donald. L'inflazione non si placa. E crollano le vendite di case nuove (di M.S. Betti)"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-25-1007",
+  "sezione": "economia",
+  "uscito": "2026-12-25T20:25",
+  "titolo": "Nexi: sottratti dati di carte di circa 42mila transazioni",
+  "sommario": "Secondo Nexi, i dati di carte coinvolti riguardano circa 42mila transazioni, lo 0,0001% dei circa 42 miliardi gestiti ogni anno dal gruppo.",
+  "paragrafi": [
+   "Nexi ha rilevato il 10 dicembre 2026 un accesso non autorizzato a uno dei suoi sistemi. Secondo la società, sono stati sottratti «con un elevato grado di certezza» alcuni dati relativi a transazioni di pagamento, tra cui dati delle carte.",
+   "In un numero limitato di casi sono stati coinvolti anche il codice di sicurezza (CVV) e, in un numero ancora più ridotto, i dati di contatto. Lo scrive Nexi sul proprio sito, come riporta l'ANSA. L'informativa sull'incidente è stata pubblicata il 21 dicembre. Nel pomeriggio del 25 dicembre la società ha diffuso una nota per precisare le dimensioni dell'episodio, con la cifra di 42mila transazioni.",
+   "Per i clienti, Nexi dice di aver informato tutti quelli interessati e i circuiti di pagamento, cioè le reti attraverso cui passano le operazioni con carta. Ha inoltre intensificato i controlli antifrode e ha avvisato le autorità competenti, compreso il Garante per la protezione dei dati personali.",
+   "Secondo Nexi, l'autenticazione forte dei pagamenti, cioè la conferma dell'operazione con notifica sull'app e biometria, rende insufficiente la sola conoscenza dei dati coinvolti per completare le transazioni soggette a questi protocolli. È una valutazione dell'azienda.",
+   "Nexi, interpellata dall'Adnkronos, ha parlato di un numero limitatissimo di transazioni giornaliere coinvolte, «infinitesimale». Ha aggiunto che non c'è alcun allarme o rischio sull'utilizzo delle carte. Non risultano altre dichiarazioni sul caso."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-25-1007-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html",
+    "sito": "ANSA",
+    "titolo": "Nexi: 'L'incidente informatico ha coinvolto solo 42 mila transazioni'"
+   },
+   {
+    "url": "https://www.adnkronos.com/economia/nexi-furto-carte-codice-cvv_6QhpKEBBg0yDTGssCtBQyh",
+    "sito": "Adnkronos",
+    "titolo": "Nexi, attacco informatico il 10 dicembre: \"Rubati dati ma non c'è allarme per operazioni con carte\""
+   },
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-rilevato-un-accesso-non-autorizzato-a-uno-dei-nostri-sistemi_1a816e3d-e3df-40e4-a952-1f9d54288784.html",
+    "sito": "ANSA",
+    "titolo": "Nexi: 'Rilevato un accesso non autorizzato a uno dei nostri sistemi'"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-25-655",
   "sezione": "calcio",
   "uscito": "2026-12-25T19:31",
