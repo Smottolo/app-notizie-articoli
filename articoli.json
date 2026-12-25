@@ -1,5 +1,85 @@
 [
  {
+  "id": "f-2026-12-25-655",
+  "sezione": "calcio",
+  "uscito": "2026-12-25T19:31",
+  "titolo": "De Bruyne verso il PSV Eindhoven, secondo Fabrizio Romano",
+  "sommario": "Secondo Fabrizio Romano, Kevin De Bruyne ha salutato il Napoli prima delle vacanze e la sua destinazione sarebbe il PSV Eindhoven. La notizia è riportata da TuttoMercatoWeb.",
+  "paragrafi": [
+   "Kevin De Bruyne avrebbe lasciato il Napoli. Secondo il giornalista Fabrizio Romano, riportato da TuttoMercatoWeb, il centrocampista ha già salutato squadra, staff e dirigenza prima di partire per le vacanze, con l'idea di non tornare più in Italia. Si tratta di una voce di mercato, non di una notizia ufficiale.",
+   "Sempre secondo Romano, la destinazione di De Bruyne è il PSV Eindhoven. Anche questa informazione viene riportata da TuttoMercatoWeb e non è stata confermata dai club.",
+   "Il sito commenta la vicenda così: l'addio \"sembra sempre più concreto\" e il passaggio al PSV appare \"poco più che una formalità\". Secondo TuttoMercatoWeb, inoltre, De Bruyne non si sarebbe mai sentito del tutto a suo agio nel contesto azzurro."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-25-655-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/de-bruyne-vacanza-testa-psv-belga-salutato-napoli-2307118",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "De Bruyne in vacanza e con la testa al PSV. Il belga ha già salutato Napoli"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-25-031",
+  "sezione": "calcio",
+  "uscito": "2026-12-25T19:31",
+  "titolo": "Mourinho risponde all'interesse del Milan per Endrick",
+  "sommario": "L'allenatore del Real Madrid ha risposto in conferenza stampa all'interesse del Milan per Endrick. Per il Corriere dello Sport, Mourinho ha detto che il giocatore non partirà a gennaio.",
+  "paragrafi": [
+   "Il 19 dicembre, in conferenza stampa, l'allenatore del Real Madrid José Mourinho ha risposto all'interesse del Milan per Endrick. Secondo il Corriere dello Sport, ha detto che il giocatore non lascerà il Real a gennaio e ha criticato il Milan senza nominarlo. «Se la porta era chiusa, ora lo è ancora di più», ha dichiarato. Poi ha aggiunto: «È anti-etico che un grande club storico faccia questo».",
+   "Le parole di Mourinho arrivano dopo una serie di notizie sul Milan. Il 17 dicembre Tuttosport, che cita il quotidiano spagnolo As, ha scritto che il club avrebbe offerto 80 milioni di euro, con una recompra da circa 100 milioni per il Real Madrid, sul modello dell'operazione tra Como e Nico Paz. Sempre secondo Tuttosport, il Real avrebbe rifiutato. Il giorno dopo il giornale ha scritto che il Milan segue da settimane la situazione e che Gerry Cardinale ha fatto capire che il club è pronto a muoversi se si presenterà un'occasione concreta.",
+   "Anche Endrick si è espresso più volte. L'11 novembre, in un'intervista ad As riportata da Sky Sport, aveva detto: «Non so cosa accadrà a gennaio, chiedo solo il meglio per la mia carriera». Il 17 dicembre, dopo il 3-1 del Real Madrid sul campo del Real Ávila in Coppa del Re, ha dichiarato: «Voglio andare via», come riporta Tuttosport.",
+   "Sul possibile approdo a Milano è intervenuto a TuttoMercatoWeb anche Stefano Eranio, ex giocatore del Milan. «Lo prenderei oggi, è un giocatore proprio da Milan», ha detto. Secondo Eranio, Endrick «vorrebbe il Milan ma c'è di mezzo il Real Madrid».",
+   "Per Tuttosport, la rottura pubblica del giocatore rende l'opportunità per il Milan più concreta. Secondo il giornale, saranno i prossimi giorni a dire se la strada verso Milano si aprirà."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-25-031-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/milan/2026/12/19-153400299/mourinho_e_la_dura_stoccata_al_milan_endrick_parlano_sempre_di_lui_non_si_comportano_da_grande_club",
+    "sito": "corrieredellosport.it",
+    "titolo": "Mourinho e la dura stoccata al Milan: \"Endrick? Parlano sempre di lui, non si comportano da grande club\""
+   },
+   {
+    "url": "https://www.tuttosport.com/news/calcio/serie-a/milan/2026/12/17-153366091/endrick_mourinho_dice_ancora_no_il_real_rifiuta_l_offerta_del_milan",
+    "sito": "tuttosport.com",
+    "titolo": "Endrick, Mourinho dice ancora no: il Real rifiuta l'offerta del Milan"
+   },
+   {
+    "url": "https://sport.sky.it/calciomercato/2026/11/11/endrick-real-madrid-intervista",
+    "sito": "Sky Sport",
+    "titolo": "Endrick: 'Voglio solo giocare, non so cosa succederà a gennaio'"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/eranio-dubbi-endrick-prendere-giocatore-milan-2307120",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Eranio non ha dubbi: \"Endrick da prendere, è proprio un giocatore da Milan\""
+   },
+   {
+    "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/18-153373896/endrick_esce_allo_scoperto_voglio_lasciare_il_real_madrid_cosa_succede_con_il_milan",
+    "sito": "tuttosport.com",
+    "titolo": "Endrick esce allo scoperto! \"Voglio lasciare il Real Madrid\", cosa succede con il Milan"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-25-284",
   "sezione": "economia",
   "uscito": "2026-12-25T13:34",
