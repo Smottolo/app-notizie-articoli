@@ -1,5 +1,67 @@
 [
  {
+  "id": "f-2026-12-24-186",
+  "sezione": "calcio",
+  "uscito": "2026-12-25T20:28",
+  "titolo": "Scamacca, l'Atalanta lo tiene stretto; per Tuttosport Juventus e Milan lo valutano",
+  "sommario": "Il direttore sportivo Cristiano Giuntoli ha definito Scamacca un calciatore molto importante per l'Atalanta. Secondo Tuttosport, Juventus e Milan lo seguono in vista del mercato di gennaio.",
+  "paragrafi": [
+   "Alla vigilia del mercato invernale, che si apre lunedì 28 dicembre 2026, il nome di Scamacca torna nelle voci di mercato. L'Atalanta lo considera un giocatore da tenere, mentre secondo Tuttosport Juventus e Milan lo stanno valutando.",
+   "Cristiano Giuntoli, direttore sportivo dell'Atalanta (nominato dal club il 30 maggio 2026), ha parlato giovedì 17 dicembre a Sky Sport, prima della partita con il Mjällby. Secondo quanto riporta Tuttosport, ha detto che Scamacca è «un calciatore molto importante che ci teniamo stretto». Ha aggiunto che il club resta attento alle opportunità di mercato.",
+   "Quella sera Scamacca ha segnato una doppietta, al 7' e all'87' (assist di Pašalić), nel 4-0 dell'Atalanta a Bergamo nell'ultima giornata della fase a campionato di Conference League. Gli altri gol sono di Samardžić (24') ed Éderson su rigore (43'). Con questa vittoria l'Atalanta ha chiuso al terzo posto con 13 punti e passa direttamente agli ottavi di finale.",
+   "Sul fronte Juventus, Tuttosport ha scritto l'11 novembre che Scamacca è un nome nuovo nella lista del club per l'attacco e che piace a Spalletti, in cerca di una punta di riferimento. Sempre secondo il giornale, l'amministratore delegato Giovanni Carnevali, con cui Scamacca ha lavorato al Sassuolo, fa da garante dell'operazione. Frederic Massara, Chief Football Officer della Juventus dal 7 luglio 2026, e Giuntoli, che lavora all'Atalanta e non alla Juventus, ne discuteranno in vista di gennaio, sempre secondo Tuttosport.",
+   "Il 18 dicembre Tuttosport ha scritto che anche il Milan valuta Scamacca come alternativa a Endrick, insieme a Kalimuendo e Balogun."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-24-186-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.tuttosport.com/news/calcio/serie-a/atalanta/2026/12/17-153368009/scamacca_ce_lo_teniamo_all_atalanta_giuntoli_spegne_le_sirene_mercato",
+    "sito": "tuttosport.com",
+    "titolo": "\"Scamacca ce lo teniamo all'Atalanta\", Giuntoli spegne le sirene mercato"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-mjallby-4-0-pagelle-scamacca-spolvero-samardzic-2304851",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Atalanta-Mjallby 4-0, le pagelle: Scamacca in grande spolvero, bene anche Ederson"
+   },
+   {
+    "url": "https://en.atalanta.it/news/atalanta-appoint-cristiano-giuntoli-as-the-club-s-new-sporting-director",
+    "sito": "Atalanta",
+    "titolo": "Atalanta appoint Cristiano Giuntoli as the Club's new Sporting Director",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/l-atalanta-vuole-tenerlo-ma-scamacca-cerca-piu-spazio-cosa-filtra-su-juventus-milan-e-napoli/blt9926fbe53926fc8b",
+    "sito": "Calciomercato.com",
+    "titolo": "L'Atalanta vuole tenerlo, ma Scamacca cerca più spazio: cosa filtra su Juventus, Milan e Napoli"
+   },
+   {
+    "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/11/11-152516450/scamacca-juve_perch_l_occasione_giusta_per_l_attacco_di_spalletti_garantisce_carnevali",
+    "sito": "tuttosport.com",
+    "titolo": "Scamacca-Juve, perché è l'occasione giusta per l'attacco di Spalletti: garantisce Carnevali"
+   },
+   {
+    "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/18-153372006/il_mercato_milan_oltre_endrick_sogno_van_dijk_per_la_difesa_e_gli_altri_profili",
+    "sito": "tuttosport.com",
+    "titolo": "Il mercato Milan oltre Endrick: sogno Van Dijk per la difesa e gli altri profili"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/juventus-massara-cfo-club-chiellini-cambia-ruolo-comunicato-2251255",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Juventus, Massara nuovo CFO del club. Chiellini cambia ruolo: il comunicato"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-25-186",
   "sezione": "economia",
   "uscito": "2026-12-25T20:25",
