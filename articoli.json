@@ -358,37 +358,6 @@
   ]
  },
  {
-  "id": "f-2026-12-25-077",
-  "sezione": "tecnologia",
-  "uscito": "2026-12-25T13:34",
-  "titolo": "Nexi subisce un accesso non autorizzato: rubati dati di carte e transazioni",
-  "sommario": "Nexi ha reso nota una violazione rilevata il 10 dicembre 2026. Sono stati sottratti dati di transazioni e carte, in alcuni casi anche il codice di sicurezza CVV.",
-  "paragrafi": [
-   "Nexi, società dei pagamenti elettronici, ha comunicato di avere subito un accesso non autorizzato a uno dei propri sistemi. L'azienda lo ha rilevato il 10 dicembre 2026 e ha adottato subito misure di contenimento. La violazione è stata resa pubblica il 21 dicembre 2026, undici giorni dopo, con un'informativa sulla protezione dei dati personali pubblicata sul sito dell'azienda.",
-   "Nell'informativa Nexi scrive che sono stati sottratti, con elevato grado di certezza, dati relativi a transazioni di pagamento e alle carte. In un numero limitato di casi è stato sottratto anche il CVV, cioè il codice di sicurezza di tre cifre della carta. In un numero ancora più ridotto di casi sono stati sottratti dati di contatto. Il comunicato non indica quante carte o quanti clienti siano coinvolti.",
-   "Per Nexi, la sola conoscenza dei dati sottratti non basta a completare le transazioni protette da autenticazione forte, cioè la conferma tramite app o la biometria. La precisazione vale solo per le operazioni protette in questo modo.",
-   "Tra le misure adottate, l'azienda indica più controlli e un monitoraggio antifrode rafforzato. Ha inoltre avvisato le autorità competenti, tra cui il Garante per la protezione dei dati personali, e i circuiti di pagamento, che possono intervenire insieme alle banche emittenti, cioè le banche che hanno rilasciato le carte.",
-   "Ai clienti Nexi raccomanda di non aprire link o allegati sospetti e di non dare dati personali a richieste via e-mail, SMS o telefono. Chiede anche di non autorizzare pagamenti che non riconoscono, di controllare i movimenti della carta e di contattare l'emittente in caso di operazioni non riconosciute."
-  ],
-  "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-25-077-ai.jpg",
-   "tipo": "illustrazione",
-   "didascalia": "Illustrazione AI",
-   "inquadratura": "centro",
-   "autore": null,
-   "licenza": "",
-   "url_licenza": null,
-   "pagina": null
-  },
-  "fonti": [
-   {
-    "url": "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali",
-    "sito": "nexi.it",
-    "titolo": "Informativa sulla protezione dei dati personali"
-   }
-  ]
- },
- {
   "id": "f-2026-12-25-004",
   "sezione": "calcio",
   "uscito": "2026-12-25T13:34",
