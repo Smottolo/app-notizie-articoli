@@ -1,5 +1,113 @@
 [
  {
+  "id": "f-2026-12-26-100",
+  "sezione": "economia",
+  "uscito": "2026-12-26T10:46",
+  "altra_sezione": "politica",
+  "titolo": "Pensioni 2027: età di vecchiaia più alta, Quota 64 attende il Senato",
+  "sommario": "Dal 1° gennaio 2027 l'età per la pensione di vecchiaia sale a 67 anni e 1 mese, e la rivalutazione è al 3,2%. Quota 64 è stata approvata dalla Camera con la manovra, ma manca il voto definitivo del Senato.",
+  "paragrafi": [
+   "Dal 1° gennaio 2027 per la pensione di vecchiaia servono 67 anni e 1 mese di età, e dal 1° gennaio 2028 servono 67 anni e 3 mesi. Restano richiesti 20 anni di contributi. Cambia anche la pensione anticipata: dal 2027 servono 42 anni e 11 mesi di contributi per gli uomini e 41 anni e 11 mesi per le donne. Per chi svolge lavori usuranti e gravosi i requisiti non aumentano.",
+   "Le pensioni saranno inoltre adeguate al costo della vita con la perequazione, cioè la rivalutazione annuale degli assegni. Secondo l'Inps, l'Istituto nazionale della previdenza sociale, si applica dalla rata di gennaio 2027, con l'aumento già nel cedolino. Il tasso di rivalutazione per il 2027 è del 3,2%.",
+   "La novità principale della manovra è Quota 64, una misura sperimentale che consente di uscire a 64 anni con 39 anni di contributi per gli uomini e 38 per le donne, da maturare entro il 31 dicembre 2026. L'assegno è calcolato interamente con il sistema contributivo, cioè sulla base dei contributi versati. La domanda va presentata entro il 30 aprile 2027 e la pensione parte dal 1° maggio 2027 al più presto. Fino all'età di vecchiaia, chi esce con Quota 64 riceve al massimo un assegno pari a quattro volte il trattamento minimo Inps.",
+   "La misura non è ancora definitiva. L'emendamento del governo è stato approvato dalla commissione Bilancio della Camera nella seduta notturna tra il 18 e il 19 dicembre 2026. Il 22 dicembre la Camera ha poi approvato la legge di bilancio 2027, che comprende la sperimentazione di Quota 64 da maggio 2027. Il testo è ora al Senato: secondo l'agenzia Dire, l'approvazione definitiva è attesa tra il 28 e il 29 dicembre.",
+   "Sul ricalcolo contributivo c'è una stima della Cgil, riportata da Quotidiano.net: a parità di età e di anni di lavoro, chi esce con Quota 64 ha un assegno più basso, con una perdita diversa per uomini e donne.",
+   "Sui tempi della decisione si è espressa Ylenja Lucaselli (FdI), secondo quanto riporta Quotidiano.net. Ha chiesto di rinviare la scelta su Quota 64 a gennaio o febbraio: «Le cose fatte di fretta tendenzialmente non mi piacciono»."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-26-100-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.adnkronos.com/economia/manovra-camera-quota-64-misure-oggi_iN3LZZtMxtp1w0U0Xi25m",
+    "sito": "Adnkronos",
+    "titolo": "Manovra, seduta fiume alla Camera: via libera a Quota 64 da maggio e condono con silenzio-assenso﻿"
+   },
+   {
+    "url": "https://www.dire.it/22-12-2026/1302236-manovra-il-voto-finale-in-aula-conte-indegno-titolo-di-coda-restituiremo-dignita-allitalia/",
+    "sito": "dire.it",
+    "titolo": "Manovra, via libera dalla Camera con 201 sì. Il testo passa al Senato. Schlein: \"Promesse tradite, pronti a battervi\""
+   },
+   {
+    "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.pensioni-perequazione-da-gennaio-aumento-subito-nel-cedolino.html",
+    "sito": "inps.it",
+    "titolo": "Pensioni: perequazione da gennaio, aumento subito nel cedolino"
+   },
+   {
+    "url": "https://www.money.it/pensioni-requisiti-2027-2028-spiegati-inps",
+    "sito": "money.it"
+   },
+   {
+    "url": "https://quifinanza.it/pensioni/pensioni-2027-quota-64-manovra-rivalutazione-ape-sociale/1027833/",
+    "sito": "quifinanza.it",
+    "titolo": "Pensioni 2027, intesa su Quota 64: uscita a 64 anni da maggio"
+   },
+   {
+    "url": "https://www.tgcom24.mediaset.it/politica/manovra-bilancio-2027-quota-64-pensioni-votazioni_120299214-202602k.shtml",
+    "sito": "tgcom24.mediaset.it",
+    "titolo": "Manovra, via libera a Quota 64 in via sperimentale | \"Sì\" al silenzio-assenso per il condono"
+   },
+   {
+    "url": "https://www.quotidiano.net/politica/pensioni-la-spunta-la-lega-0eb9f01a",
+    "sito": "Quotidiano Sportivo",
+    "titolo": "Quota 64 nella manovra: pensione tre anni prima, ma con ricalcolo contributivo e assegni più bassi"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-25-741",
+  "sezione": "economia",
+  "uscito": "2026-12-26T10:46",
+  "altra_sezione": "politica",
+  "titolo": "Manovra 2027, aliquota Irpef al 33% estesa fino a 55.000 euro",
+  "sommario": "Cambia solo la fascia di reddito tra 50.000 e 55.000 euro, che passa dall'aliquota del 43% a quella del 33%. Secondo l'Upb ne beneficia l'89% dei dirigenti e l'1% degli operai.",
+  "paragrafi": [
+   "La manovra 2027 prevede una modifica del secondo scaglione dell'Irpef, l'imposta sul reddito delle persone fisiche: l'aliquota del 33% si applica fino a 55.000 euro di reddito, mentre finora valeva da 28.000 a 50.000 euro. Il 43% resta soltanto per la parte oltre 55.000 euro. Il primo scaglione, al 23% fino a 28.000 euro, non cambia.",
+   "In concreto, la quota di reddito tra 50.001 e 55.000 euro, finora tassata al 43%, passa al 33%: dieci punti percentuali in meno. Chi ha un reddito inferiore non vede differenze. Il risparmio massimo è di 500 euro l'anno, secondo Sky TG24 e Lentepubblica.",
+   "Sulla platea dei beneficiari ha parlato l'Ufficio parlamentare di bilancio (Upb), l'organismo che esamina i conti pubblici, nell'audizione della presidente Lilia Cavallari del 12 novembre 2026. Secondo l'Upb la misura interessa circa 3,25 milioni di contribuenti. Ne beneficia l'89% dei dirigenti, con circa 444 euro in media, contro il 12% degli impiegati, con circa 52 euro, e l'1% degli operai, con circa 4 euro. L'Upb rileva che la misura premia soprattutto i dirigenti, che i giovani fino a 35 anni restano di fatto esclusi e che nel Mezzogiorno il beneficio medio è circa la metà di quello del Centro-Nord.",
+   "Per la busta paga, Il Giornale scrive che l'importo nel cedolino di gennaio dipende dall'aggiornamento dei software paghe dei datori di lavoro, che come sostituti d'imposta trattengono le tasse dallo stipendio. Se non fanno in tempo, sempre secondo Il Giornale, le somme arrivano nei mesi successivi con il conguaglio, cioè il ricalcolo che sistema la differenza."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-25-741-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.teleborsa.it/DettaglioNews/199_2026-11-12_TLB/Manovra-UPB-Manca-visione-strutturale-Criticit-per-Irpef-sanit-e-coperture.html",
+    "sito": "teleborsa.it",
+    "titolo": "Manovra, UPB: Manca visione strutturale. Criticità per Irpef, sanità e coperture"
+   },
+   {
+    "url": "https://tg24.sky.it/economia/2026/12/24/irpef-redditi-manovra-2027-simulazione",
+    "sito": "Sky TG24",
+    "titolo": "Manovra 2027, nuovi scaglioni Irpef: la simulazione sui redditi"
+   },
+   {
+    "url": "https://lentepubblica.it/contabilita-bilancio-tasse-tributi/taglio-irpef-2027-secondo-scaglione-33-55mila-euro/",
+    "sito": "lentepubblica.it",
+    "titolo": "Taglio Irpef 2027, il secondo scaglione al 33% sale fino a 55mila euro"
+   },
+   {
+    "url": "https://www.ilgiornale.it/news/cittadini/irpef-2027-come-cambia-lo-stipendio-di-gennaio-fascia-per-fascia/",
+    "sito": "ilgiornale.it",
+    "titolo": "Irpef 2027, come cambia lo stipendio di gennaio fascia per fascia"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-25-910",
   "sezione": "calcio",
   "uscito": "2026-12-26T07:27",
