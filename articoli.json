@@ -1,5 +1,160 @@
 [
  {
+  "id": "f-2026-12-26-485",
+  "sezione": "economia",
+  "uscito": "2026-12-26T19:28",
+  "titolo": "Ansaldo Energia e Presezzi confermano le trattative per Franco Tosi Meccanica",
+  "sommario": "Ansaldo Energia e Bruno Presezzi Holding dicono in una nota che le negoziazioni per la potenziale acquisizione di Franco Tosi Meccanica stanno progredendo. L'operazione non è ancora conclusa.",
+  "paragrafi": [
+   "Ansaldo Energia e Bruno Presezzi Holding hanno confermato con una nota che stanno progredendo le negoziazioni per la potenziale acquisizione di Franco Tosi Meccanica da parte di Ansaldo Energia. Franco Tosi è una storica azienda di Legnano, oggi parte del Gruppo Bruno Presezzi Holding. La nota segue le notizie riportate da alcuni organi di stampa.",
+   "L'operazione resta quindi potenziale. Le società parlano di negoziazioni in corso, non di un'acquisizione conclusa.",
+   "Secondo la nota, una volta perfezionata l'operazione permetterebbe di integrare tecnologie, competenze e proprietà intellettuale e di ampliare il portafoglio prodotti. Rafforzerebbe anche la capacità di Ansaldo Energia di rispondere alla crescente domanda di energia elettrica, anche nell'Oil & Gas, cioè nel settore del petrolio e del gas.",
+   "Il comunicato congiunto, riportato dal Corriere della Sera, descrive così Franco Tosi. L'azienda fa parte del gruppo Bruno Presezzi Holding dal 2015, dopo l'amministrazione controllata. Oggi ha circa 200 dipendenti, un fatturato atteso per il 2026 di circa 180 milioni di euro e un portafoglio ordini prossimo ai 700 milioni di euro. Produce turbine a vapore e idrauliche e compressori centrifughi industriali.",
+   "Per Ansaldo Energia, dice il comunicato, l'operazione rientra nella strategia di arricchire l'offerta di turbine industriali e compressori. Aprirebbe nuove opportunità nell'idroelettrico e nell'Oil & Gas e rafforzerebbe le attività di Service.",
+   "Il progetto, spiegano le società, valorizzerebbe la complementarità tra gli stabilimenti di Genova e Legnano. È in linea con il Piano Industriale 2026-2030 di Ansaldo Energia, che prevede ricavi superiori a 2 miliardi di euro.",
+   "Il Corriere della Sera propone una lettura delle conferme: alla luce di queste, scrive il giornale, Cdp Equity si appresterebbe a varare un polo strategico per l'industria meccanica italiana. Non è una dichiarazione delle società."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-26-485-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.corriere.it/economia/aziende/26_dicembre_26/ansaldo-energia-verso-l-acquisizione-della-franco-tosi-meccanica-di-legnano-cosa-significa-il-matrimonio-delle-turbine-industriali-7a16b05a-901a-4009-a80f-c8bc1a961xlk.shtml",
+    "sito": "corriere.it",
+    "titolo": "Ansaldo Energia verso l’acquisizione della Franco Tosi Meccanica di Legnano: cosa significa il matrimonio delle turbine industriali"
+   },
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/ansaldo-energia-conferma-negoziato-per-acquisizione-franco-tosi_c2e9357b-73c8-460c-9653-b24ca2658a62.html",
+    "sito": "ANSA",
+    "titolo": "Ansaldo Energia conferma negoziato per acquisizione Franco Tosi"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-26-213",
+  "sezione": "calcio",
+  "uscito": "2026-12-26T19:28",
+  "titolo": "Calciomercato invernale, la Lega Serie A ottiene l'apertura anticipata",
+  "sommario": "Il mercato invernale 2026/27 della Serie A va dal 28 dicembre 2026 al 1° febbraio 2027, con chiusura alle 20.",
+  "paragrafi": [
+   "L'anticipo dell'apertura del mercato invernale è stato chiesto dalla Lega Serie A, con l'adesione di Serie B e Lega Pro. La richiesta è stata approvata dalla FIGC. Lo riportano Sky Sport e il Corriere dello Sport.",
+   "Sulle prospettive dei club, TuttoMercatoWeb ritiene che chi ha chiuso l'estate con il saldo migliore possa avere più margine a gennaio, pur precisando che non è una regola automatica. Il sito cita Atalanta e Bologna: con gli innesti giusti, ha scritto, potrebbero diventare outsider per le zone europee.",
+   "Per Roma, Juventus, Fiorentina e, in teoria, anche il Milan, secondo il sito le spese dell'estate impongono invece cautela.",
+   "Lo scopo dell'anticipo è far rientrare nel bilancio 2026 i trasferimenti in entrata e in uscita. Sky Sport precisa che il discorso riguarda anche le plusvalenze."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-26-213-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://sport.sky.it/calciomercato/2026/12/22/calciomercato-serie-a-2027-quando-inizia-data",
+    "sito": "Sky Sport",
+    "titolo": "Quando inizia la sessione invernale di calciomercato e perché si anticipa a dicembre"
+   },
+   {
+    "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/2026/12/22-153478051/il_calciomercato_invernale_apre_prima_del_1_gennaio_quando_inizia_la_sessione_e_perch",
+    "sito": "corrieredellosport.it",
+    "titolo": "Il calciomercato invernale apre prima del 1 gennaio: quando inizia la sessione e perché"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/7-mercato-serie-a-rimasti-speso-estate-2305647",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Due giorni e inizia il mercato invernale in Serie A. Il saldo dell'ultima estate"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-26-212",
+  "sezione": "calcio",
+  "uscito": "2026-12-26T19:28",
+  "titolo": "Lukaku, secondo Italpress, può lasciare il Fenerbahce: ipotesi Celta Vigo",
+  "sommario": "Secondo l'agenzia Italpress, l'attaccante belga potrebbe lasciare il club turco a parametro zero o in prestito. Per il quotidiano As, un intermediario lo avrebbe proposto al Celta Vigo.",
+  "paragrafi": [
+   "Romelu Lukaku potrebbe lasciare il Fenerbahce a parametro zero o in prestito. Lo riporta l'agenzia Italpress, secondo cui l'impatto dell'attaccante belga, 33 anni, nel club turco è stato finora deludente.",
+   "Italpress cita poi il quotidiano spagnolo As: secondo il giornale, un intermediario avrebbe proposto Lukaku al Celta Vigo in vista del mercato di gennaio. Il Celta, sempre secondo As, si sarebbe tirato indietro per le richieste economiche. Si tratta di un'indiscrezione non confermata.",
+   "Sul giocatore c'è anche una valutazione di Tuttomercatoweb: il sito scrive che Lukaku conosce già il campionato italiano, dove ha giocato con Inter, Roma e Napoli, ma che le incognite fisiche sono molte.",
+   "Lukaku è al Fenerbahce dall'estate 2026: il club turco lo ha acquistato dal Napoli per 6 milioni di euro."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-26-212-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.italpress.com/lukaku-underwhelms-at-fenerbahce-and-is-offered-to-clubs-in-spain/",
+    "sito": "italpress.com",
+    "titolo": "Lukaku underwhelms at Fenerbahçe and is offered to clubs in Spain",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/calcio-estero/serve-bomber-420-gol-carriera-lukaku-saluta-fenerbahce-celta-vigo-2307209",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "A chi serve un bomber da 421 gol in carriera? Lukaku saluta il Fenerbahce, c'è anche il Celta Vigo"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-26-170",
+  "sezione": "economia",
+  "uscito": "2026-12-26T19:28",
+  "titolo": "Piemonte, aumenta l'addizionale Irpef per redditi tra 15.000 e 50.000 euro",
+  "sommario": "In Piemonte l'addizionale regionale Irpef sale per i redditi tra 15.000 e 50.000 euro, fino a 106 euro l'anno. La Regione collega l'aumento a circa 150 milioni di euro di entrate perse con il passaggio dell'Irpef nazionale da quattro a tre scaglioni.",
+  "paragrafi": [
+   "In Piemonte l'addizionale regionale Irpef aumenta per i redditi tra 15.000 e 50.000 euro. L'Irpef è l'imposta sul reddito delle persone fisiche, e l'addizionale regionale è la quota che ogni Regione aggiunge. Sopra i 50.000 euro l'aliquota non cambia.",
+   "Secondo Money.it e QuiFinanza, l'aumento arriva fino a 106 euro l'anno per chi ha redditi nello scaglione più alto interessato. I valori più bassi sono intorno ai 33 euro l'anno.",
+   "La Regione collega l'aumento a circa 150 milioni di euro di entrate perse con il passaggio dell'Irpef nazionale da quattro a tre scaglioni. Aveva promesso di ridurre l'addizionale dal 2028. Secondo QuiFinanza e Lo Spiffero, però, il passaggio a tre scaglioni slitta al 2029, e con esso anche il taglio dell'addizionale.",
+   "La Cgil, citata da QuiFinanza, sostiene che l'aumento in Piemonte pesi soprattutto su dipendenti e pensionati.",
+   "Lo Spiffero esprime una valutazione sul 2027: a suo giudizio il taglio nazionale dell'Irpef si sommerà all'addizionale piemontese più alta, e per molti contribuenti il vantaggio sarà annullato o ridotto. Per il giornale, in un anno elettorale sarà difficile per il centrodestra spiegare insieme il taglio nazionale e l'aumento regionale. Sulle critiche non risultano dichiarazioni della Regione né del centrodestra."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-26-170-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.money.it/aumento-tasse-piemonte-approvato-si-paga-fino-a-106-euro-in-piu",
+    "sito": "money.it"
+   },
+   {
+    "url": "https://quifinanza.it/fisco-tasse/addizionale-irpef-regionale-2026/1008538/",
+    "sito": "quifinanza.it",
+    "titolo": "Irpef regionale, la mappa dei rincari, la Cgil: \"Stangata ad agosto\""
+   },
+   {
+    "url": "https://www.lospiffero.com/ls_article.php?id=105916",
+    "sito": "lospiffero.com",
+    "titolo": "Meloni dà un taglio all'Irpef. Cirio si riprende lo sconto",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-26-245",
   "sezione": "economia",
   "uscito": "2026-12-26T13:34",
