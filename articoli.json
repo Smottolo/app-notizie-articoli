@@ -1,5 +1,40 @@
 [
  {
+  "id": "f-2026-12-25-910",
+  "sezione": "calcio",
+  "uscito": "2026-12-26T07:27",
+  "titolo": "Gatti nel mirino dello Sporting Lisbona, secondo i media portoghesi",
+  "sommario": "Secondo i media portoghesi, riportati da Calciomercato.com e Fantacalcio.it, lo Sporting di Paulo Fonseca pensa a Gatti per gennaio. In campionato Gatti è partito titolare due volte con la Juventus di Spalletti.",
+  "paragrafi": [
+   "Lo Sporting Lisbona avrebbe messo gli occhi su Gatti, della Juventus, in vista del mercato di gennaio. Lo scrivono i media portoghesi, come riportano Calciomercato.com e Fantacalcio.it. Si tratta di un'indiscrezione non confermata: finora non ci sono conferme ufficiali né di agenzia.",
+   "Secondo quanto riferito, il nome di Gatti sarebbe stato suggerito da Paulo Fonseca, allenatore dello Sporting Lisbona ed ex allenatore del Milan. Lo Sporting lo valuterebbe come giocatore esperto per la propria retroguardia.",
+   "In campionato Gatti è partito titolare due volte con la squadra allenata da Luciano Spalletti.",
+   "Sempre secondo Calciomercato.com e Fantacalcio.it, la Juventus sarebbe disposta a cederlo, anche in uno scambio che porti alla squadra un terzino sinistro. Anche questa è un'indiscrezione non confermata."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-25-910-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.calciomercato.com/notizie/juventus-per-gatti-spunta-lo-sporting-lisbona-idea-di-paulo-fonseca/blt16d7bd10b64db422",
+    "sito": "Calciomercato.com",
+    "titolo": "Juventus, per Gatti spunta lo Sporting Lisbona: idea di Paulo Fonseca"
+   },
+   {
+    "url": "https://www.fantacalcio.it/news/calcio-italia/25_12_2026/juventus-gatti-nel-mirino-dello-sporting-piace-a-fonseca-502464",
+    "sito": "Fantacalcio",
+    "titolo": "Juventus, Gatti nel mirino dello Sporting: piace a Fonseca"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-24-186",
   "sezione": "calcio",
   "uscito": "2026-12-25T20:28",
