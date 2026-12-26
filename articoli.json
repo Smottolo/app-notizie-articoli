@@ -1,5 +1,126 @@
 [
  {
+  "id": "f-2026-12-26-245",
+  "sezione": "economia",
+  "uscito": "2026-12-26T13:34",
+  "titolo": "Cgia: a dicembre sale il rischio usura per le piccole imprese",
+  "sommario": "A dicembre il rischio di usura tende ad aumentare per le piccole imprese, segnala la Cgia. A giugno le imprese in sofferenza erano 115.589, in calo del 5,3% sull'anno prima.",
+  "paragrafi": [
+   "L'Ufficio studi della Cgia di Mestre segnala che a dicembre il rischio di usura, cioè di prestiti concessi a condizioni illegali, tende ad aumentare per le piccole imprese. Pesano le spese aggiuntive del mese, tra anticipi, investimenti, tredicesime, acquisto di scorte e regali aziendali, e le possibili flessioni di fatturato o i ritardi di pagamento dei committenti.",
+   "Il quadro dei conti con le banche è misto. Le imprese con sofferenze, cioè con prestiti che non riescono a restituire, erano quasi 111.000 a inizio 2026. A giugno sono arrivate a 115.589, con un aumento del 4,2% in sei mesi. Rispetto al 30 giugno dell'anno precedente, però, risultano in calo del 5,3%.",
+   "Le uniche regioni in cui le imprese in sofferenza sono aumentate sono la Sardegna (+2,3%) e la Toscana (+0,9%). Tra le province l'aumento più alto è a Siena (+8,2%), seguita da Trieste (+6,6%) e Arezzo (+6%). Il calo più forte è a Sondrio (-29,5%).",
+   "I prestiti bancari alle imprese sono passati da 662,7 miliardi di euro a febbraio 2025 a 683,5 miliardi al 31 ottobre 2026 (+3,1%). La ripresa non ha riguardato le aziende con meno di 20 addetti, il 98% del totale, che hanno visto ridursi ancora i finanziamenti. A metà 2011 i prestiti alle aziende erano attorno ai mille miliardi: oggi sono poco sopra i 680, circa il 32% in meno.",
+   "Le denunce per usura all'Autorità giudiziaria sono state 148 nel 2025, ultimo dato disponibile, e negli ultimi cinque anni sono rimaste pressoché stabili. Nel 2013 erano 460.",
+   "Secondo l'Ufficio studi \"sarebbe un errore concludere che il problema usura sia superato\", nonostante le denunce stabili. Ha aggiunto che i dati recenti \"non descrivono ancora una situazione drammatica, ma un progressivo peggioramento che merita attenzione\"."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-26-245-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cgia-meno-imprese-in-sofferenza-ma-il-problema-usura-non-e-superato_86cbe7d4-6ba9-44f8-a4be-e4b242869689.html",
+    "sito": "ANSA",
+    "titolo": "Cgia, meno imprese in sofferenza ma il problema usura non è superato"
+   },
+   {
+    "url": "https://www.lapresse.it/economia/2026/12/26/imprese-allarme-cgia-a-fine-dicembre-sale-il-rischio-usura/",
+    "sito": "lapresse.it",
+    "titolo": "Imprese, allarme Cgia: \"A fine dicembre sale il rischio usura\""
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-26-240",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-26T13:34",
+  "titolo": "Nexi, attacco informatico: rubati dati di carte di 42 mila transazioni",
+  "sommario": "Nexi ha comunicato la sottrazione di dati di pagamento, in alcuni casi anche dei CVV, i codici di sicurezza delle carte. Secondo l'azienda, i dati rubati da soli non bastano a completare i pagamenti con autenticazione forte.",
+  "paragrafi": [
+   "Nexi ha comunicato di aver subito un attacco informatico. Il 10 dicembre l'azienda ha rilevato un accesso non autorizzato a uno dei suoi sistemi. Sono stati sottratti dati relativi a transazioni di pagamento, tra cui dati delle carte. Nexi ne ha dato conto con un'informativa sul proprio sito il 21 dicembre.",
+   "Il 25 dicembre, dopo le notizie uscite sulla stampa, l'azienda ha precisato i numeri. Le transazioni coinvolte sono circa 42 mila, pari allo 0,0001% dei circa 42 miliardi gestiti ogni anno.",
+   "Nell'informativa Nexi scrive che in un numero limitato di casi sono stati coinvolti anche i CVV, cioè i codici di sicurezza stampati sulle carte. In un numero ancora più ridotto di casi sono stati coinvolti i dati di contatto.",
+   "Secondo Nexi, i dati rubati da soli non bastano a completare i pagamenti con autenticazione forte, cioè quelli confermati con una notifica sull'app o con il riconoscimento biometrico. L'azienda dice di aver intensificato i controlli antifrode e il monitoraggio. Ha informato le autorità, compreso il Garante per la protezione dei dati personali, i circuiti di pagamento e tutti i clienti coinvolti.",
+   "Antonio Tanza, presidente di Adusbef, ha chiesto a Nexi di assumersi le proprie responsabilità e di rimborsare integralmente le transazioni non autorizzate. Secondo Adusbef, la violazione potrebbe esporre i consumatori a frodi e a campagne di phishing mirate, cioè messaggi truffa pensati per carpire dati personali. Per l'associazione il rischio riguarda soprattutto il possibile coinvolgimento dei CVV.",
+   "DDay.it fa notare che la rassicurazione di Nexi sull'autenticazione forte non vale per i pagamenti che ne sono esentati. Una pagina del sito di Nexi che spiega l'autenticazione forte, citata dal sito, indica che gli acquisti online fino a 30 euro possono essere esentati. La soglia cumulata è di 100 euro o di cinque pagamenti."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-26-240-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.tgcom24.mediaset.it/economia/nexi-dati-sottratti-42mila-transazioni-digitali-attacco-informatico_120535320-202602k.shtml",
+    "sito": "tgcom24.mediaset.it",
+    "titolo": "Nexi: \"Rilevato accesso non autorizzato a uno dei nostri sistemi, coinvolte 42mila transazioni\""
+   },
+   {
+    "url": "https://www.lapresse.it/economia/2026/12/26/nexi-attacco-informatico-rubati-i-dati-di-42mila-transazioni-coinvolti-anche-i-cvv/",
+    "sito": "lapresse.it",
+    "titolo": "Nexi, attacco informatico: rubati i dati di 42mila transazioni, coinvolti anche i CVV"
+   },
+   {
+    "url": "https://www.dday.it/redazione/60023/attacco-a-nexi-rubati-i-dati-delle-carte-di-circa-42-mila-transazioni-e-anche-alcuni-cvv",
+    "sito": "DDay.it",
+    "titolo": "Attacco a Nexi, rubati i dati delle carte di circa 42 mila transazioni e anche alcuni CVV"
+   },
+   {
+    "url": "https://www.channelnewsasia.com/business/italys-nexi-says-card-data-relating-42000-transactions-affected-in-hack-6737161",
+    "sito": "channelnewsasia.com",
+    "titolo": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-25-652",
+  "sezione": "calcio",
+  "uscito": "2026-12-26T13:34",
+  "titolo": "Milan, Gila operato al ginocchio sinistro: per il club intervento riuscito",
+  "sommario": "Il difensore è stato operato il 20 dicembre a Milano per la riparazione del tendine rotuleo. Il club indica il ritorno in campo nella prossima stagione.",
+  "paragrafi": [
+   "Il Milan ha comunicato che Mario Gila è stato operato al ginocchio sinistro il 20 dicembre 2026 all'IRCCS Ospedale Galeazzi-Sant'Ambrogio di Milano. L'intervento ha riparato il tendine rotuleo e ricostruito la capsula articolare.",
+   "L'operazione è stata eseguita dal dottor Roberto Pozzoni. Nel comunicato ufficiale il club l'ha definita un successo completo.",
+   "Il Milan ha spiegato che la riabilitazione comincia nei giorni successivi all'intervento. Il club non ha indicato una data precisa per il rientro, previsto nella prossima stagione.",
+   "Sul fronte del mercato, secondo TuttoMercatoWeb, il Milan vorrebbe intervenire in modo importante a gennaio e sostituire subito Gila con un difensore. L'indiscrezione non è stata confermata dal club."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-25-652-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.acmilan.com/en/news/articles/media/2026-12-20/official-statement-mario-gila",
+    "sito": "Milan",
+    "titolo": "Mario Gila's surgery: the official statement",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/mercato-milan-gennaio-amorim-difensore-gila-endrick-80-milioni-2306731",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Amorim pronto ad accontentarsi anche di due regaloni in ritardo"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-26-100",
   "sezione": "economia",
   "uscito": "2026-12-26T10:46",
