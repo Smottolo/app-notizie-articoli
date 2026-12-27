@@ -1,5 +1,45 @@
 [
  {
+  "id": "f-2026-12-25-722",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-27T11:00",
+  "titolo": "A2A, sito e app MyA2A irraggiungibili dopo un tentativo di attacco informatico",
+  "sommario": "I clienti non possono consultare le bollette online. A2A parla di un «tentativo di attacco informatico» e di servizi «momentaneamente non accessibili».",
+  "paragrafi": [
+   "Il sito, l'area clienti e l'app MyA2A di A2A sono irraggiungibili dalla sera del 24 dicembre 2026, vigilia di Natale. L'azienda parla di un «tentativo di attacco informatico» e dice che i servizi sono «momentaneamente non accessibili».",
+   "Il blocco impedisce ai clienti di consultare le bollette. Secondo DDay.it non permette nemmeno di controllare i pagamenti e di inviare l'autolettura, cioè la comunicazione dei consumi.",
+   "Cybersecurity360 ricorda che l'interruzione di un servizio non implica per forza un furto di dati. Un furto, scrive, richiede un'intrusione con copia di dati o con cifratura dei file, cioè la loro trasformazione in file illeggibili senza una chiave.",
+   "A2A non ha comunicato quando i servizi torneranno disponibili."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-25-722-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-a2a-a-natale-chiariamo-le-conseguenze/",
+    "sito": "cybersecurity360.it",
+    "titolo": "Attacco ad A2A a Natale: chiariamo le conseguenze"
+   },
+   {
+    "url": "https://www.dday.it/redazione/60022/a2a-sotto-attacco-giu-sito-e-app-il-2027-sara-lanno-dellinsicurezza-informatica",
+    "sito": "DDay.it",
+    "titolo": "A2A sotto attacco, giù sito e app. Il 2027 sarà l'anno dell'insicurezza informatica"
+   },
+   {
+    "url": "https://www.bresciaoggi.it/territorio-bresciano/brescia/attacco-hacker-a2a-energia-mantova-brescia-1.13221684",
+    "sito": "bresciaoggi.it",
+    "titolo": "Attacco hacker ad A2A: sito e app fuori uso"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-27-068",
   "sezione": "economia",
   "uscito": "2026-12-27T07:31",
