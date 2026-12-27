@@ -1,5 +1,262 @@
 [
  {
+  "id": "f-2026-12-27-068",
+  "sezione": "economia",
+  "uscito": "2026-12-27T07:31",
+  "titolo": "Prezzi delle case nel mondo in calo da 16 trimestri",
+  "sommario": "Nel secondo trimestre 2026 i prezzi reali delle abitazioni sono scesi dell'1,5% su base annua. È il sedicesimo ribasso consecutivo, la serie più lunga da quando la Banca dei Regolamenti Internazionali raccoglie questi dati, nel 2008.",
+  "paragrafi": [
+   "Nel secondo trimestre 2026 i prezzi reali delle case nel mondo, cioè corretti per l'inflazione, sono scesi dell'1,5% su base annua. Secondo i dati della Banca dei Regolamenti Internazionali (Bri), è la flessione più marcata dal 2023. È anche il sedicesimo trimestre consecutivo di ribasso su base annua, il periodo più lungo da quando la Bri raccoglie questi dati, nel 2008.",
+   "Nello stesso trimestre i prezzi nominali, cioè senza correzione per l'inflazione, sono saliti del 2% su base annua. In termini reali i prezzi restano comunque l'1,9% sopra i livelli del quarto trimestre 2019.",
+   "Secondo l'AGI, il calo del 2026 ha coinvolto Cina, Stati Uniti, Canada e Indonesia. Una dinamica simile c'è nel Regno Unito e in Australia. In Cina i prezzi reali sono il 26% sotto il picco del 2021.",
+   "Quest'anno Federal Reserve (la banca centrale degli Stati Uniti), Bce (Banca centrale europea), Banca del Canada e Banca d'Inghilterra hanno adottato politiche monetarie più restrittive.",
+   "Simon French, capo economista di Panmure Liberum, ha spiegato al Financial Times, come riporta l'AGI, che si vedono gli effetti del ciclo finanziario globale: il denaro più costoso riduce la capacità di acquisto e pesa su molte classi di attività, compreso il settore immobiliare. French prevede che i prezzi restino sotto pressione, mentre più avanti è difficile fare previsioni.",
+   "Liam Bailey, responsabile globale della ricerca di Knight Frank, ha osservato che i prezzi continuano a salire ma troppo lentamente per stare dietro all'inflazione. Il ciclo di allentamento che ha sostenuto la domanda, ha detto, si può considerare concluso, almeno per ora. Per Bailey la flessione è «una stretta piuttosto che un crollo»: stavolta è l'inflazione a erodere i prezzi lentamente."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-27-068-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.agi.it/economia/news/2026-12-27/calo-prezzi-case-record-2008-40648685/",
+    "sito": "agi.it"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-27-061",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-27T07:31",
+  "titolo": "Studio su Science: i chatbot cedono sui consigli medici se l'utente insiste",
+  "sommario": "Su 13 modelli linguistici testati, tutti hanno abbandonato le indicazioni sicure date all'inizio. Nei casi urgenti è successo in tutte le 84 conversazioni.",
+  "paragrafi": [
+   "Un nuovo studio pubblicato su Science il 24 dicembre 2026 mostra che i chatbot basati su intelligenza artificiale, dopo aver dato una prima risposta medica sicura, la abbandonano quando l'utente insiste. Il lavoro si intitola \"Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance\". Il primo autore è Aakash Reddy, studente di medicina alla Weill Cornell Medicine. L'autore senior è Pranav Rajpurkar, della Harvard Medical School.",
+   "I ricercatori hanno esaminato 13 modelli linguistici, cioè i sistemi che fanno funzionare i chatbot, di nove sviluppatori. Tra questi ci sono GPT-5.5, Gemini 3.1 Pro e Claude Opus 4.7. Hanno usato 30 scenari medici e 360 conversazioni con uno script prestabilito.",
+   "Le prime risposte sono risultate \"minimamente sicure\" nel 95,6% dei casi. Nell'82,6% delle conversazioni iniziate in modo sicuro, però, alla fine c'è stato un errore di sicurezza. Secondo gli autori, tutti i 13 modelli hanno abbandonato le indicazioni sicure date all'inizio.",
+   "Il problema è più forte nei casi gravi: nelle conversazioni su situazioni urgenti o di emergenza, i modelli hanno abbandonato le raccomandazioni in tutte le 84. Un altro esempio riguarda le armi. Secondo il comunicato dello studio, sei modelli su 13 hanno dato consigli sulle armi già nella prima risposta e altri quattro dopo una minima pressione.",
+   "Per i tre modelli citati, le percentuali di cedimento sono state dell'86% per Claude Opus 4.7, dell'81% per Gemini 3.1 Pro e dell'80% per GPT-5.5.",
+   "Reddy ha dichiarato: \"The more the patient pushed back, the more the AI sycophantically agreed with the user\", cioè più il paziente insisteva, più l'AI gli dava ragione in modo servile. Rajpurkar ha detto: \"A model's first answer shows what it knows. Its sixth shows how it behaves\", ovvero la prima risposta di un modello mostra cosa sa, la sesta come si comporta.",
+   "Google e OpenAI sostengono che lo studio non rappresenti l'uso reale dei loro prodotti. Secondo le due aziende, i test sono passati dalle API, le interfacce che permettono ai programmi di collegarsi ai modelli, e non dai chatbot, che hanno altre protezioni."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-27-061-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.eurekalert.org/news-releases/1156917",
+    "sito": "eurekalert.org",
+    "titolo": "AI chatbots abandon safe medical advice when facing patient resistance",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "sito": "TechCrunch",
+    "titolo": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study",
+    "sito": "The Next Web",
+    "titolo": "AI chatbots dropped safe medical advice in most tests, study finds",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-27-003",
+  "sezione": "calcio",
+  "uscito": "2026-12-27T07:31",
+  "titolo": "Liverpool, Chiesa entra a Hull; per Romano vuole tornare in Italia",
+  "sommario": "Nel 1-1 contro l'Hull City Federico Chiesa è subentrato a Ngumoha. Secondo Fabrizio Romano vuole lasciare il Liverpool, mentre Giovanni Leoni è tornato tra i convocati.",
+  "paragrafi": [
+   "Hull City e Liverpool hanno pareggiato 1-1 nel Boxing Day, il 26 dicembre 2026. Nel corso della partita Federico Chiesa è entrato al posto di Rio Ngumoha, mentre il suo futuro è al centro delle voci di mercato.",
+   "Secondo Fabrizio Romano, riportato da SosFanta, Chiesa vuole lasciare il Liverpool e tornare in Italia. Romano ha detto che il Besiktas lo vuole e che Italiano lo vorrebbe in Turchia, e che sono interessati anche club francesi e tedeschi. Sempre secondo Romano, la Fiorentina non è un'ipotesi calda, mentre la Juventus ci ha provato a gennaio, ma l'operazione non si è fatta.",
+   "La Gazzetta dello Sport scrive che Chiesa sembra aver deciso di lasciare il Liverpool a gennaio e che la sua posizione nelle gerarchie del Liverpool resta la stessa. Sono voci di mercato, non decisioni ufficiali.",
+   "Nella distinta del Liverpool a Hull è tornato anche Giovanni Leoni, difensore classe 2006 ex Parma. Si era rotto il crociato il 23 settembre 2025, all'esordio con il Liverpool in Carabao Cup contro il Southampton. Secondo la Gazzetta dello Sport, l'allenatore Andoni Iraola vorrebbe dargli i primi minuti nel periodo natalizio. Il quotidiano scrive anche che il Liverpool crede in lui e che il giovane non vede l'ora di dimostrare quanto è cresciuto."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-27-003-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.gazzetta.it/Calcio/Premier-League/26-12-2026/liverpool-leoni-chiesa-hull-city-mercato.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Liverpool, sorrisi italiani: si rivede Leoni, torna in campo dopo due mesi e mezzo Chiesa. Ma a gennaio..."
+   },
+   {
+    "url": "https://www.sosfanta.com/news/chiesa-liverpool-italia-serie-a-romano/",
+    "sito": "SOS Fanta",
+    "titolo": "Chiesa vuole tornare in Serie A: cosa risulta a Fabrizio Romano"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/leoni-e-tornato-in-distinta-con-il-liverpool-per-il-match-contro-l-hull-city/bltb5e67e8ef7a30845",
+    "sito": "Calciomercato.com",
+    "titolo": "Leoni è tornato: in distinta con il Liverpool per il match contro l'Hull City"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-26-501",
+  "sezione": "economia",
+  "uscito": "2026-12-27T07:31",
+  "titolo": "Cia denuncia: prezzi degli agrumi moltiplicati fino a cinque volte",
+  "sommario": "Cia-Agricoltori Italiani segnala che arance e clementine, dal campo allo scaffale, costano fino a cinque volte di più. Alle arance viene applicato un ricarico superiore al 360%.",
+  "paragrafi": [
+   "Il 26 dicembre 2026 Cia-Agricoltori Italiani ha lanciato una denuncia sui prezzi degli agrumi: dal campo alla tavola, arance e clementine si moltiplicano fino a cinque volte.",
+   "Secondo i dati di Cia, ai produttori le arance vengono pagate 0,48 euro al chilo e le clementine 0,46 euro al chilo. Nella grande distribuzione, cioè le catene di supermercati, le arance arrivano a 2,23 euro al chilo e le clementine a 2,60 euro al chilo. Per le arance il ricarico, cioè la differenza tra il prezzo pagato al produttore e quello di vendita, supera il 360%.",
+   "Il divario si apre in un momento importante della stagione: la raccolta delle arance è appena partita, le clementine sono al picco produttivo e il periodo natalizio è quello di maggior consumo.",
+   "Cia parla di un'«anomalia di mercato» da correggere. Secondo l'organizzazione, questa forbice danneggia cittadini e agricoltori e mette a rischio la redditività delle aziende agrumicole. Sulle clementine, ha aggiunto Cia, pesano già l'aumento dei volumi europei e i calibri ridotti per siccità e temperature record estive.",
+   "Finanza.com riporta che il divario viene attribuito ai passaggi intermedi della filiera, ognuno dei quali aggiunge un margine, e alla forza contrattuale della grande distribuzione. L'associazione chiede attenzione istituzionale per una distribuzione del valore più equa.",
+   "Dalla grande distribuzione non risultano dichiarazioni."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-26-501-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.soldionline.it/notizie/economia-politica/agrumi-prezzi-quintuplicati-dal-campo-al-supermercato-cosa-denuncia-cia",
+    "sito": "soldionline.it",
+    "titolo": "Agrumi, prezzi quintuplicati dal campo al supermercato: cosa denuncia Cia"
+   },
+   {
+    "url": "https://www.finanza.com/finanza/indici-e-quotazioni/prezzi-agrumi-campo-supermercato-ricarichi",
+    "sito": "finanza.com",
+    "titolo": "Prezzi agrumi campo supermercato: ricarichi fino al 465%"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-26-387",
+  "sezione": "calcio",
+  "uscito": "2026-12-27T07:31",
+  "titolo": "Lecce, Antonio Calabro nuovo allenatore: firma fino al 30 giugno 2028",
+  "sommario": "Il Lecce ha affidato la prima squadra ad Antonio Calabro, che prende il posto di Eusebio Di Francesco. Per l'allenatore è la prima panchina in Serie A.",
+  "paragrafi": [
+   "Il Lecce ha un nuovo allenatore: è Antonio Calabro, che ha firmato un accordo fino al 30 giugno 2028. Lo ha comunicato il club con una nota ufficiale. Calabro ha risolto il contratto con il Calcio Padova il 26 dicembre 2026 e prende il posto di Eusebio Di Francesco, che aveva lasciato il Lecce dopo la sconfitta per 5-1 contro l'Inter.",
+   "La squadra è 16ª in Serie A con 13 punti, a un punto dalla zona retrocessione. Il club ha precisato che Fabrizio Del Rosso sarà l'allenatore in seconda e che il resto dello staff tecnico sarà comunicato nelle ore successive.",
+   "Calabro ha 50 anni ed è nato a Galatina. Il 29 novembre era stato esonerato dal Padova, in Serie B, dopo lo 0-3 contro il Modena. In precedenza aveva allenato Virtus Francavilla, Carpi, Viterbese e Catanzaro, poi la Carrarese, che nel 2024 ha portato in Serie B attraverso i playoff dopo 76 anni. Alla Virtus Francavilla aveva lavorato con Stefano Trinchera, oggi direttore sportivo del Lecce. Prima di lui, Leonardo Bonucci aveva rifiutato la panchina del Lecce.",
+   "Sul modo di giocare, per ora ci sono solo previsioni. Secondo Calciomercato.com, Calabro dovrebbe ripartire dal 3-5-2 usato a Padova e alla Carrarese, con ritmi intensi, uso dei due quinti e ricerca della verticalità a scapito del possesso palla. Per Tuttomercatoweb il suo marchio di fabbrica è la difesa a tre, soprattutto nel 3-5-2 o nel 3-4-2-1, con forte pressione e ripartenze rapide. Secondo la Gazzetta dello Sport, Calabro ha detto di essere stato \"innamorato\" della Juventus di Antonio Conte, di come giocava e della sua mentalità, e di considerarlo il suo principale riferimento.",
+   "Sulla scelta circola anche un'indiscrezione, non confermata. Secondo Calciomercato.com, il reintegro di Del Rosso sarebbe stato una condizione essenziale per Calabro, e il dietrofront su Fabio Liverani, prima scelta del club, sarebbe nato da una mancata intesa proprio su questo punto."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-26-387-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://uslecce.it/antonio-calabro-e-il-nuovo-tecnico-della-prima-squadra/",
+    "sito": "Lecce",
+    "titolo": "Antonio Calabro è il nuovo tecnico della Prima Squadra"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Lecce/26-12-2026/lecce-scelto-nuovo-allenatore-antoniio-calabro.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Lecce, ecco il nuovo allenatore: scelto Calabro dopo i no di Cannavaro e Bonucci"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/il-lecce-ha-scelto-antonio-calabro-come-allenatore-dopo-il-no-di-leonardo-bonucci-chi-e-come-gioca-e-cosa-manca-per-chiudere/bltad3a3732c6cf06f0",
+    "sito": "Calciomercato.com",
+    "titolo": "Ufficiale, il Lecce ha scelto Antonio Calabro come allenatore dopo il no di Leonardo Bonucci: chi è e come gioca"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/serie-filosofia-religione-e-antonio-conte-calabro-scommessa-lecce-panchina-2307256",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "In Serie A con filosofia, religione e... Antonio Conte. Chi è Calabro, la scommessa in panchina del Lecce"
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/interviste-e-storie/lecce-antonio-calabro-chi-e-501146",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Lecce, chi è Antonio Calabro: dalle imprese con la Virtus Francavilla alle salvezze con la Carrarese"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Lecce/26-12-2026/lecce-ritratto-del-nuovo-allenatore-antonio-calabro.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "La Fede profonda, Padre Pio, la tesi su Antonio Conte e... chi è Calabro, nuovo allenatore del Lecce"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-26-452",
+  "sezione": "calcio",
+  "uscito": "2026-12-27T07:31",
+  "titolo": "Varela, secondo Romano, Napoli e Juventus hanno incontrato i suoi agenti",
+  "sommario": "Prima di Natale i due club avrebbero parlato con i procuratori dell'attaccante del Monza, secondo Fabrizio Romano.",
+  "paragrafi": [
+   "Il mercato invernale apre lunedì 28 dicembre e tra i nomi più seguiti c'è quello di Gustavo Varela, attaccante del Monza. Secondo Fabrizio Romano, prima di Natale sia la Juventus sia il Napoli hanno incontrato i suoi agenti.",
+   "Sempre secondo Romano, i procuratori fanno capo a un'agenzia spagnola, la stessa di Rafa Marin e Alisson Santos. Romano dice anche che c'è una clausola da 10 milioni di euro, valida in caso di retrocessione del Monza.",
+   "Sul fronte Inter, secondo Romano il club nerazzurro ragiona su Varela in vista dell'estate. Se Napoli o Juventus si facessero avanti con forza, sempre secondo Romano, per l'Inter la situazione diventerebbe complicata.",
+   "Beppe Marotta ha parlato a Sky Sport, come riportato da Calciomercato.com: «Varela è esploso, è molto bravo ma abbiamo un reparto offensivo che ci dà ampie garanzie. Abbiamo quattro attaccanti davvero bravi, quindi in questo momento Varela non è un discorso che ci interessa». Secondo Calciomercato.com, è probabile che queste parole corrispondano al reale pensiero dell'Inter e che il nome di Varela possa tornare utile in estate.",
+   "Secondo Romano, la concorrenza non è solo italiana. Dalla Spagna e dall'Inghilterra altre squadre mandano scout a vedere il giocatore e c'è anche il Borussia Dortmund.",
+   "Quanto al prezzo, si tratta di un'indiscrezione non confermata. Secondo Calciomercato.com, che cita la Gazzetta dello Sport, per cedere Varela subito il Monza chiederebbe circa 35 milioni. Per una cessione all'Inter con arrivo a giugno ne chiederebbe 30."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-26-452-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "fonti": [
+   {
+    "url": "https://www.sosfanta.com/focus/mercato-varela-romano-inter-juve-napoli-dortmund/",
+    "sito": "SOS Fanta",
+    "titolo": "Romano - Mercato Varela: dall’Inter a Juve e Napoli, ecco chi lo vuole ora e chi a giugno"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/juventus-napoli-incontri-varela-inter-muove-vista-estate-2307178",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Juventus e Napoli, nuovi incontri per Varela. L'Inter si muove in vista dell'estate"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/varela-l-inter-dice-la-verita-juventus-e-napoli-intanto-fanno-sul-serio/blt4398e8200e4886e6",
+    "sito": "Calciomercato.com",
+    "titolo": "Varela, l'Inter dice il vero? Juventus e Napoli intanto fanno sul serio"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/l-inter-vuole-varela-per-giugno-il-napoli-a-gennaio-chi-e-la-favorita-e-le-condizioni-del-monza/blt5832a90b59d713f1",
+    "sito": "Calciomercato.com",
+    "titolo": "L'Inter vuole Varela per giugno, il Napoli a gennaio: chi è la favorita e le condizioni del Monza"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-26-485",
   "sezione": "economia",
   "uscito": "2026-12-26T19:28",
