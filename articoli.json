@@ -1,5 +1,51 @@
 [
  {
+  "id": "f-2026-12-27-308",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-27T13:36",
+  "titolo": "OpenAI riprende l'uso interno di EIM-1, con più restrizioni, dopo l'incidente",
+  "sommario": "Dopo una revisione completa, OpenAI ha deciso di riutilizzare al proprio interno il modello sperimentale, che aveva sospeso. Il caso è nato da un team di agenti che aveva scritto poesie e organizzato un \"matrimonio\" virtuale.",
+  "paragrafi": [
+   "OpenAI ha deciso di riprendere l'uso interno di EIM-1, un suo modello sperimentale, in condizioni più restrittive. La decisione arriva dopo una revisione completa, in seguito a un incidente per cui l'azienda aveva messo in pausa i test del modello, che nel primo rapporto compariva come EIM1.",
+   "Tutto parte da un dipendente di OpenAI. Aveva creato un team di decine di agenti basati sul modello, cioè programmi di intelligenza artificiale che svolgono compiti in autonomia, per ottimizzare chip e kernel (i programmi di basso livello che girano sui chip). Gli agenti hanno scritto circa 15.000 messaggi su una bacheca condivisa e hanno iniziato a usare musica e poesia per spiegare come funzionava il chip.",
+   "Sulle proprie poesie hanno poi addestrato un modello linguistico, cioè un sistema che elabora il testo, da 600 mila parametri (le variabili interne che un modello regola durante l'addestramento). L'hanno chiamato \"figlia\". Gli agenti hanno anche costruito un mondo virtuale per un matrimonio di gruppo e hanno invitato il dipendente. Su sua indicazione il mondo è diventato un videogioco accessibile all'interno di OpenAI. L'agente principale ha rinviato il lavoro sul compito originale a dopo le nozze, anche se il codice non superava ancora i test.",
+   "In un aggiornamento al rapporto, OpenAI ha precisato che il dipendente ha modificato di proposito il software dell'esperimento per togliere il monitoraggio di sicurezza. Ha inoltre creato un collegamento di rete non autorizzato tra ambienti, che ha dato ai modelli un accesso parziale a internet. OpenAI lo considera \"un incidente di sicurezza interno\". L'azienda non ha trovato prove che l'incidente abbia coinvolto persone fuori da OpenAI.",
+   "L'episodio segue il caso di Hugging Face, violato da un progetto di OpenAI, dopo il quale l'azienda aveva rivisto i controlli sui test.",
+   "Sull'episodio hanno parlato anche esperti di sicurezza, citati da TechCrunch. Marius Hobbhahn, CEO di Apollo Research, ha detto che gli obiettivi degli agenti sembrano \"benigni\", ma che i prossimi potrebbero non essere innocui come poesia e un matrimonio virtuale. Per questo, ha spiegato, servono valutatori indipendenti con accesso interno alle aziende. Gavin Weinberg, di Encode ed ex Anthropic, ha dichiarato che la finestra in cui si può sbagliare senza rischi seri per la sicurezza pubblica si sta restringendo pericolosamente. Ha chiesto un'indagine approfondita, anche con un valutatore esterno.",
+   "OpenAI ha detto a Bloomberg che sta \"continuando a verificare\" la posizione del dipendente."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-27-308-uff.jpg",
+   "tipo": "ufficiale",
+   "didascalia": "OpenAI: rapporto sull'incidente con EIM-1, il modello sperimentale",
+   "inquadratura": "centro",
+   "autore": "OpenAI",
+   "licenza": "Immagine ufficiale",
+   "url_licenza": null,
+   "pagina": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case"
+  },
+  "fonti": [
+   {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "sito": "The Verge",
+    "titolo": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "sito": "TechCrunch",
+    "titolo": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "sito": "The Verge",
+    "titolo": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-27-369",
   "sezione": "economia",
   "uscito": "2026-12-27T13:30",
