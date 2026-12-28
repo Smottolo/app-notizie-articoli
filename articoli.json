@@ -1,5 +1,316 @@
 [
  {
+  "id": "f-2026-12-28-094",
+  "sezione": "economia",
+  "uscito": "2026-12-28T18:36",
+  "altra_sezione": "politica",
+  "titolo": "Attacco Usa a Cuba: Borse caute, voli sospesi, Milano chiude a +0,40%",
+  "sommario": "Dopo l'attacco annunciato da Donald Trump all'Avana, Piazza Affari ha chiuso in rialzo con Leonardo in testa, mentre i futures di Wall Street e i titoli asiatici dei chip hanno perso terreno. Neos ha cancellato i voli per Cuba fino al 4 gennaio.",
+  "paragrafi": [
+   "Lunedì 28 dicembre Donald Trump ha annunciato un attacco di precisione degli Stati Uniti contro una struttura militare e il cantiere navale del porto dell'Avana. I mercati hanno reagito con cautela. Secondo l'ANSA, la Borsa di Milano ha chiuso la seduta in rialzo dello 0,40%, con l'indice Ftse Mib (quello dei principali titoli di Piazza Affari) a circa 51.396 punti e Leonardo in testa.",
+   "Intorno alle 13 GMT, secondo Le Figaro con l'AFP, Milano saliva dello 0,28%, Francoforte dello 0,20% e Parigi dello 0,14%. Londra era chiusa per festività. I futures di New York, cioè i contratti che anticipano l'apertura di Wall Street, segnavano Nasdaq -1,11%, S&P 500 -0,64% e Dow Jones -0,40%.",
+   "In Asia i cali sono stati più marcati: Kospi -2,05%, Hang Seng -1,38%, Nikkei -0,49%. Tra i titoli dei chip, SMIC ha perso il 5,63%, SK hynix il 3,74% e Samsung il 2,72%. Lo stesso giorno, secondo Le Figaro e Handelsblatt, Trump non ha firmato la legge sull'export di chip, che entrerà in vigore il 2 gennaio senza promulgazione. Oro e Bitcoin, secondo Tagesschau e The National, sono scesi.",
+   "Sul fronte dei trasporti, l'Easa, l'agenzia europea per la sicurezza aerea, raccomanda di non operare nello spazio aereo cubano fino a lunedì 4 gennaio. Neos ha cancellato i voli da e per Cuba fino a quella data. Opera per L'Avana da Roma Fiumicino e Milano Malpensa. I passeggeri possono chiedere il rimborso, anche in voucher, o riprenotare dopo il 4 gennaio 2027.",
+   "Il turismo italiano verso l'isola era già ai minimi. Secondo Gian Mario Pileri, presidente di Fiavet Confcommercio, che ha parlato all'ANSA, si è passati da 180-220mila passeggeri l'anno a circa 20mila, con un calo del 90%. Dall'Italia c'è un solo volo, sette grandi compagnie alberghiere sono andate via e metà dei posti non esiste più.",
+   "Anche gli scambi commerciali sono bassi. Nel primo trimestre 2026, secondo le elaborazioni dell'Ice su dati Istat, l'export italiano verso Cuba è stato di oltre 15,4 milioni di euro, in calo del 48% da 29,9 milioni. L'import è sceso a 3 milioni (-48,5%). Il saldo resta a favore dell'Italia, con 12,3 milioni contro i 23,9 del 2025. Cresce solo l'import di tabacco, 1,4 milioni (+6,8%), mentre quello di bevande cala del 71%. Gli Stati Uniti, secondo Quotidiano.net ed Expansión, nei primi dieci mesi del 2026 hanno esportato verso Cuba per 1,3 miliardi di dollari.",
+   "Gli analisti leggono la situazione in modo diverso. Giovanni Brambilla, vicepresidente e gestore azionario di AcomeA, ha detto all'Adnkronos che, se la situazione resta questa, le conseguenze sui mercati sono limitate: Cuba non è strategica e non c'è rischio di escalation. Il vero rischio per il 2027, ha spiegato, è Taiwan, per il peso dei semiconduttori.",
+   "Donatella Principe, di Intermonte, indica invece un altro punto: il rischio vero è nello Stretto di Florida, per il gas americano esportato verso l'Europa. Se la guerra si trascinasse, ha detto, tornerebbero scosse sul gas e sull'inflazione.",
+   "Vijay Valecha, di Century Financial, ha spiegato che il petrolio ha reagito poco perché Cuba è importatrice netta di energia. Secondo lui il mercato privilegia la liquidità, e il rialzo del dollaro rafforza una tendenza «risk-off», cioè di fuga dai titoli più rischiosi, già in atto.",
+   "Jochen Stanzl, di Consorsbank, ha detto che non si può escludere un'escalation più lunga del previsto e che i volumi sono bassi fino al nuovo anno.",
+   "Indiscrezione non confermata: secondo Quotidiano.net, che cita la stampa, tra gli obiettivi di Washington ci sarebbe quello di spingere Cuba ad aprire a privatizzazioni di porti, energia, miniere e immobiliare."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-094.jpg",
+   "tipo": "foto",
+   "didascalia": "Boeing 787 di Neos a Milano Malpensa nel 2024",
+   "inquadratura": "centro",
+   "autore": "Bahnfrend",
+   "licenza": "CC BY-SA 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Neos_Boeing_787_EI-NEW_Milan_Malpensa_2024_(01).jpg"
+  },
+  "testate": 23,
+  "fonti": [
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/neos-cancella-i-voli-da-e-per-cuba-fino-al-4-gennaio_6e929055-537b-4b97-877f-a24cae02648c.html",
+    "sito": "ANSA"
+   },
+   {
+    "url": "https://www.lefigaro.fr/conjoncture/les-bourses-mondiales-prudentes-ce-lundi-apres-les-frappes-americaines-a-cuba-20261228",
+    "sito": "lefigaro.fr"
+   },
+   {
+    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+    "sito": "tagesschau.de"
+   },
+   {
+    "url": "https://www.quotidiano.net/economia/lattacco-a-cuba-non-e-solo-militare-il-piano-usa-per-prendersi-il-mercato-dellavana-a67xzwcb",
+    "sito": "Quotidiano Sportivo"
+   },
+   {
+    "url": "https://www.expansion.com/economia/2026/12/27/crece-tension-posible-intervencion-eeuu-cuba.html",
+    "sito": "expansion.com"
+   },
+   {
+    "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-kuba-und-chipgesetz-us-boersen-notieren-im-minus/100280659.html",
+    "sito": "handelsblatt.com"
+   },
+   {
+    "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/",
+    "sito": "thenationalnews.com"
+   },
+   {
+    "url": "https://www.adnkronos.com/finanza/cuba-brambilla-acomea-perche-i-mercati-non-temono-lattacco-e-guardano-a-taiwan_4DJQmpVkpQVjEoCmu79rii",
+    "sito": "Adnkronos"
+   },
+   {
+    "url": "https://www.wallstreetitalia.com/opinioni/cuba-lesilio-dorato-di-trump-secondo-intermonte/",
+    "sito": "wallstreetitalia.com"
+   },
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-turismo-a-cuba-crollato-del-90-20mila-lanno-dallitalia_4d921a09-cc20-4d52-8081-eaf5c5e742bf.html",
+    "sito": "ANSA"
+   },
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/scambi-italiani-con-cuba-ai-minimi-ma-i-sigari-resistono_3ffc0dbc-e577-4527-93a0-fca3731a2e2f.html",
+    "sito": "ANSA"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-27-520",
+  "sezione": "economia",
+  "uscito": "2026-12-28T18:36",
+  "altra_sezione": "politica",
+  "titolo": "Manovra 2027, 1.200 emendamenti delle opposizioni: voto finale il 29 dicembre",
+  "sommario": "La legge di bilancio è ancora in commissione. Tra le misure ci sono Quota 64 solo per il 2027, l'aliquota Irpef del 33% tra 50mila e 55mila euro e 2,4 miliardi in più per la sanità.",
+  "paragrafi": [
+   "La legge di bilancio per il 2027, la manovra, non è ancora approvata. Domenica 27 dicembre la commissione ha tenuto la discussione generale, durata tre ore. Il testo è atteso in aula alle 15 del 28 dicembre per essere votato il 29.",
+   "Il testo va approvato senza modifiche, per evitare l'esercizio provvisorio. I partiti del centrosinistra hanno presentato 1.200 emendamenti, mentre dalla maggioranza non ne sono arrivati di nuovi. Francesco Boccia, capogruppo del Pd (Partito democratico), chiederà di votare in aula solo 18 emendamenti unitari.",
+   "**Pensioni.** Solo per il 2027 torna Quota 64: si va in pensione a 64 anni con 39 anni di contributi per gli uomini e 38 per le donne, maturati entro la fine del 2026. Il calcolo è interamente contributivo. L'Ape sociale è prorogata al 2027.",
+   "**Tasse e lavoro.** Solo per il 2027 si applica l'aliquota Irpef (l'imposta sul reddito delle persone) del 33% alla fascia di reddito tra 50mila e 55mila euro. Per gli under 30 assunti a tempo indeterminato per la prima volta nel 2026 e nel 2027 c'è uno sconto del 30% sulla base imponibile Irpef, entro 40mila euro. Il bonus per le mamme lavoratrici con almeno due figli sale a 100 euro al mese.",
+   "**Famiglie.** Per i nuovi nati, anche adottati o in affido, arriva un fondo previdenziale da 100 euro annui. Per i contratti di affitto a canone concordato del 2027 l'aliquota è del 5%, e dell'1% per gli under 36.",
+   "**Sanità.** Il Fondo sanitario cresce di 2,4 miliardi, oltre al miliardo già previsto, con 510 milioni annui per il 2027-2028 e 260 milioni dal 2029. Le spese odontoiatriche sostenute fuori da Ue e Spazio economico europeo sono escluse dalle detrazioni Irpef del 19%.",
+   "**Imprese e banche.** Per tre anni c'è un credito d'imposta fino al 15% per gli investimenti in cybersicurezza. Le banche hanno una parziale indeducibilità delle spese amministrative e degli ammortamenti, e raddoppia l'imposta sulle transazioni finanziarie.",
+   "**Le posizioni.** Boccia ha definito il testo «la manovra della resa, costruita sulle convenienze elettorali della maggioranza e su una montagna di misure temporanee». Angelo Bonelli, leader di Avs (Alleanza Verdi e Sinistra), l'ha chiamata «una rapina sociale». Per Stefano Patuanelli, capogruppo del Movimento 5 Stelle, i problemi vanno oltre l'arrivo blindato del testo: la manovra «non dà risposte agli italiani». Sandra Savino, sottosegretaria all'Economia, rivendica l'impegno di «dare risposte alle famiglie, alle imprese e ai territori, mantenendo la responsabilità nella gestione delle risorse pubbliche».",
+   "L'esercizio provvisorio scatta se la manovra non è varata entro la fine dell'anno."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-27-520-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 26,
+  "fonti": [
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
+    "sito": "ANSA"
+   },
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+    "sito": "ANSA"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-28-129",
+  "sezione": "economia",
+  "uscito": "2026-12-28T17:47",
+  "titolo": "La Bank of Japan alza i tassi all'1,5%: massimo da 31 anni",
+  "sommario": "Il 18 dicembre la banca centrale giapponese ha portato il tasso di riferimento all'1,5%, con 7 voti su 9. Il governatore Kazuo Ueda ha indicato gli sviluppi dell'intelligenza artificiale tra i fattori per i prossimi rialzi.",
+  "paragrafi": [
+   "Il 18 dicembre 2026 la Bank of Japan (BOJ), la banca centrale giapponese, ha alzato il tasso di riferimento, cioè il tasso che guida il costo del denaro nell'economia, all'1,5%. È il livello più alto da 31 anni e il terzo rialzo dei tassi deciso dalla BOJ nel 2026.",
+   "La decisione è passata con 7 voti favorevoli su 9. Due membri del board hanno votato contro.",
+   "Il 24 dicembre, a Tokyo, il governatore Kazuo Ueda ha tenuto davanti al Consiglio dei consiglieri della Keidanren un discorso intitolato «AI and Japan's Economy». Secondo il resoconto di Reuters, Ueda ha spiegato che la forte domanda mondiale di intelligenza artificiale fa salire l'inflazione interna. Ha fatto aumentare i prezzi dei chip di memoria e di materie prime come il rame. Insieme allo yen debole, ha spinto i prezzi alla produzione e quelli di beni durevoli come computer e tablet. Per Ueda, gli sviluppi sull'AI saranno tra i fattori importanti per valutare tempi e ritmo dei rialzi.",
+   "Ueda ha anche avvertito che i ricavi delle aziende dell'intelligenza artificiale potrebbero non crescere abbastanza da giustificare i grandi investimenti. Questo potrebbe causare oscillazioni dei prezzi degli asset e tensioni sui finanziamenti, con possibili effetti sul sistema bancario. Nel medio-lungo periodo, ha aggiunto, l'AI potrebbe invece aumentare la capacità produttiva e frenare l'inflazione.",
+   "Lunedì 28 dicembre la BOJ ha pubblicato il sommario delle opinioni espresse nella riunione di dicembre. Secondo il resoconto di Reuters, un membro del board ha detto che il cambio, pur non essendo un obiettivo diretto della politica monetaria, è «uno dei fattori più importanti» per i prezzi interni e va monitorato con attenzione. Alcuni membri segnalano pressioni sui prezzi dalla domanda di AI e dai costi di spedizione del petrolio mediorientale. Altri, più prudenti, indicano consumi deboli e mercati volatili. Per Reuters, questo mostra una divisione nel board che potrebbe complicare i tempi del prossimo rialzo.",
+   "Sulle prossime mosse si è espresso Masato Koike, di Sompo Institute Plus. Secondo lui il rischio di prezzi in salita resta alto, ma non basta a forzare un rialzo consecutivo a gennaio, e la BOJ aspetterà marzo. È una previsione di un analista, non una decisione della banca centrale."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-129.jpg",
+   "tipo": "foto",
+   "didascalia": "Kazuo Ueda, governatore della Bank of Japan, nel febbraio 2026",
+   "inquadratura": "alto",
+   "autore": "Cabinet Secretariat (ritagliata)",
+   "licenza": "CC BY 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sanae_Takaichi_and_Kazuo_Ueda_in_February_2026.jpg"
+  },
+  "testate": 7,
+  "fonti": [
+   {
+    "url": "https://www.asahi.com/ajw/articles/17144900",
+    "sito": "asahi.com"
+   },
+   {
+    "url": "https://www.rte.ie/news/business/2026/1224/1603986-ai-boj-inflation/",
+    "sito": "rte.ie",
+    "titolo": "AI demand is driving inflation - Bank of Japan",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.channelnewsasia.com/business/bank-japan-debated-inflationary-impact-weak-yen-december-summary-shows-6738791",
+    "sito": "channelnewsasia.com"
+   },
+   {
+    "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+    "sito": "boj.or.jp",
+    "titolo": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy) : 日本銀行 Bank of Japan",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.channelnewsasia.com/east-asia/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
+    "sito": "channelnewsasia.com",
+    "titolo": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-28-038",
+  "sezione": "calcio",
+  "uscito": "2026-12-28T17:38",
+  "titolo": "Mastantuono, malcontento per l'impiego: la Fiorentina sente il Real Madrid",
+  "sommario": "Franco Mastantuono ha espresso alla dirigenza viola il disagio per ruolo e impiego. Il ds Paratici ha parlato con il Real Madrid e dice di credere che «se ne stia parlando troppo».",
+  "paragrafi": [
+   "Prima delle vacanze di Natale Franco Mastantuono, 19 anni, in prestito alla Fiorentina dal Real Madrid, ha espresso alla dirigenza viola il proprio malcontento per il ruolo e per l'impiego nelle ultime due gare: Napoli in Coppa Italia e Bologna in campionato. Tra il giocatore e Vanoli non c'è alcun problema personale. Fiorentina e Real Madrid hanno poi parlato del caso: il direttore sportivo Fabio Paratici ha contattato il club spagnolo.",
+   "Il 28 dicembre Paratici è intervenuto a Radio Anch'io Sport. «Credo che se ne stia parlando troppo», ha detto, ricordando che Mastantuono ha giocato 15 partite di Serie A su 16, tutte da titolare tranne una. Per il ds il ruolo non deve essere un problema. Ha aggiunto: «Abbiamo un ottimo rapporto con il Real Madrid e abbiamo parlato con loro di Franco». Secondo Paratici il giocatore deve essere contento di restare alla Fiorentina e crederci. Il ds ha anche detto che il malcontento di un giocatore è normale nel calcio e che il caso ha più risalto solo perché Mastantuono arriva da un grande club.",
+   "Sul futuro del prestito le ricostruzioni sono diverse. Secondo la Gazzetta dello Sport, l'interruzione non è del tutto esclusa, ma dall'entourage del giocatore filtra che non sta facendo pressioni per lasciare Firenze. Secondo Gianluca Di Marzio, i due club sono in costante contatto e si risentiranno a inizio settimana. La Fiorentina non ha ancora deciso e il Real, che riceve richieste da molte squadre, vorrebbe rispettare l'impegno preso con i viola.",
+   "Secondo Matteo Moretto, sul canale YouTube di Fabrizio Romano, per interrompere il prestito servirebbe l'ok di Fiorentina, Real e giocatore. Il Real non vorrebbe riprenderlo a gennaio e, se la Fiorentina premesse, vorrebbe prima un terzo club pronto. Secondo Sky Sport, il Napoli segue la situazione ed è pronto a garantire a Mastantuono lo spazio che cerca.",
+   "La Fiorentina ha 12 punti in 16 partite."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-038-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 20,
+  "fonti": [
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/28-12-2026/paratici-su-mastantuono-deve-essere-convinto-di-restare-alla-fiorentina.shtml",
+    "sito": "La Gazzetta dello Sport"
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/calciomercato/fiorentina-real-madrid-previsto-contatto-mastantuono-ultime-501137",
+    "sito": "Gianluca Di Marzio"
+   },
+   {
+    "url": "https://www.sosfanta.com/squadra/fiorentina/caso-mastantuono-input-fiorentina-veri-motivi-dialoghi-realmadrid-interrompere-prestito/",
+    "sito": "SOS Fanta"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/23-12-2026/mastantuono-addio-fiorentina-cosa-succede-real-madrid.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Mastantuono-Fiorentina, è già finita? Esplode il caso e il Real Madrid..."
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/calciomercato/mastantuono-napoli-calciomercato-news-28-dicembre-2026-501223",
+    "sito": "Gianluca Di Marzio"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-27-446",
+  "sezione": "calcio",
+  "uscito": "2026-12-28T17:38",
+  "titolo": "Inter, Dimarco ha un risentimento all'adduttore: tempi di recupero non comunicati",
+  "sommario": "Gli esami all'Humanitas hanno evidenziato un risentimento all'adduttore della coscia destra. Il comunicato dell'Inter non indica quando potrà tornare, mentre i giornali ipotizzano un rientro tra il 10 gennaio e la fine del mese.",
+  "paragrafi": [
+   "Federico Dimarco ha un risentimento all'adduttore della coscia destra. Lo ha comunicato l'Inter dopo gli esami clinici e strumentali che il giocatore ha fatto il 28 dicembre all'Istituto Humanitas di Rozzano. Dimarco era uscito all'intervallo della Supercoppa persa dai nerazzurri contro la Lazio.",
+   "Il comunicato del club non indica i tempi di recupero. Per questo le previsioni arrivano dai giornali e dai siti specializzati, e non sono uniformi.",
+   "Secondo la Gazzetta dello Sport, Dimarco salterà sicuramente la partita con il Sassuolo e quella con la Lazio. L'intenzione dell'allenatore Cristian Chivu e dello staff medico sarebbe riaverlo per il derby d'Italia contro la Juventus del 10 gennaio. Anche Sosfanta scrive che salterà Sassuolo e Lazio e proverà a esserci con la Juventus.",
+   "Più prudenti altre testate. Fantacalcio.it parla di un rientro verosimile verso metà gennaio e ritiene che Dimarco salterà sicuramente Lazio e Juventus. Secondo Fantamaster, con ogni probabilità l'esterno salterà Sassuolo, Lazio e Juventus e tornerà tra metà e fine gennaio.",
+   "Sulla stessa fascia c'è anche il caso di Carlos Augusto, fermo per un risentimento al polpaccio, al soleo della gamba destra. Non ha giocato la Supercoppa e domenica 27 dicembre si è allenato da solo ad Appiano Gentile. Secondo la Gazzetta, sta lavorando per rientrare ma non sarà al 100% per il Sassuolo. Fabrizio Romano, citato da CalcioD'Angolo, lo dà invece tra i convocati per quella partita. Fantacalcio.it ritiene che possa tornare disponibile già contro il Sassuolo.",
+   "Il calendario è fitto. L'Inter gioca in casa con il Sassuolo il 3 gennaio alle 12.30, poi affronta la Lazio il 6 gennaio. Il 10 gennaio, a San Siro, c'è il derby d'Italia con la Juventus."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-27-446.jpg",
+   "tipo": "foto",
+   "didascalia": "Federico Dimarco con la nazionale nel giugno 2025",
+   "inquadratura": "alto",
+   "autore": "MichaelEmilio (ritagliata)",
+   "licenza": "CC BY 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_26_(cropped).jpg"
+  },
+  "testate": 10,
+  "fonti": [
+   {
+    "url": "https://www.inter.it/it/notizie/condizioni-infortunio-federico-dimarco-dicembre-2026",
+    "sito": "Inter"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/27-12-2026/inter-chi-gioca-sulle-fasce-col-sassuolo-le-gerachie-di-chivu.shtml",
+    "sito": "La Gazzetta dello Sport"
+   },
+   {
+    "url": "https://www.sosfanta.com/news/inter-dimarco-infortunio-tempi-di-recupero-fantacalcio/",
+    "sito": "SOS Fanta"
+   },
+   {
+    "url": "https://www.fantacalcio.it/news/calcio-italia/28_12_2026/inter-le-condizioni-di-dimarco-il-comunicato-502540",
+    "sito": "Fantacalcio"
+   },
+   {
+    "url": "https://www.fantamaster.it/infortunio-dimarco-esami-strumentali-inter-ultime-notizie-2026-2027/",
+    "sito": "Fantamaster"
+   },
+   {
+    "url": "https://calciodangolo.com/inter-carlos-augusto-sassuolo-stones-everton-fantacalcio/",
+    "sito": "calciodangolo.com"
+   },
+   {
+    "url": "https://www.fantamaster.it/inter-quando-torna-carlos-augusto-infortunio-novita-dimarco/",
+    "sito": "Fantamaster"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-27-441",
+  "sezione": "calcio",
+  "uscito": "2026-12-28T17:38",
+  "titolo": "Juventus, per Yildiz richiesta da 100 milioni secondo la Gazzetta",
+  "sommario": "Secondo la Gazzetta dello Sport, la Juventus ha chiesto 100 milioni di euro per Kenan Yildiz, cifra che il PSG dovrebbe raggiungere. Per il giornale una cessione aiuterebbe il bilancio.",
+  "paragrafi": [
+   "Secondo la Gazzetta dello Sport, la Juventus ha chiesto 100 milioni di euro per Kenan Yildiz. È la cifra che il PSG dovrebbe raggiungere per portarlo via. Si tratta di una voce di mercato: non c'è alcuna offerta confermata.",
+   "Yildiz ha 21 anni, gioca nella Juventus ed è rientrato da poco in campo dopo un lungo stop per infortunio.",
+   "Sempre secondo la Gazzetta, una cessione porterebbe soldi al bilancio e aiuterebbe il club a rispettare il settlement agreement con la Uefa. Per il giornale, vendere Yildiz a 100 milioni sarebbe una scelta sia economica sia tecnica, ma toglierebbe alla Juventus il suo giocatore più forte mentre rincorre la Champions League.",
+   "Sul possibile interesse del PSG ha parlato Matteo Moretto. Secondo lui, il club francese ha fatto un sondaggio concreto perché cerca un giocatore con le caratteristiche di Yildiz. Moretto ha aggiunto che per la Juventus è fondamentale sapere se ci sarà un'offerta e di quanto sarà. Ha spiegato anche che a gennaio la Juventus dovrà cercare di far partire qualcuno, ma che molto dipende dai tempi.",
+   "Moretto riferisce però un quadro diverso sullo stato dei contatti: secondo la sua indiscrezione, non confermata, non ci sarebbe ancora una trattativa né un'offerta reale del PSG. I francesi si sarebbero informati sulla condizione fisica del giocatore e ci sarebbero stati solo contatti."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-27-441-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 7,
+  "fonti": [
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/27-12-2026/juve-yildiz-psg-sondaggio.shtml",
+    "sito": "La Gazzetta dello Sport"
+   },
+   {
+    "url": "https://www.sosfanta.com/squadra/juventus/moretto-yildiz-la-verita-sul-sondaggio-concreto-del-psg-e-la-posizione-della-juve-e-a-gennaio/",
+    "sito": "SOS Fanta"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-27-308",
   "sezione": "tecnologia",
   "uscito": "2026-12-27T13:36",
@@ -24,6 +335,7 @@
    "url_licenza": null,
    "pagina": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case"
   },
+  "testate": 8,
   "fonti": [
    {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
@@ -67,6 +379,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 3,
   "fonti": [
    {
     "url": "https://www.derstandard.at/story/3000000355969/gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein",
@@ -98,6 +411,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 3,
   "fonti": [
    {
     "url": "https://www.ilmessaggero.it/economia/news/fringe_benefit_manovra_cosa_cambia_2027-9973146.html",
@@ -128,6 +442,7 @@
    "url_licenza": "https://creativecommons.org/licenses/by/4.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_B_33.jpg"
   },
+  "testate": 8,
   "fonti": [
    {
     "url": "https://www.gazzetta.it/Calcio/Premier-League/26-12-2026/donnarumma-errore-newcastle-manchester-city.shtml",
@@ -168,6 +483,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-a2a-a-natale-chiariamo-le-conseguenze/",
@@ -210,6 +526,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 3,
   "fonti": [
    {
     "url": "https://www.agi.it/economia/news/2026-12-27/calo-prezzi-case-record-2008-40648685/",
@@ -242,6 +559,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.eurekalert.org/news-releases/1156917",
@@ -285,6 +603,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 4,
   "fonti": [
    {
     "url": "https://www.gazzetta.it/Calcio/Premier-League/26-12-2026/liverpool-leoni-chiesa-hull-city-mercato.shtml",
@@ -327,6 +646,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 3,
   "fonti": [
    {
     "url": "https://www.soldionline.it/notizie/economia-politica/agrumi-prezzi-quintuplicati-dal-campo-al-supermercato-cosa-denuncia-cia",
@@ -363,6 +683,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 27,
   "fonti": [
    {
     "url": "https://uslecce.it/antonio-calabro-e-il-nuovo-tecnico-della-prima-squadra/",
@@ -420,6 +741,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 24,
   "fonti": [
    {
     "url": "https://www.sosfanta.com/focus/mercato-varela-romano-inter-juve-napoli-dortmund/",
@@ -468,6 +790,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 4,
   "fonti": [
    {
     "url": "https://www.corriere.it/economia/aziende/26_dicembre_26/ansaldo-energia-verso-l-acquisizione-della-franco-tosi-meccanica-di-legnano-cosa-significa-il-matrimonio-delle-turbine-industriali-7a16b05a-901a-4009-a80f-c8bc1a961xlk.shtml",
@@ -503,6 +826,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://sport.sky.it/calciomercato/2026/12/22/calciomercato-serie-a-2027-quando-inizia-data",
@@ -543,6 +867,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.italpress.com/lukaku-underwhelms-at-fenerbahce-and-is-offered-to-clubs-in-spain/",
@@ -580,6 +905,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 4,
   "fonti": [
    {
     "url": "https://www.money.it/aumento-tasse-piemonte-approvato-si-paga-fino-a-106-euro-in-piu",
@@ -622,6 +948,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 4,
   "fonti": [
    {
     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/26/cgia-meno-imprese-in-sofferenza-ma-il-problema-usura-non-e-superato_86cbe7d4-6ba9-44f8-a4be-e4b242869689.html",
@@ -659,6 +986,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 10,
   "fonti": [
    {
     "url": "https://www.tgcom24.mediaset.it/economia/nexi-dati-sottratti-42mila-transazioni-digitali-attacco-informatico_120535320-202602k.shtml",
@@ -705,6 +1033,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 4,
   "fonti": [
    {
     "url": "https://www.acmilan.com/en/news/articles/media/2026-12-20/official-statement-mario-gila",
@@ -744,6 +1073,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 4,
   "fonti": [
    {
     "url": "https://www.adnkronos.com/economia/manovra-camera-quota-64-misure-oggi_iN3LZZtMxtp1w0U0Xi25m",
@@ -804,6 +1134,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 7,
   "fonti": [
    {
     "url": "https://www.teleborsa.it/DettaglioNews/199_2026-11-12_TLB/Manovra-UPB-Manca-visione-strutturale-Criticit-per-Irpef-sanit-e-coperture.html",
@@ -849,6 +1180,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 3,
   "fonti": [
    {
     "url": "https://www.calciomercato.com/notizie/juventus-per-gatti-spunta-lo-sporting-lisbona-idea-di-paulo-fonseca/blt16d7bd10b64db422",
@@ -885,6 +1217,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 4,
   "fonti": [
    {
     "url": "https://www.tuttosport.com/news/calcio/serie-a/atalanta/2026/12/17-153368009/scamacca_ce_lo_teniamo_all_atalanta_giuntoli_spegne_le_sirene_mercato",
@@ -948,6 +1281,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 19,
   "fonti": [
    {
     "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
@@ -1007,6 +1341,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 11,
   "fonti": [
    {
     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_797472c8-1a9d-4844-9305-7cc389a38bea.html",
@@ -1046,6 +1381,7 @@
    "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_Belgium_v_USA_6_July_2026-034.jpg"
   },
+  "testate": 4,
   "fonti": [
    {
     "url": "https://www.tuttomercatoweb.com/serie-a/de-bruyne-vacanza-testa-psv-belga-salutato-napoli-2307118",
@@ -1077,6 +1413,7 @@
    "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:FC_Salzburg_gegen_AS_Roma_(UEFA_Euroleague_play-off,_2023-02-16)_42.jpg"
   },
+  "testate": 4,
   "fonti": [
    {
     "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/milan/2026/12/19-153400299/mourinho_e_la_dura_stoccata_al_milan_endrick_parlano_sempre_di_lui_non_si_comportano_da_grande_club",
@@ -1130,6 +1467,7 @@
    "url_licenza": "https://creativecommons.org/licenses/by/4.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Sanae_Takaichi_and_Kazuo_Ueda_in_February_2026.jpg"
   },
+  "testate": 7,
   "fonti": [
    {
     "url": "https://www.rte.ie/news/business/2026/1224/1603986-ai-boj-inflation/",
@@ -1191,6 +1529,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 4,
   "fonti": [
    {
     "url": "https://www.italpress.com/via-libera-dal-senato-al-ddl-caregiver-con-86-si-e-legge/",
@@ -1242,6 +1581,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 5,
   "fonti": [
    {
     "url": "https://www.gianlucadimarzio.com/news-calcio/inter-marotta-calhanoglu-dichiarazioni-25-dicembre-2026-501114",
@@ -1283,6 +1623,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 3,
   "fonti": [
    {
     "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/inter/2026/12/23-153493663/le_normand_il_nome_nuovo_per_la_difesa_dellinter",
@@ -1328,6 +1669,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 40,
   "fonti": [
    {
     "url": "https://www.teleborsa.it/DettaglioNews/5_2026-12-22_TLB/Manovra-incassa-la-fiducia-alla-Camera-tutte-le-misure.html",
@@ -1387,6 +1729,7 @@
    "url_licenza": "https://creativecommons.org/licenses/by/3.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:AI%E5%8A%A9%E6%89%8B%E8%83%BD%E5%B8%AE%E6%88%91%E8%B6%85%E9%A2%91%EF%BC%9FCOMPUTEX_NV%E5%B1%95%E5%8C%BA%E4%BD%93%E9%AA%8C_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_07.png"
   },
+  "testate": 4,
   "fonti": [
    {
     "url": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
@@ -1437,6 +1780,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 7,
   "fonti": [
    {
     "url": "https://www.thenationalnews.com/future/technology/2026/12/24/openai-resumes-use-of-ai-model-where-agents-planned-wedding-and-created-daughter/",
@@ -1484,6 +1828,7 @@
    "url_licenza": "https://creativecommons.org/licenses/by/4.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg"
   },
+  "testate": 3,
   "fonti": [
    {
     "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
@@ -1521,6 +1866,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 10,
   "fonti": [
    {
     "url": "https://www.calciomercato.com/notizie/l-inter-vuole-varela-per-giugno-il-napoli-a-gennaio-chi-e-la-favorita-e-le-condizioni-del-monza/blt5832a90b59d713f1",
@@ -1552,6 +1898,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.dday.it/redazione/60019/samsung-display-porta-al-ces-2027-il-primo-schermo-qd-oled-da-83-pollici-luminanza-oltre-i-5000-nit",
@@ -1589,6 +1936,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 13,
   "fonti": [
    {
     "url": "https://www.sosfanta.com/news/roma-mercato-lookman-romano-atletico/",
@@ -1641,6 +1989,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 12,
   "fonti": [
    {
     "url": "https://www.calciomercato.com/notizie/gazzetta-dello-sport-la-juventus-guarda-a-due-colpi-dal-marsiglia-cosa-filtra-su-emerson-palmieri-e-hojbjerg/blte504edc6984804c0",
@@ -1704,6 +2053,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 19,
   "fonti": [
    {
     "url": "https://www.tuttomercatoweb.com/serie-a/lazio-monza-mercato-bloccato-servono-soldi-sbloccarlo-ultime-2306024",
@@ -1764,6 +2114,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 15,
   "fonti": [
    {
     "url": "https://www.acmilan.com/it/news/articoli/media/2026-12-20/comunicato-ufficiale-mario-gila",
@@ -1806,6 +2157,7 @@
    "url_licenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "pagina": "https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_font_right_20261126.jpg"
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
@@ -1845,6 +2197,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 13,
   "fonti": [
    {
     "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/23-12-2026/mastantuono-addio-fiorentina-cosa-succede-real-madrid.shtml",
@@ -1901,6 +2254,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 9,
   "fonti": [
    {
     "url": "https://www.gazzetta.it/Calcio/Nazionale/23-12-2026/galliani-italia-sento-mancini-tre-volte-al-giorno.shtml",
@@ -1943,6 +2297,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
@@ -1983,6 +2338,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
@@ -2023,7 +2379,8 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "testate": 2
  },
  {
   "id": "f-2026-12-22-248",
@@ -2052,7 +2409,8 @@
    "licenza": "",
    "url_licenza": null,
    "pagina": null
-  }
+  },
+  "testate": 5
  },
  {
   "id": "f-2026-12-22-254",
@@ -2076,6 +2434,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 5,
   "fonti": [
    {
     "url": "https://www.gianlucadimarzio.com/calciomercato/calciomercato-napoli-andre-contratto-cifre-501052",
@@ -2175,6 +2534,7 @@
    "url_licenza": "https://creativecommons.org/licenses/by/2.0",
    "pagina": "https://commons.wikimedia.org/wiki/File:Starship_Booster_Return_on_Final_Approach_(54063904149).jpg"
   },
+  "testate": 3,
   "fonti": [
    {
     "url": "https://www.ilsole24ore.com/art/l-impresa-spacex-riuscito-primo-doppio-recupero-AJOwqnuC",
@@ -2215,6 +2575,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 8,
   "fonti": [
    {
     "url": "https://www.gianlucadimarzio.com/interviste-e-storie/frosinone-abraham-possibile-affare-gennaio-serie-499647",
@@ -2260,6 +2621,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.ilsole24ore.com/art/iphone-sotto-attacco-cosa-sappiamo-finora-e-come-difendersi-AJjpU5sC",
@@ -2294,6 +2656,7 @@
    "url_licenza": null,
    "pagina": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6"
   },
+  "testate": 3,
   "fonti": [
    {
     "url": "https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6",
@@ -2344,6 +2707,7 @@
    "url_licenza": null,
    "pagina": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
@@ -2392,6 +2756,7 @@
    "url_licenza": null,
    "pagina": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping?utm_source=rss"
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
@@ -2430,6 +2795,7 @@
    "url_licenza": null,
    "pagina": "https://openai.com/it-IT/index/voyager"
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
@@ -2469,6 +2835,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -2503,6 +2870,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 18,
   "fonti": [
    {
     "url": "https://www.gianlucadimarzio.com/calciomercato/napoli-agente-rrahmani-incontro-500902",
@@ -2576,6 +2944,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 8,
   "fonti": [
    {
     "url": "https://www.calciomercato.com/notizie/napoli-allegri-il-mio-futuro-chiedete-al-presidente-e-de-laurentiis-telefona-a-dazn-in-diretta-max-resta/blt64daf766c08e37b1",
@@ -2650,6 +3019,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 9,
   "fonti": [
    {
     "url": "https://www.acffiorentina.com/news/le-parole-del-ds-paratici-dopo-il-bologna",
@@ -2718,6 +3088,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/ricercatore-di-google-si-dimette-e-lancia-lallarme-su-una-chernobyl-dellia_9e70cd2d-d738-4d99-8069-74a0d814983f.html",
@@ -2763,6 +3134,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 3,
   "fonti": [
    {
     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
@@ -2797,6 +3169,7 @@
    "url_licenza": null,
    "pagina": "https://www.anthropic.com/conjectures"
   },
+  "testate": 2,
   "fonti": [
    {
     "url": "https://www.anthropic.com/conjectures",
@@ -2845,6 +3218,7 @@
    "url_licenza": null,
    "pagina": null
   },
+  "testate": 10,
   "fonti": [
    {
     "url": "https://www.fantacalcio.it/news/calcio-italia/19_12_2026/milan-grave-infortunio-al-ginocchio-per-gila-la-nota-ufficiale-dei-rossoneri-502274",
