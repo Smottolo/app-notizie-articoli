@@ -1,5 +1,160 @@
 [
  {
+  "id": "f-2026-12-28-328",
+  "sezione": "economia",
+  "uscito": "2026-12-28T22:02",
+  "altra_sezione": "politica",
+  "titolo": "Manovra 2027, voto finale al Senato il 29 dicembre: cosa contiene",
+  "sommario": "La legge di bilancio, già approvata dalla Camera il 22 dicembre, attende il voto del Senato il 29. Tra le misure: Quota 64 per il solo 2027, sconto Irpef per gli under 30 e più fondi alla sanità.",
+  "paragrafi": [
+   "La legge di bilancio 2027, la manovra, è all'ultimo passaggio. Il 22 dicembre la Camera ha dato il suo via libera e ora manca solo il Senato, dove il voto è previsto per il 29 dicembre. Il testo era atteso in Aula alle 15 del giorno prima. La manovra non è ancora legge.",
+   "I tempi sono stretti perché, se la manovra non viene varata entro fine anno, scatta l'esercizio provvisorio, cioè il regime speciale temporaneo per le spese correnti.",
+   "Le opposizioni hanno presentato emendamenti. I partiti del centrosinistra ne hanno depositati 1.200, tra cui 18 emendamenti unitari delle opposizioni.",
+   "**Le misure principali**",
+   "Famiglie. Dal 2027 si potrà esentare dal bollo auto un veicolo con potenza fino a 80 kilowatt, secondo i requisiti previsti. Per i nuovi nati è previsto un fondo previdenziale da 100 euro annui. Il bonus per le mamme lavoratrici con almeno due figli sale a 100 euro mensili, da 60. Viene prorogato il bonus per le scuole paritarie: fino a 1.500 euro annui per le famiglie con Isee (l'indicatore che misura la situazione economica familiare) fino a 30mila euro.",
+   "Lavoro e tasse. Per gli under 30 assunti a tempo indeterminato per la prima volta c'è uno sconto del 30% sulla base imponibile Irpef (l'imposta sul reddito delle persone fisiche), entro il limite di 40mila euro. Solo per il 2027 l'aliquota Irpef del 33% viene estesa alla fascia di reddito tra 50mila e 55mila euro. Raddoppia l'imposta sulle transazioni finanziarie, cioè la tassa sulle operazioni di compravendita di strumenti finanziari.",
+   "Pensioni. Solo per il 2027 arriva Quota 64: si va in pensione a 64 anni con 39 anni di contributi per gli uomini e 38 per le donne.",
+   "Imprese. L'iperammortamento, un'agevolazione fiscale sugli investimenti delle imprese, è prorogato fino al 30 giugno 2029. Sono previsti 60 milioni a sostegno delle Pmi (piccole e medie imprese) per sistemi di intelligenza artificiale e sicurezza cibernetica.",
+   "Sanità. Il Fondo sanitario cresce di 2,4 miliardi, oltre al miliardo già previsto.",
+   "**Le posizioni**",
+   "Le opposizioni attaccano la manovra. Francesco Boccia, capogruppo del Pd al Senato, la definisce «la manovra della resa, costruita sulle convenienze elettorali della maggioranza e su una montagna di misure temporanee». Per Angelo Bonelli, leader di Avs, è «una rapina sociale». Stefano Patuanelli, capogruppo del M5S, dice che l'arrivo blindato al Senato è il problema minore: «I problemi di questa manovra sono altri e sono legati al fatto che non dà risposte agli italiani».",
+   "Sandra Savino, sottosegretaria all'Economia, rivendica per il governo l'impegno a dare risposte alle famiglie, alle imprese e ai territori, mantenendo la responsabilità nella gestione delle risorse pubbliche.",
+   "Paolo Biancone e Silvana Filomena Secinaro, dell'Università di Torino, scrivono su HuffPost Italia che le coperture sono concentrate sul 2027 e che parte del conto passa agli anni successivi. Il giudizio è degli autori.",
+   "Claudio Borghi (Lega) e Daniele Manca (Pd) chiedono che dalla prossima legislatura la manovra abbia tre letture parlamentari, per evitare un monocameralismo di fatto, cioè un esame in pratica affidato a una sola Camera.",
+   "Ora il testo passa al Senato."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-328-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 48,
+  "fonti": [
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
+    "sito": "ANSA"
+   },
+   {
+    "url": "https://www.huffingtonpost.it/economia/2026/12/28/news/chi_paga_la_manovra_oggi_e_domani_come_leggere_la_legge_di_bilancio-23963364/",
+    "sito": "huffingtonpost.it",
+    "titolo": "Chi paga la manovra, oggi e domani. Come leggere la Legge di Bilancio (di P. Biancone e S.F. Secinaro, UniTo)"
+   },
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+    "sito": "ANSA",
+    "titolo": "La manovra approda al Senato, voto finale entro martedì in commissione"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-28-183",
+  "sezione": "calcio",
+  "uscito": "2026-12-28T22:02",
+  "titolo": "Lecce, Antonio Calabro è il nuovo allenatore: contratto fino al 2028",
+  "sommario": "Il club ha ufficializzato il tecnico il 26 dicembre, dopo l'addio di Di Francesco. Il debutto è domenica 3 gennaio a Como, con il Lecce a un punto dalla zona retrocessione.",
+  "paragrafi": [
+   "Il Lecce ha affidato la prima squadra ad Antonio Calabro. Lo ha comunicato il club il 26 dicembre sul sito ufficiale. Calabro ha risolto il contratto con il Calcio Padova nello stesso giorno e ha firmato un accordo fino al 30 giugno 2028. L'allenatore in seconda è Fabrizio Del Rosso.",
+   "Calabro ha 50 anni, è nato a Galatina ed era stato esonerato dal Padova il 29 novembre. Prende il posto di Di Francesco, che aveva lasciato dopo il 5-1 subito in casa dall'Inter. Il Lecce è 16º in Serie A con 13 punti, a un solo punto dalla zona retrocessione.",
+   "Il 28 dicembre il nuovo allenatore è stato presentato alla stampa con il ds Trinchera e il presidente Sticchi Damiani. Trinchera ha detto che Calabro è stato la prima scelta, condivisa dal club, e che le voci su allenatori che avrebbero rifiutato il Lecce «non hanno niente di vero». Sticchi Damiani ha spiegato che Calabro è l'unico allenatore con cui ha parlato in questi giorni. Con Di Francesco, ha aggiunto, il club ha scelto la risoluzione di comune accordo invece delle dimissioni.",
+   "Sul piano tattico Calabro ha dichiarato: «Non voglio stravolgere l'identità di un club che viene da quattro salvezze consecutive». Non esclude di continuare con il 4-3-3.",
+   "Lo stesso giorno la squadra ha fatto il primo allenamento con Calabro al Centro Sportivo di Martignano. Secondo il club, Ilić era assente, Pierotti e Gandelman hanno fatto terapie e Berisha ha svolto una sessione personalizzata. Il Lecce non ha indicato diagnosi né tempi di recupero.",
+   "Il debutto in panchina è domenica 3 gennaio alle 15:00 a Como, allo stadio Giuseppe Sinigaglia."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-183-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 30,
+  "fonti": [
+   {
+    "url": "https://uslecce.it/antonio-calabro-e-il-nuovo-tecnico-della-prima-squadra/",
+    "sito": "Lecce",
+    "titolo": "Antonio Calabro è il nuovo tecnico della Prima Squadra"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Lecce/28-12-2026/lecce-calabro-si-presenta-un-sogno-essere-qui.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Calabro si presenta: \"Da tifoso, un sogno essere qui. Scordatevi una squadra da 30 passaggi di fila\""
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/news-calcio/calabro-lecce-allenatore-ufficiale-501148",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Calabro è il nuovo allenatore del Lecce: il comunicato"
+   },
+   {
+    "url": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/26/news/lecce_calabro_nuovo_allenatore-425826830/",
+    "sito": "la Repubblica"
+   },
+   {
+    "url": "https://uslecce.it/primo-allenamento-agli-ordini-di-mister-calabro/",
+    "sito": "Lecce",
+    "titolo": "Primo allenamento agli ordini di mister Calabro"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-28-011",
+  "sezione": "calcio",
+  "uscito": "2026-12-28T22:02",
+  "titolo": "Milan, Rabiot si allena a parte, Gabbia salta il Monza",
+  "sommario": "Adrien Rabiot, fermo per un infortunio muscolare, ha svolto il 28 dicembre una seduta differenziata, secondo Sky Sport, e sarà valutato giorno dopo giorno. Matteo Gabbia non giocherà contro il Monza.",
+  "paragrafi": [
+   "Il Milan ha ripreso gli allenamenti il 28 dicembre in vista di Monza-Milan, in programma sabato 2 gennaio alle 20.45. L'attenzione dell'allenatore Ruben Amorim è su Rabiot, fermo per un infortunio muscolare, che secondo quanto riferito da Sky Sport ha svolto una seduta differenziata. Le sue condizioni saranno valutate giorno dopo giorno dallo staff.",
+   "Sulla presenza di Rabiot a Monza le testate non hanno la stessa valutazione. Calciomercato.com lo definisce in dubbio, Gianluca Di Marzio lo considera improbabile, Fantacalcio.it lo dice fortemente in dubbio. Calciomercato.com e Fantacalcio.it ritengono più probabile rivederlo nella partita contro la Fiorentina, che si gioca a San Siro.",
+   "Gabbia non sarà della partita contro il Monza, allenato da Ivan Juric. Pervis Estupinan ha continuato a lavorare a parte. Secondo la Gazzetta dello Sport, riportata da SOSFanta, Rabiot è l'unico con qualche speranza di recupero per la sfida di sabato. Sempre secondo la Gazzetta, il Milan arriva alla ripresa con la rosa ridotta all'osso e la sosta natalizia non ha portato acquisti.",
+   "Sul futuro di Estupinan c'è anche una voce di mercato. Secondo la Gazzetta dello Sport, il giocatore \"ha la testa al mercato e già lontana da Milano\". Si tratta di quanto scrive il quotidiano: non c'è nessuna conferma di una sua partenza.",
+   "Il prossimo impegno del Milan è la trasferta di Monza, sabato 2 gennaio alle 20.45."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-011.jpg",
+   "tipo": "foto",
+   "didascalia": "Adrien Rabiot con la Francia ai Mondiali, luglio 2026",
+   "inquadratura": "alto",
+   "autore": "Bryan Berlin (ritagliata)",
+   "licenza": "CC BY-SA 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Adrien_Rabiot_France_v_Spain_7.24.26-069.jpg"
+  },
+  "testate": 6,
+  "fonti": [
+   {
+    "url": "https://www.calciomercato.com/notizie/milan-le-condizioni-di-rabiot-in-vista-del-monza/blt728e62190e18ae77",
+    "sito": "Calciomercato.com"
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/news-calcio/milan-rabiot-differenziato-monza-501226",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Milan, differenziato per Rabiot: verso il forfait contro il Monza"
+   },
+   {
+    "url": "https://www.fantacalcio.it/news/calcio-italia/28_12_2026/milan-gennaio-senza-rinforzi-e-infermeria-piena-rabiot-l-unico-vicino-al-recupero-502529",
+    "sito": "Fantacalcio",
+    "titolo": "Milan, gennaio senza rinforzi e infermeria piena: Rabiot l'unico vicino al recupero"
+   },
+   {
+    "url": "https://www.sosfanta.com/news/milan-saelemaekers-rabiot-estupinan-news/",
+    "sito": "SOS Fanta",
+    "titolo": "Milan, novità Saelemaekers e cosa filtra su Rabiot verso Monza"
+   },
+   {
+    "url": "https://www.fantacalcio.it/news/calcio-italia/28_12_2026/milan-come-sta-rabiot-le-condizioni-in-vista-del-monza-502548",
+    "sito": "Fantacalcio",
+    "titolo": "Milan, come sta Rabiot? Le condizioni in vista del Monza"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-28-094",
   "sezione": "economia",
   "uscito": "2026-12-28T18:36",
@@ -37,15 +192,20 @@
    },
    {
     "url": "https://www.lefigaro.fr/conjoncture/les-bourses-mondiales-prudentes-ce-lundi-apres-les-frappes-americaines-a-cuba-20261228",
-    "sito": "lefigaro.fr"
+    "sito": "lefigaro.fr",
+    "titolo": "Les Bourses mondiales prudentes ce lundi après les frappes américaines à Cuba",
+    "lingua": "in francese"
    },
    {
     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
-    "sito": "tagesschau.de"
+    "sito": "tagesschau.de",
+    "titolo": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
+    "lingua": "in tedesco"
    },
    {
     "url": "https://www.quotidiano.net/economia/lattacco-a-cuba-non-e-solo-militare-il-piano-usa-per-prendersi-il-mercato-dellavana-a67xzwcb",
-    "sito": "Quotidiano Sportivo"
+    "sito": "Quotidiano Sportivo",
+    "titolo": "L’attacco a Cuba non è solo militare: il piano Usa per prendersi il mercato dell’Avana"
    },
    {
     "url": "https://www.expansion.com/economia/2026/12/27/crece-tension-posible-intervencion-eeuu-cuba.html",
@@ -53,11 +213,15 @@
    },
    {
     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-kuba-und-chipgesetz-us-boersen-notieren-im-minus/100280659.html",
-    "sito": "handelsblatt.com"
+    "sito": "handelsblatt.com",
+    "titolo": "Dow, S&P 500, Nasdaq: Kuba und Chipgesetz – US-Börsen schließen im Minus",
+    "lingua": "in tedesco"
    },
    {
     "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/",
-    "sito": "thenationalnews.com"
+    "sito": "thenationalnews.com",
+    "titolo": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment | The National",
+    "lingua": "in inglese"
    },
    {
     "url": "https://www.adnkronos.com/finanza/cuba-brambilla-acomea-perche-i-mercati-non-temono-lattacco-e-guardano-a-taiwan_4DJQmpVkpQVjEoCmu79rii",
@@ -65,7 +229,8 @@
    },
    {
     "url": "https://www.wallstreetitalia.com/opinioni/cuba-lesilio-dorato-di-trump-secondo-intermonte/",
-    "sito": "wallstreetitalia.com"
+    "sito": "wallstreetitalia.com",
+    "titolo": "Cuba, l’esilio dorato di Trump secondo Intermonte | WSI"
    },
    {
     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-turismo-a-cuba-crollato-del-90-20mila-lanno-dallitalia_4d921a09-cc20-4d52-8081-eaf5c5e742bf.html",
@@ -113,7 +278,8 @@
    },
    {
     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
-    "sito": "ANSA"
+    "sito": "ANSA",
+    "titolo": "La manovra approda al Senato, voto finale entro martedì in commissione"
    }
   ]
  },
@@ -155,7 +321,9 @@
    },
    {
     "url": "https://www.channelnewsasia.com/business/bank-japan-debated-inflationary-impact-weak-yen-december-summary-shows-6738791",
-    "sito": "channelnewsasia.com"
+    "sito": "channelnewsasia.com",
+    "titolo": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+    "lingua": "in inglese"
    },
    {
     "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
@@ -198,15 +366,18 @@
   "fonti": [
    {
     "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/28-12-2026/paratici-su-mastantuono-deve-essere-convinto-di-restare-alla-fiorentina.shtml",
-    "sito": "La Gazzetta dello Sport"
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Paratici: \"Abbiamo parlato col Real di Mastantuono: deve essere convinto di rimanere e crederci\""
    },
    {
     "url": "https://www.gianlucadimarzio.com/calciomercato/fiorentina-real-madrid-previsto-contatto-mastantuono-ultime-501137",
-    "sito": "Gianluca Di Marzio"
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Fiorentina-Real Madrid: a inizio settimana nuovo contatto per il futuro di Mastantuono"
    },
    {
     "url": "https://www.sosfanta.com/squadra/fiorentina/caso-mastantuono-input-fiorentina-veri-motivi-dialoghi-realmadrid-interrompere-prestito/",
-    "sito": "SOS Fanta"
+    "sito": "SOS Fanta",
+    "titolo": "Caso Mastantuono, input dalla Fiorentina: i veri motivi! E col Real..."
    },
    {
     "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/23-12-2026/mastantuono-addio-fiorentina-cosa-succede-real-madrid.shtml",
@@ -215,7 +386,8 @@
    },
    {
     "url": "https://www.gianlucadimarzio.com/calciomercato/mastantuono-napoli-calciomercato-news-28-dicembre-2026-501223",
-    "sito": "Gianluca Di Marzio"
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Napoli, idea Mastantuono in caso di addio alla Fiorentina: le ultime"
    }
   ]
  },
@@ -247,27 +419,33 @@
   "fonti": [
    {
     "url": "https://www.inter.it/it/notizie/condizioni-infortunio-federico-dimarco-dicembre-2026",
-    "sito": "Inter"
+    "sito": "Inter",
+    "titolo": "Le condizioni di Federico Dimarco"
    },
    {
     "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/27-12-2026/inter-chi-gioca-sulle-fasce-col-sassuolo-le-gerachie-di-chivu.shtml",
-    "sito": "La Gazzetta dello Sport"
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Con Dimarco out chi gioca sulle fasce? Da Spence a Luis Henrique, le scelte di Chivu per Sassuolo e Lazio"
    },
    {
     "url": "https://www.sosfanta.com/news/inter-dimarco-infortunio-tempi-di-recupero-fantacalcio/",
-    "sito": "SOS Fanta"
+    "sito": "SOS Fanta",
+    "titolo": "UFFICIALE - Inter, ecco l'esito degli esami per Dimarco: le sue condizioni e i tempi di recupero"
    },
    {
     "url": "https://www.fantacalcio.it/news/calcio-italia/28_12_2026/inter-le-condizioni-di-dimarco-il-comunicato-502540",
-    "sito": "Fantacalcio"
+    "sito": "Fantacalcio",
+    "titolo": "Inter, le condizioni di Dimarco: il comunicato"
    },
    {
     "url": "https://www.fantamaster.it/infortunio-dimarco-esami-strumentali-inter-ultime-notizie-2026-2027/",
-    "sito": "Fantamaster"
+    "sito": "Fantamaster",
+    "titolo": "FLASH | Infortunio Dimarco, arrivano aggiornamenti: svelato l'esito degli esami strumentali"
    },
    {
     "url": "https://calciodangolo.com/inter-carlos-augusto-sassuolo-stones-everton-fantacalcio/",
-    "sito": "calciodangolo.com"
+    "sito": "calciodangolo.com",
+    "titolo": "Inter, Carlos Augusto verso il Sassuolo e Stones verso l’Everton: come cambia la difesa al fantacalcio – Calcio d'Angolo"
    },
    {
     "url": "https://www.fantamaster.it/inter-quando-torna-carlos-augusto-infortunio-novita-dimarco/",
@@ -306,7 +484,8 @@
    },
    {
     "url": "https://www.sosfanta.com/squadra/juventus/moretto-yildiz-la-verita-sul-sondaggio-concreto-del-psg-e-la-posizione-della-juve-e-a-gennaio/",
-    "sito": "SOS Fanta"
+    "sito": "SOS Fanta",
+    "titolo": "Yildiz, la verità sul sondaggio concreto del PSG e la posizione della Juve"
    }
   ]
  },
@@ -530,7 +709,8 @@
   "fonti": [
    {
     "url": "https://www.agi.it/economia/news/2026-12-27/calo-prezzi-case-record-2008-40648685/",
-    "sito": "agi.it"
+    "sito": "agi.it",
+    "titolo": "Scendono i prezzi delle case. Il calo più lungo dal 2008"
    }
   ]
  },
@@ -1092,7 +1272,8 @@
    },
    {
     "url": "https://www.money.it/pensioni-requisiti-2027-2028-spiegati-inps",
-    "sito": "money.it"
+    "sito": "money.it",
+    "titolo": "Pensioni, cambio regole da gennaio 2027. La nuova età pensionabile spiegata dall’Inps"
    },
    {
     "url": "https://quifinanza.it/pensioni/pensioni-2027-quota-64-manovra-rivalutazione-ape-sociale/1027833/",
