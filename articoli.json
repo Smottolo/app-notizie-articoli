@@ -1,5 +1,63 @@
 [
  {
+  "id": "f-2026-12-28-098",
+  "sezione": "economia",
+  "uscito": "2026-12-28T22:29",
+  "titolo": "Singapore incrimina Megaspeed: sotto accusa il trasferimento di 576 server Nvidia",
+  "sommario": "Lunedì 28 dicembre Singapore ha incriminato Megaspeed con due capi d'accusa. È il primo paese a perseguire penalmente la società. Il caso riguarda server con chip Nvidia per circa 162 milioni di dollari.",
+  "paragrafi": [
+   "Lunedì 28 dicembre Singapore ha incriminato Megaspeed con due capi d'accusa, previsti da una legge che consente di confiscare i proventi di reati gravi. Singapore è il primo paese a perseguire penalmente la società. Il caso riguarda 576 server con chip Nvidia, del valore di circa 162 milioni di dollari.",
+   "Secondo l'accusa, nel 2024 Megaspeed ha cospirato con Aperia International per trasferire i server a Superphi, società incriminata a novembre. Finora a Singapore sono state incriminate cinque persone e sette società, Megaspeed compresa. Le indagini vanno avanti dall'inizio del 2025 per false dichiarazioni sull'acquisto di server. Il tribunale ha concesso alla difesa otto settimane di rinvio.",
+   "Anche gli Stati Uniti indagano su Megaspeed per possibili violazioni dei controlli sulle esportazioni, cioè le regole che limitano la vendita all'estero di tecnologie considerate sensibili. A dicembre il Dipartimento di Giustizia americano ha reso pubblica un'incriminazione contro tre persone, accusate di aver aggirato i controlli sull'export di server.",
+   "Tra i nomi della vicenda c'è Alice Huang, ex dirigente di Megaspeed, sospettata dall'intelligence Usa di essere una spia cinese. Ebbe una relazione con Jensen Huang, capo di Nvidia.",
+   "Jensen Huang sostiene che i chip vengano contrabbandati in Cina, ma che la sua azienda non abbia trovato prove di un coinvolgimento di Megaspeed. La BBC scrive che i procuratori statunitensi non sono d'accordo. Megaspeed, dal canto suo, nega legami con Shuwei «Sam» Shao, uno dei tre imputati negli Usa, e dice che non ha mai lavorato per la società.",
+   "Sul fronte delle leggi americane, domenica 27 dicembre Donald Trump ha detto che non firmerà le norme che restringono l'export di chip verso la Cina, ma che non porrà il veto. La Cina minaccia contromisure se le leggi saranno applicate. Mao Ning, portavoce del ministero degli Esteri cinese, dice che le leggi Usa danneggeranno l'ordine economico e commerciale internazionale. Mark MacCarthy, della Georgetown University, ritiene che i controlli sull'export di chip siano una cattiva idea, perché spingeranno la Cina a investire di più nella propria produzione."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-098.jpg",
+   "tipo": "foto",
+   "didascalia": "Jensen Huang, capo di Nvidia, al Senato Usa a dicembre 2026",
+   "inquadratura": "centro",
+   "autore": "U.S. Senate COMMITTEE ON BANKING, HOUSING, AND URBAN AFFAIRS",
+   "licenza": "Public domain",
+   "url_licenza": null,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_testifying_before_the_COMMITTEE_ON_BANKING,_HOUSING,_AND_URBAN_AFFAIRS_(3_December_2026).jpg"
+  },
+  "testate": 11,
+  "fonti": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+    "sito": "bbc.co.uk",
+    "titolo": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+    "sito": "theguardian.com",
+    "titolo": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+    "sito": "aljazeera.com",
+    "titolo": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan/",
+    "sito": "thenationalnews.com",
+    "titolo": "China says stronger US chip and AI export laws would be 'detrimental' to bilateral ties | The National",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.nzz.ch/pro/die-lex-nvidia-eroeffnet-im-konflikt-zwischen-den-usa-und-china-eine-neue-front-ld.10102703",
+    "sito": "nzz.ch",
+    "titolo": "Chipexporte: Der Streit zwischen den USA und China droht sich zu verschärfen",
+    "lingua": "in tedesco"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-28-328",
   "sezione": "economia",
   "uscito": "2026-12-28T22:02",
@@ -37,7 +95,8 @@
   "fonti": [
    {
     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
-    "sito": "ANSA"
+    "sito": "ANSA",
+    "titolo": "Famiglie, imprese, lavoro e sanità: ecco la manovra"
    },
    {
     "url": "https://www.huffingtonpost.it/economia/2026/12/28/news/chi_paga_la_manovra_oggi_e_domani_come_leggere_la_legge_di_bilancio-23963364/",
@@ -94,7 +153,8 @@
    },
    {
     "url": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/26/news/lecce_calabro_nuovo_allenatore-425826830/",
-    "sito": "la Repubblica"
+    "sito": "la Repubblica",
+    "titolo": "Il Lecce ha scelto, Calabro è il nuovo allenatore"
    },
    {
     "url": "https://uslecce.it/primo-allenamento-agli-ordini-di-mister-calabro/",
@@ -130,7 +190,8 @@
   "fonti": [
    {
     "url": "https://www.calciomercato.com/notizie/milan-le-condizioni-di-rabiot-in-vista-del-monza/blt728e62190e18ae77",
-    "sito": "Calciomercato.com"
+    "sito": "Calciomercato.com",
+    "titolo": "Milan, le condizioni di Rabiot in vista del Monza"
    },
    {
     "url": "https://www.gianlucadimarzio.com/news-calcio/milan-rabiot-differenziato-monza-501226",
@@ -188,7 +249,8 @@
   "fonti": [
    {
     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/neos-cancella-i-voli-da-e-per-cuba-fino-al-4-gennaio_6e929055-537b-4b97-877f-a24cae02648c.html",
-    "sito": "ANSA"
+    "sito": "ANSA",
+    "titolo": "Neos cancella i voli da e per Cuba fino al 4 gennaio"
    },
    {
     "url": "https://www.lefigaro.fr/conjoncture/les-bourses-mondiales-prudentes-ce-lundi-apres-les-frappes-americaines-a-cuba-20261228",
@@ -209,7 +271,9 @@
    },
    {
     "url": "https://www.expansion.com/economia/2026/12/27/crece-tension-posible-intervencion-eeuu-cuba.html",
-    "sito": "expansion.com"
+    "sito": "expansion.com",
+    "titolo": "Crece la tensión por la posible intervención de EEUU en Cuba",
+    "lingua": "in spagnolo"
    },
    {
     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-kuba-und-chipgesetz-us-boersen-notieren-im-minus/100280659.html",
@@ -225,7 +289,8 @@
    },
    {
     "url": "https://www.adnkronos.com/finanza/cuba-brambilla-acomea-perche-i-mercati-non-temono-lattacco-e-guardano-a-taiwan_4DJQmpVkpQVjEoCmu79rii",
-    "sito": "Adnkronos"
+    "sito": "Adnkronos",
+    "titolo": "Cuba, Brambilla (AcomeA): \"perché i mercati non temono l’attacco e guardano a Taiwan\""
    },
    {
     "url": "https://www.wallstreetitalia.com/opinioni/cuba-lesilio-dorato-di-trump-secondo-intermonte/",
@@ -234,11 +299,13 @@
    },
    {
     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/il-turismo-a-cuba-crollato-del-90-20mila-lanno-dallitalia_4d921a09-cc20-4d52-8081-eaf5c5e742bf.html",
-    "sito": "ANSA"
+    "sito": "ANSA",
+    "titolo": "Il turismo a Cuba crollato del 90%, 20mila l'anno dall'Italia"
    },
    {
     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/scambi-italiani-con-cuba-ai-minimi-ma-i-sigari-resistono_3ffc0dbc-e577-4527-93a0-fca3731a2e2f.html",
-    "sito": "ANSA"
+    "sito": "ANSA",
+    "titolo": "Scambi italiani con Cuba ai minimi, ma i sigari resistono"
    }
   ]
  },
@@ -274,7 +341,8 @@
   "fonti": [
    {
     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
-    "sito": "ANSA"
+    "sito": "ANSA",
+    "titolo": "Famiglie, imprese, lavoro e sanità: ecco la manovra"
    },
    {
     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
@@ -449,7 +517,8 @@
    },
    {
     "url": "https://www.fantamaster.it/inter-quando-torna-carlos-augusto-infortunio-novita-dimarco/",
-    "sito": "Fantamaster"
+    "sito": "Fantamaster",
+    "titolo": "Inter: quando torna Carlos Augusto dall'infortunio, novità Dimarco"
    }
   ]
  },
@@ -480,7 +549,8 @@
   "fonti": [
    {
     "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/27-12-2026/juve-yildiz-psg-sondaggio.shtml",
-    "sito": "La Gazzetta dello Sport"
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Juve, cento milioni per Yildiz? Tre motivi per cederlo e tre per trattenerlo. VOTA Il sondaggio"
    },
    {
     "url": "https://www.sosfanta.com/squadra/juventus/moretto-yildiz-la-verita-sul-sondaggio-concreto-del-psg-e-la-posizione-della-juve-e-a-gennaio/",
