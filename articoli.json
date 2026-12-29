@@ -471,7 +471,9 @@
   "fonti": [
    {
     "url": "https://www.asahi.com/ajw/articles/17144900",
-    "sito": "asahi.com"
+    "sito": "asahi.com",
+    "titolo": "BOJ hikes policy rate to 1.5% aiming to curb rising prices | The Asahi Shimbun: Breaking News, Japan News and Analysis",
+    "lingua": "in inglese"
    },
    {
     "url": "https://www.rte.ie/news/business/2026/1224/1603986-ai-boj-inflation/",
