@@ -1,5 +1,202 @@
 [
  {
+  "id": "f-2026-12-29-369",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-29T17:34",
+  "titolo": "Google: un hacker ha rubato il codice di due modelli Gemini 4",
+  "sommario": "Google ha comunicato che un hacker ha sottratto copie del codice di Gemini 4 Hydrogen e Gemini 4 Carbon tra il 24 e il 25 dicembre. L'azienda non ha precisato quanto codice sia stato preso.",
+  "paragrafi": [
+   "Google ha comunicato con un post sul proprio blog che un hacker ha sottratto copie del codice di due modelli di intelligenza artificiale, Gemini 4 Hydrogen e Gemini 4 Carbon. L'intrusione è avvenuta tra il 24 e il 25 dicembre, cioè tra la Vigilia e Natale.",
+   "Secondo Google, l'autore ha sfruttato una vulnerabilità legata alle credenziali di un dipendente. Così è entrato in un ambiente di test cloud, cioè un sistema online usato per provare i programmi, che ospitava i modelli Gemini. I responsabili della sicurezza hanno poi bloccato l'accesso all'ambiente compromesso.",
+   "Resta da chiarire ciò che Google non ha detto: non ha precisato quanto codice sia stato sottratto, né se siano stati presi anche i pesi dei modelli. I pesi sono i valori numerici che un modello regola durante l'addestramento e in cui conserva ciò che ha imparato.",
+   "Google ha spiegato di non aver trovato segni di complicità interne, di manomissione dei modelli o di accessi non autorizzati ai dati di clienti, utenti e di addestramento. Non sono stati raggiunti altri modelli dell'azienda, compresi quelli di prossima generazione non ancora rilasciati. Google collabora con le forze dell'ordine per identificare l'autore. Nel post l'azienda parla anche di numerosi tentativi di accedere al codice dei modelli, suoi e di altre aziende di IA.",
+   "Due giorni prima la società francese Mistral aveva segnalato un «incidente di sicurezza» nei suoi ambienti di test, senza dire quando fosse avvenuto né cosa fosse compromesso. Reuters non ha potuto stabilire se i due casi siano collegati.",
+   "Per gli esperti, la gravità dipende proprio da cosa è stato preso. Juan Andres Guerrero-Saade, di SentinelOne, ha detto che se per «codice del modello» si intende lo strumento che esegue un modello già addestrato, la cosa non è molto preoccupante. Se invece è un modo vago per dire «pesi», la preoccupazione è di un altro livello: sono i «gioielli della corona» dell'IA e potrebbero servire a replicare parte dell'offerta di Google.",
+   "Heidy Khlaaf, chief scientist dell'AI Now Institute, ha spiegato che è difficile valutare il rischio perché Google non ha chiarito cosa sia stato preso. «Copie del codice» possono voler dire i pesi, oppure il codice per addestrare e rifinire i modelli. In quel caso l'attaccante avrebbe accesso alla proprietà intellettuale di Google su come costruisce i modelli di frontiera."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-369.png",
+   "tipo": "foto",
+   "didascalia": "Interfaccia di Gemini, il chatbot di Google, in una schermata del 2025",
+   "inquadratura": "centro",
+   "autore": "Google",
+   "licenza": "Public domain",
+   "url_licenza": null,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Google_Gemini_Screenshot_(2026).png"
+  },
+  "testate": 7,
+  "fonti": [
+   {
+    "url": "https://www.rte.ie/news/business/2026/1229/1604263-code-of-2-gemini-ai-models-stolen-in-data-breach/",
+    "sito": "rte.ie",
+    "titolo": "Code of 2 Gemini AI models stolen in data breach - Google",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+    "sito": "theguardian.com",
+    "titolo": "Google says hackers stole code linked to Gemini AI models over Christmas",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.dday.it/redazione/60060/hanno-rubato-il-codice-di-gemini-4-hydrogen-e-carbon-google-non-dice-se-siano-stati-sottratti-anche-i-pesi",
+    "sito": "DDay.it",
+    "titolo": "Hanno rubato il codice di Gemini 4 Hydrogen e Carbon. Google non dice se siano stati sottratti anche i pesi"
+   },
+   {
+    "url": "https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
+    "sito": "channelnewsasia.com",
+    "titolo": "Google says hacker stole code of two Gemini AI models in data breach",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-29-233",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-29T17:34",
+  "titolo": "Banche, servizi online bloccati al Consorzio Cse e in tre banche olandesi",
+  "sommario": "Dal 24 al 27 dicembre le attività online dei clienti del Consorzio Cse sono rimaste ferme. Il 29 dicembre NIBC, Ayvens Bank e BNG hanno chiuso alcune piattaforme nei Paesi Bassi.",
+  "paragrafi": [
+   "Dal 24 dicembre le attività online dei clienti del Consorzio Cse sono rimaste bloccate fino al 27 dicembre. Lo ha detto l'amministratore delegato del Consorzio, Vittorio Lombardi, in un'intervista a QN. Il Consorzio ha sede a San Lazzaro (Bologna) e collega 223 banche, 1.600 filiali, 3,2 milioni di conti correnti attivi e 5 milioni di utenti in rete.",
+   "Secondo Lombardi l'attacco è arrivato tramite intelligenza artificiale (IA) da siti di Singapore e dell'Estremo Oriente ed è stato intercettato dal monitoraggio. Il Consorzio ha chiuso di proposito app e home banking, cioè l'accesso ai conti da internet, e ha bloccato i canali dall'estero. Lombardi la definisce una scelta prudenziale, che ha permesso anche di fare manutenzione. Sempre secondo lui, non sono stati sottratti né dati dei clienti né soldi. L'amministratore delegato sostiene che la struttura abbia dimostrato capacità di resilienza.",
+   "Il 29 dicembre anche nei Paesi Bassi alcune banche hanno limitato i servizi online. NIBC e Ayvens Bank hanno dichiarato di aver chiuso l'accesso alle piattaforme dei conti deposito, citando una maggiore attività informatica ostile. Ciascuna ha circa 300.000 clienti con un conto deposito nel Paese. BNG, la banca che serve enti pubblici come comuni, scuole e ospedali, ha parlato di un problema di sicurezza e ha chiuso le piattaforme per evitare la perdita di dati e di soldi dei clienti. Sul suo sito ha scritto di non prevedere di risolvere prima di fine giornata, riferisce Reuters.",
+   "Nel corso della giornata NIBC ha riaperto l'accesso ai conti deposito ai clienti esistenti. Non è ancora possibile aprire nuovi conti online. Ayvens non era raggiungibile per un commento.",
+   "La banca centrale olandese segue la situazione «da vicino». Il mese scorso aveva segnalato la crescita dei cyberattacchi come uno dei principali rischi per la stabilità finanziaria. A inizio dicembre la Banca centrale europea (Bce) ha detto di valutare come le banche si difendono dai rischi informatici legati ai modelli di IA più avanzati. In un'intervista a Handelsblatt, la vigilante Bce Anneli Tuominen ha consigliato ai cittadini dell'area euro di tenere un po' di contante in casa, nel caso di un'ondata di attacchi informatici alle banche potenziati dall'IA."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-233-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 4,
+  "fonti": [
+   {
+    "url": "https://www.quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g",
+    "sito": "Quotidiano Sportivo",
+    "titolo": "Attacco hacker al Consorzio Cse, bloccati 5 milioni di clienti online"
+   },
+   {
+    "url": "https://www.channelnewsasia.com/business/three-dutch-banks-limit-service-due-cybersecurity-threats-6741391",
+    "sito": "channelnewsasia.com",
+    "titolo": "Three Dutch banks limit service due to cybersecurity threats",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-drei-niederlaendische-banken-sperren-dienste-nach-cyber-bedrohungen/100280867.html",
+    "sito": "handelsblatt.com",
+    "titolo": "Banken: Drei niederländische Banken sperren Dienste nach Cyber-Bedrohungen",
+    "lingua": "in tedesco"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-28-093",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-29T17:34",
+  "altra_sezione": "politica",
+  "titolo": "Trump non firma la legge sui chip AI, ma non la blocca",
+  "sommario": "Il presidente americano ha annunciato che non firmerà l'Export Controls Modernization Act, la legge che limita la vendita di chip AI alla Cina, ma che non porrà il veto: il testo diventerà legge. Pechino minaccia «contromisure risolute».",
+  "paragrafi": [
+   "Donald Trump ha annunciato che non firmerà l'Export Controls Modernization Act of 2026, la legge che limita l'esportazione dei chip per l'intelligenza artificiale (AI) verso la Cina. Non la bloccherà nemmeno con il veto: la lascerà diventare legge. Lo ha scritto domenica 27 dicembre in un post su Truth Social, la piattaforma social su cui il presidente comunica.",
+   "Nel post Trump definisce il testo «misguided», cioè sbagliato, e dannoso per i rapporti con la Cina. Secondo lui, però, la norma ridurrà la dipendenza cinese dai chip AI americani e accelererà molto gli sforzi di Pechino sui propri chip. Il 24 dicembre, in un'intervista telefonica alla NBC, aveva invece detto: «Penso che sia un disegno di legge che può causare molti problemi, ma lo firmerò. Non porrò alcun veto».",
+   "Il Congresso ha approvato la legge all'unanimità: il Senato il 20 dicembre, la Camera il 21. Un testo che arriva sulla scrivania del presidente e resta senza firma per 10 giorni, con il Congresso in sessione, diventa legge in automatico.",
+   "Secondo The Verge, la legge vieta la vendita a Pechino dei chip Nvidia chiamati Blackwell e impone al governo di informare il Congresso quando permette a società AI di vendere certi chip alla Cina. Handelsblatt e Der Spiegel scrivono che il testo dà più potere al Congresso sull'export di chip, obbliga le aziende a tracciare i semiconduttori contro il contrabbando e chiede regole più severe a Giappone e Paesi Bassi.",
+   "Pechino ha reagito. Guo Jiakun, portavoce del ministero degli Esteri cinese, ha minacciato «contromisure risolute». Liu Chang, portavoce dell'ambasciata cinese a Washington, ha detto che la legge danneggerebbe i rapporti bilaterali e destabilizzerebbe le catene di approvvigionamento dei semiconduttori.",
+   "La vicenda si intreccia con la tregua commerciale tra Stati Uniti e Cina, prorogata di sei mesi fino al 10 luglio 2027 (la scadenza precedente era il 10 gennaio 2027). Un alto funzionario dell'amministrazione USA, citato dalla FAZ, ha detto che la legge sui chip non ha pesato sulla proroga, perché l'accordo non riguarda i controlli sull'export.",
+   "Restano due indiscrezioni non confermate. Secondo Axios, un messaggio inviato a nome di Trump ai repubblicani durante le feste avrebbe avvertito che i controlli «potrebbero finire, letteralmente, nella terza guerra mondiale» e che un attacco cinese a Taiwan sarebbe «inevitabile». Secondo Reuters, Pechino starebbe valutando restrizioni all'export di terre rare, fino a un possibile divieto, se la legge entrerà in vigore."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-093.jpg",
+   "tipo": "foto",
+   "didascalia": "Donald Trump in un ritratto del gennaio 2026",
+   "inquadratura": "alto",
+   "autore": "Daniel Torok (ritagliata)",
+   "licenza": "Public domain",
+   "url_licenza": null,
+   "pagina": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_(HR).jpg"
+  },
+  "testate": 15,
+  "fonti": [
+   {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "sito": "The Verge",
+    "titolo": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+    "sito": "theguardian.com",
+    "titolo": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.corriere.it/economia/intelligenza-artificiale/26_dicembre_25/chip-trump-pronto-a-firmare-la-stretta-usa-pechino-avverte-a-rischio-l-ordine-economico-internazionale-785a59d1-aba6-45c5-b070-8abf5fbadxlk.shtml",
+    "sito": "corriere.it",
+    "titolo": "Chip, Trump pronto a firmare la stretta Usa sull’export. Pechino: «Se arriva l’ok, adotteremo contromisure»"
+   },
+   {
+    "url": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
+    "sito": "handelsblatt.com",
+    "titolo": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+    "lingua": "in tedesco"
+   },
+   {
+    "url": "https://eco.sapo.pt/2026/12/25/trump-nao-vai-vetar-lei-que-restringe-exportacoes-de-semicondutores/",
+    "sito": "eco.sapo.pt",
+    "titolo": "Trump não vai vetar lei que restringe exportações de semicondutores",
+    "lingua": "in portoghese"
+   },
+   {
+    "url": "https://www.faz.net/aktuell/wirtschaft/eskalation-im-handelsstreit-mit-china-trump-will-exportgesetz-unterschreiben-accg-201805062.html",
+    "sito": "faz.net"
+   },
+   {
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "sito": "TechCrunch",
+    "titolo": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-28-039",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-29T17:34",
+  "titolo": "Ricercatore di Anthropic: foto dell'Apollo 8 potrebbero mostrare un test nucleare",
+  "sommario": "Tre immagini dell'Apollo 8 mostrano un lampo sull'ovest della Cina. Secondo Nitarshan Rajkumar potrebbe essere un test nucleare.",
+  "paragrafi": [
+   "Un ricercatore di Anthropic, Nitarshan Rajkumar, ha chiesto a Opus 5.6, un modello di intelligenza artificiale dell'azienda, di cercare foto di test nucleari riprese dallo spazio. Il caso riguarda tre fotografie della missione Apollo 8, che mostrano un lampo sull'ovest della Cina. Il lampo si affievolisce fino a quasi sparire.",
+   "Il 22 dicembre Rajkumar ha scritto su X, il social network, che potrebbe essere l'unica immagine pubblica di una palla di fuoco nucleare vista dallo spazio, rimasta inosservata per 58 anni. Il riferimento è al test cinese del 27 dicembre 1968: una bomba all'idrogeno da circa tre megatoni (l'unità con cui si misura la potenza di un'esplosione nucleare) sul sito di Lop Nur.",
+   "Il lampo è molto piccolo. Secondo l'analisi dell'ingegnere informatico Rupert Deese, sulla pellicola misura circa un decimo di millimetro e poteva sembrare polvere. Viktor Bulybenko, analista indipendente, ha scritto sulla piattaforma GitHub che un difetto della pellicola non si affievolisce in quel modo, mentre lo fa una palla di fuoco.",
+   "Le valutazioni degli esperti vanno nella stessa direzione, con toni diversi. Ankit Panda, del Carnegie Endowment, ha osservato che una scoperta così straordinaria richiede una verifica rigorosa. Nella sua analisi conclude che l'Apollo 8 ha «quasi certamente» ripreso il lampo del test. L'astrofisico Jonathan McDowell ha detto a Gizmodo di ritenere convincenti le prove: «Ci credo».",
+   "Le tre foto furono scattate durante il viaggio di ritorno dalla Luna."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-039.jpg",
+   "tipo": "foto",
+   "didascalia": "Earthrise, la Terra vista dall'Apollo 8 in orbita lunare, 1968",
+   "inquadratura": "alto",
+   "autore": "NASA/Bill Anders (ritagliata)",
+   "licenza": "Public domain",
+   "url_licenza": null,
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cropped_NASA-Apollo8-Dec24-Earthrise_(cropped).jpg"
+  },
+  "testate": 2,
+  "fonti": [
+   {
+    "url": "https://www.ilsole24ore.com/art/claude-scopre-una-foto-scattata-spazio-test-nucleare-cinese-AJNtIxyC",
+    "sito": "Il Sole 24 Ore",
+    "titolo": "Claude scopre in una foto scattata dallo spazio un test nucleare cinese"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-29-144",
   "sezione": "economia",
   "uscito": "2026-12-29T12:05",
