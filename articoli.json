@@ -1,5 +1,67 @@
 [
  {
+  "id": "f-2026-12-29-145",
+  "sezione": "calcio",
+  "uscito": "2026-12-29T10:30",
+  "titolo": "Inter, Donnarumma avrebbe detto sì: secondo la Gazzetta, ipotesi per giugno",
+  "sommario": "Secondo la Gazzetta dello Sport, il portiere del Manchester City avrebbe dato la sua disponibilità all'Inter, tramite compagni di Nazionale e l'agente Enzo Raiola. L'operazione è un'ipotesi per giugno e a gennaio non risulta.",
+  "paragrafi": [
+   "Gigio Donnarumma, portiere del Manchester City allenato da Enzo Maresca, avrebbe detto sì all'Inter. Lo scrive la Gazzetta dello Sport, secondo cui il giocatore ha fatto arrivare la sua disponibilità in forma diretta, con alcuni compagni di Nazionale, e in forma indiretta, tramite l'agente Enzo Raiola. Si tratta di una voce di mercato, non confermata da comunicati dei club.",
+   "Sempre secondo la Gazzetta, l'operazione è un'ipotesi per giugno, quando lo scenario disciplinare del Manchester City sarà meno nebuloso. Il quotidiano scrive che Beppe Marotta, presidente dell'Inter, e Baccin starebbero organizzando un piano alternativo, senza aspettare la sentenza sul City.",
+   "A gennaio, scrive il giornale, l'operazione non risulta. L'Inter ha già due portieri e non avrebbe le risorse per offrire 25-30 milioni al City, che sarebbe poco propenso a cedere a metà stagione.",
+   "L'ostacolo principale, secondo la Gazzetta, è lo stipendio. Donnarumma dovrebbe abbassare il suo ingaggio e la proprietà dell'Inter, Oaktree, andrebbe convinta.",
+   "Intanto, sempre secondo la Gazzetta, Geronimo Rulli, vice di Donnarumma, è stato allertato per sostituirlo nella partita contro l'Everton."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-145.jpg",
+   "tipo": "foto",
+   "didascalia": "Gianluigi Donnarumma con la maglia dell'Italia nel 2025",
+   "inquadratura": "alto",
+   "autore": "MichaelEmilio (ritagliata)",
+   "licenza": "CC BY 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_B_33_(Donnarumma).jpg"
+  },
+  "testate": 3,
+  "fonti": [
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/29-12-2026/donnarumma-inter-manchester-city-dice-si.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "Donnarumma dice sì all'Inter, il colpo si può fare"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-29-023",
+  "sezione": "calcio",
+  "uscito": "2026-12-29T10:30",
+  "titolo": "Lucca, secondo Sky Sport l'agente Riso: «Non c'è solo il Genoa»",
+  "sommario": "Riso dice che per Lucca bisogna ancora parlare con il Napoli e che la scelta dipenderà dall'ambiente più adatto. Su Camarda con il Milan non se n'è ancora parlato.",
+  "paragrafi": [
+   "Secondo Sky Sport, Giuseppe Riso, agente di Lorenzo Lucca, ha detto il 28 dicembre a margine del Globe Soccer Awards di Dubai che per il giocatore il Genoa non è l'unica opzione: «Su Lorenzo non c'è solo il Genoa».",
+   "Riso ha spiegato che bisogna ancora parlare con il Napoli per trovare un accordo su Lucca. Ha aggiunto che il giocatore ha bisogno di giocare e di dimostrare di essere uno degli attaccanti italiani più forti. La scelta, ha detto, dipenderà dall'ambiente più adatto a esaltarne le qualità.",
+   "Nella stessa occasione Riso ha parlato anche di Camarda. Con il Milan, ha detto, non si è ancora parlato di lui. Ha aggiunto che ne discuterà con Krosche, appena arrivato al Milan, e che valuterà con Camarda il percorso migliore."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-023.jpg",
+   "tipo": "foto",
+   "didascalia": "Lorenzo Lucca con la maglia dell'Italia contro la Norvegia, giugno 2025",
+   "inquadratura": "alto",
+   "autore": "MichaelEmilio (ritagliata)",
+   "licenza": "CC BY 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_D_47.jpg"
+  },
+  "testate": 3,
+  "fonti": [
+   {
+    "url": "https://sport.sky.it/calciomercato/2026/12/28/lucca-camarda-calciomercato-news",
+    "sito": "Sky Sport",
+    "titolo": "Giuseppe Riso: 'Su Lucca non c'è solo il Genoa. Camarda? Non abbiamo ancora parlato con il Milan'"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-28-140",
   "sezione": "calcio",
   "uscito": "2026-12-29T04:37",
