@@ -1,5 +1,76 @@
 [
  {
+  "id": "f-2026-12-29-474",
+  "sezione": "economia",
+  "uscito": "2026-12-29T23:38",
+  "altra_sezione": "politica",
+  "titolo": "Manovra, il Senato approva in via definitiva: 107 sì e 60 no",
+  "sommario": "La legge di Bilancio 2027, da 26 miliardi, ha avuto il sì definitivo dopo la fiducia. Il testo non poteva essere modificato, per evitare l'esercizio provvisorio.",
+  "paragrafi": [
+   "Il 29 dicembre 2026 il Senato ha approvato in via definitiva la legge di Bilancio 2027 con 107 voti favorevoli, 60 contrari e nessun astenuto. Era la seconda lettura del testo già votato dalla Camera. Poco prima il governo aveva ottenuto la fiducia sull'articolo 1 con 112 sì, 66 no e nessun astenuto. La manovra vale 26 miliardi ed è la quinta e ultima della legislatura. Tra le coperture ci sono la stretta sulla rivalutazione delle pensioni e il contributo di banche e assicurazioni.",
+   "Se la legge non viene varata entro fine anno scatta l'esercizio provvisorio, cioè la gestione dei conti dello Stato senza la legge di Bilancio approvata. La commissione Bilancio non aveva concluso l'esame dei 1.252 emendamenti. Le opposizioni (Pd, M5S, Iv, Avs, Autonomie) hanno depositato in Aula 18 emendamenti unitari e hanno chiesto al governo di non porre la fiducia.",
+   "Sul fisco, l'aliquota Irpef (l'imposta sul reddito delle persone) del 33% viene estesa fino a 55mila euro, per la fascia tra 50mila e 55mila euro. Vale solo per il 2027 e fa risparmiare al massimo 500 euro l'anno. Per le partite Iva la soglia della flat tax, il regime con imposta agevolata, sale da 85mila a 100mila euro. Ai fini dell'Iva resta a 85mila.",
+   "Sulle pensioni arriva Quota 64: serve avere 64 anni di età e 39 di contributi (38 per le donne) maturati entro il 31 dicembre 2026, con il calcolo contributivo. Le domande vanno presentate entro il 30 aprile 2027 e la pensione non decorre prima del primo maggio.",
+   "Per le famiglie, il bonus per le mamme lavoratrici con almeno due figli sale a 100 euro al mese. Nasce poi un fondo per i nuovi nati da 100 euro l'anno, valido anche per i minori adottati o in affidamento. Gli over 75 con pensioni fino a 28mila euro avranno 300 euro una tantum per la salute: sono stanziati 1,645 miliardi e la domanda va presentata all'Inps, l'istituto della previdenza, entro il 31 maggio 2027.",
+   "Le posizioni restano distanti. La presidente del Consiglio Giorgia Meloni ha definito la manovra «seria e responsabile» e ha detto che, sull'accusa di tagli alla sanità, «niente di più falso». Il presidente della commissione Bilancio Nicola Calandrini (FdI) ha definito i 18 emendamenti unitari «un'operazione puramente tattica», perché qualsiasi modifica imporrebbe una terza lettura alla Camera e farebbe scattare l'esercizio provvisorio.",
+   "Per le opposizioni, la segretaria del Pd Elly Schlein ha parlato di una manovra di «una destra che non sa governare», con tagli a sanità, scuola e pensioni, misure spot e un nuovo condono. Angelo Bonelli (Avs) l'ha definita «la manovra più ingiusta di questa legislatura» perché taglia la rivalutazione delle pensioni. La capogruppo del Pd alla Camera Chiara Braga ha parlato di propaganda e sacrifici per pensionati, lavoratori e famiglie. Il capogruppo del Pd Francesco Boccia ha chiesto a Meloni «il coraggio di non apporre la fiducia» per votare le 18 proposte unitarie."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-474-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 105,
+  "fonti": [
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge_acc17beb-3d90-4f4b-bd44-65ade0793d6b.html",
+    "sito": "ANSA",
+    "titolo": "Via libera definitivo del Senato alla manovra con 107 sì, è legge"
+   },
+   {
+    "url": "https://www.agi.it/economia/news/2026-12-29/manovra-misure-40713518/",
+    "sito": "agi.it",
+    "titolo": "Approvata la Manovra: da Irpef alle pensioni, le principali misure"
+   },
+   {
+    "url": "https://www.lapresse.it/economia/2026/12/29/manovra-ultimo-round-al-senato-oggi-la-fiducia-le-opposizioni-chiedono-di-non-approvarla/",
+    "sito": "lapresse.it",
+    "titolo": "Manovra, ultimo round al Senato: oggi la fiducia. Le opposizioni chiedono di non approvarla"
+   },
+   {
+    "url": "https://www.ilmessaggero.it/economia/manovra_2027_voto_finale_senato_pnrr_ultima_rata_28_4_miliardi-9975228.html",
+    "sito": "ilmessaggero.it",
+    "titolo": "Pensioni, Irpef e condono: la Manovra al voto finale. Chiuso il Pnrr, l’Italia incassa l’ultima rata da 28,5 miliardi"
+   },
+   {
+    "url": "https://www.italpress.com/via-libera-definitivo-del-senato-alla-manovra/",
+    "sito": "italpress.com",
+    "titolo": "Via libera definitivo del Senato alla manovra",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/28/famiglie-imprese-lavoro-e-sanita-ecco-la-manovra_9b86ec09-cb1a-47d5-8964-2de060d5ad94.html",
+    "sito": "ANSA",
+    "titolo": "Famiglie, imprese, lavoro e sanità: ecco la manovra"
+   },
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+    "sito": "ANSA",
+    "titolo": "La manovra approda al Senato, voto finale entro martedì in commissione"
+   },
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/meloni-manovra-seria-e-responsabile-risorse-concentrate-su-priorita-concrete_68bb8fcd-b329-4e50-8b59-4cfd018d22e8.html",
+    "sito": "ANSA",
+    "titolo": "Meloni, manovra seria e responsabile, risorse concentrate su priorità concrete"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-29-549",
   "sezione": "tecnologia",
   "uscito": "2026-12-29T23:31",
