@@ -1,5 +1,35 @@
 [
  {
+  "id": "f-2026-12-28-140",
+  "sezione": "calcio",
+  "uscito": "2026-12-29T04:37",
+  "titolo": "Napoli, secondo Sky Sport il Palmeiras offre 12 milioni per Neres",
+  "sommario": "Il club brasiliano avrebbe fatto recapitare al Napoli una proposta per l'esterno David Neres. Sempre secondo Sky Sport, l'operazione potrebbe concretizzarsi nelle prossime settimane.",
+  "paragrafi": [
+   "Secondo Sky Sport, il Palmeiras avrebbe fatto recapitare al Napoli una proposta di 12 milioni di euro per David Neres. Sempre secondo Sky Sport, il club brasiliano sarebbe il più interessato all'esterno. La notizia è stata ripresa da Fantamaster ed è una voce di mercato, non una trattativa confermata.",
+   "Secondo Sky Sport, l'operazione potrebbe concretizzarsi nelle prossime settimane. Fantamaster aggiunge una propria valutazione, che presenta come ipotesi: il Napoli potrebbe accettare l'offerta e separarsi dal giocatore.",
+   "Neres è un esterno brasiliano del Napoli. In Europa ha giocato in passato anche con l'Ajax e con il Benfica."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-140-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 3,
+  "fonti": [
+   {
+    "url": "https://www.fantamaster.it/cessione-neres-palmeiras-napoli-ultime-notizie-2026-2027/",
+    "sito": "Fantamaster",
+    "titolo": "Neres saluta il Napoli e il fantacalcio: pronta offerta da oltre 10 milioni"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-28-098",
   "sezione": "economia",
   "uscito": "2026-12-28T22:29",
