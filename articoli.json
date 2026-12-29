@@ -1,5 +1,91 @@
 [
  {
+  "id": "f-2026-12-29-549",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-29T23:31",
+  "titolo": "La Camera USA ascolterà il 9 febbraio Altman, Zuckerberg e altri sull'IA",
+  "sommario": "La commissione Energia e Commercio ascolterà i vertici di cinque aziende dell'intelligenza artificiale. L'annuncio è del democratico Frank Pallone Jr., che presiederà la commissione.",
+  "paragrafi": [
+   "La commissione Energia e Commercio della Camera dei rappresentanti degli Stati Uniti terrà il 9 febbraio un'audizione con i vertici delle aziende di intelligenza artificiale (IA). L'ha annunciata martedì 29 dicembre Frank Pallone Jr., deputato democratico e presidente entrante della commissione.",
+   "I testimoni sono Sam Altman, amministratore delegato di OpenAI, Mark Zuckerberg di Meta, Sundar Pichai di Alphabet e Google, Dario Amodei di Anthropic ed Elon Musk di SpaceX.",
+   "Pallone ha dichiarato: «Il popolo americano vuole che il Congresso stabilisca le regole del gioco per l'IA e siamo pronti a creare paletti solidi e applicabili». Ha aggiunto che il Congresso ha la responsabilità di stabilire regole per questa tecnologia e che spera che le aziende siano una «parte produttiva» del processo.",
+   "L'audizione arriva mentre i democratici assumono il controllo della Camera, a gennaio. Secondo The Guardian, il passaggio può portare a un controllo più stretto sulle aziende e a nuovi tentativi di regolare una tecnologia in rapida evoluzione.",
+   "Sempre secondo The Guardian, il settore non ha una posizione unica sulle regole. Amodei ha messo in guardia da rischi potenzialmente catastrofici dei sistemi sempre più potenti, mentre altri dirigenti insistono per accelerare lo sviluppo ed evitare restrizioni pesanti.",
+   "Secondo Le Figaro, il tema è diventato più sentito perché i rischi crescono e la tecnologia ha favorito un forte aumento di attacchi informatici e fughe di dati."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-549.jpg",
+   "tipo": "foto",
+   "didascalia": "Sam Altman, amministratore delegato di OpenAI, nel 2025",
+   "inquadratura": "alto",
+   "autore": "Steve Jurvetson (ritagliata)",
+   "licenza": "CC BY 2.0",
+   "url_licenza": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg"
+  },
+  "testate": 5,
+  "fonti": [
+   {
+    "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+    "sito": "theguardian.com",
+    "titolo": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771",
+    "sito": "channelnewsasia.com",
+    "titolo": "US House panel sets February hearing with leading AI executives",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.lefigaro.fr/secteur/high-tech/mark-zuckerberg-sam-altman-elon-musk-les-patrons-de-la-tech-convoques-au-congres-americain-sur-la-regulation-de-l-ia-20261229",
+    "sito": "lefigaro.fr",
+    "titolo": "Mark Zuckerberg, Sam Altman, Elon Musk… Les patrons de la tech convoqués au Congrès américain sur la régulation de l’IA",
+    "lingua": "in francese"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-29-370",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-29T23:31",
+  "titolo": "Anthropic toglie da Claude Desktop il modulo Umber Finch, test antifrode",
+  "sommario": "Il modulo non documentato, scoperto dallo sviluppatore WildVariable, è stato attivo dal 15 al 27 dicembre. Anthropic lo definisce un test di prevenzione delle frodi e dice di averlo concluso.",
+  "paragrafi": [
+   "Anthropic ha tolto dall'app Claude Desktop un modulo, cioè un componente del software, che raccoglieva dati sui dispositivi. Si chiama \"Umber Finch\" e non era documentato. L'ha scoperto lo sviluppatore cinese WildVariable, del progetto LiteLoaderCC.",
+   "Secondo l'analisi di WildVariable, il modulo ha eseguito 153 interrogazioni di sistema, cioè richieste di informazioni al computer su cui gira l'app. Ha poi prodotto un report con 136 campi di dati.",
+   "Anthropic ha spiegato la vicenda in una pagina di supporto di Claude aggiornata, riportata da The Verge. L'azienda definisce il modulo un \"fraud prevention test\", un test di prevenzione delle frodi. Era attivo dal 15 al 27 dicembre su meno del 10% degli account Free, Pro, Max e Ultra. Anthropic dichiara che il test \"did not read your chats, documents, or anything you typed\", cioè non leggeva chat, documenti né ciò che l'utente scriveva.",
+   "Il test è nato, spiega Anthropic, dopo un aumento degli abusi. Venivano creati account falsi e poi venduti a utenti in regioni non supportate o già bannati.",
+   "L'azienda dice di aver terminato il test, tolto il codice dall'app e di stare cancellando i dati raccolti. Aggiornando Claude Desktop si elimina anche l'eventuale codice rimasto inattivo. Anthropic ammette inoltre che il codice era \"broader than the test required\", più ampio di quanto il test richiedesse, e promette più trasparenza nei test futuri.",
+   "Sul caso ci sono posizioni diverse. Nadim Kobeissi, di Symbolic Software, ha descritto il comportamento come spyware, cioè un software che raccoglie dati di nascosto, e ha suggerito agli utenti di rimuovere Claude Desktop, secondo Il Sole 24 Ore. Sempre secondo il quotidiano, Addy Osmani, del gruppo tecnico di Claude Code, ha parlato di un esperimento limitato per individuare account usati su larga scala e servizi di rivendita, e ha detto che il sistema non leggeva le conversazioni. Dopo si è dissociato dalla decisione, dicendo di non esserne stato coinvolto.",
+   "Il Sole 24 Ore scrive che non ci sono prove di un malware pensato per rubare dati. Per il quotidiano, però, si tratta di un componente di raccolta dati dichiarato in modo inadeguato. I ricercatori, aggiunge, non hanno trovato prove di registrazione dei tasti premuti."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-370.jpg",
+   "tipo": "foto",
+   "didascalia": "Schermata dell'app Claude per computer di Anthropic, 2025",
+   "inquadratura": "alto",
+   "autore": "Прикли (ritagliata)",
+   "licenza": "CC0",
+   "url_licenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Claude_ru_wiki.png"
+  },
+  "testate": 4,
+  "fonti": [
+   {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "sito": "The Verge",
+    "titolo": "Anthropic removes Claude feature that silently scanned your devices",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.ilsole24ore.com/art/claude-desktop-controllo-occulto-pc-riapre-partita-privacy-e-gdpr-AJgzHozC",
+    "sito": "Il Sole 24 Ore",
+    "titolo": "Claude Desktop, il controllo occulto sui pc riapre la partita su privacy e Gdpr"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-29-369",
   "sezione": "tecnologia",
   "uscito": "2026-12-29T17:34",
