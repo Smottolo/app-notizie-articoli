@@ -1,5 +1,84 @@
 [
  {
+  "id": "f-2026-12-29-558",
+  "sezione": "economia",
+  "uscito": "2026-12-30T04:28",
+  "titolo": "Polo strategico nazionale: Poste entra con il 20%, Leonardo al 35%",
+  "sommario": "Poste Italiane ha rilevato da Cdp Equity il 20% di Psn, mentre Leonardo è salita dal 25% al 35% prendendo la quota di Sogei. Il capitale è ora diviso tra Tim, Leonardo e Poste.",
+  "paragrafi": [
+   "Il Polo strategico nazionale (Psn) ha un nuovo assetto azionario. Poste Italiane ha acquisito da Cdp Equity il 20% del capitale di Psn. Leonardo ha portato la sua quota dal 25% al 35%, rilevando il 10% che era di Sogei. Il capitale è ora diviso tra Tim (45%), Leonardo (35%) e Poste Italiane (20%). Le operazioni sono concluse.",
+   "Poste ha pagato 19,9 milioni di euro per la sua quota. Leonardo ne ha pagati 8,5 per il 10% di Sogei, un importo che comprende la recente ricapitalizzazione di Psn effettuata da Sogei. Poste è anche azionista all'86,9% di Tim, quindi entra in Psn sia con la quota diretta sia attraverso Tim.",
+   "Nella nota con cui ha comunicato il nuovo assetto, Psn ringrazia Cdp Equity e Sogei per il contributo dato nei primi anni di attività. Secondo la società, il nuovo assetto consolida il suo posizionamento: Psn dovrà accompagnare le amministrazioni pubbliche nel completare la migrazione al cloud già avviata, cioè lo spostamento dei servizi informatici su infrastrutture in rete. Il lavoro comprende anche l'adeguamento e l'evoluzione delle componenti applicative.",
+   "Sempre secondo Psn, mettere insieme le competenze industriali e tecnologiche di Tim, Leonardo e Poste è una leva strategica per la crescita. Aiuta, dice la nota, a rispondere alle crescenti minacce informatiche e a garantire sicurezza, resilienza e sovranità digitale.",
+   "Poste ha detto di voler contribuire allo sviluppo del mercato del cloud in Italia insieme a Tim, mettendo a frutto le proprie competenze tecnologiche e industriali. Lorenzo Mariani, amministratore delegato di Leonardo, ha parlato di un ampliamento dell'offerta di Psn con cybersecurity, intelligenza artificiale e gestione dei dati. Con la quota più alta, ha dichiarato, Leonardo rafforza il posizionamento strategico nella sovranità digitale e il ruolo di partner industriale e tecnologico."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-558-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 6,
+  "fonti": [
+   {
+    "url": "https://www.adnkronos.com/cronaca/polo-strategico-nazionale-con-poste-tim-leonardo-a-sostegno-della-trasformazione-digitale-della-pa_2E4P13i2wBOnaUSJXlCmqu",
+    "sito": "Adnkronos",
+    "titolo": "Polo strategico nazionale: con Poste-Tim-Leonardo a sostegno della trasformazione digitale della Pa"
+   },
+   {
+    "url": "https://www.teleborsa.it/DettaglioNews/171_2026-12-29_TLB/Polo-Strategico-Nazionale-Poste-entra-con-il-20-con-TIM-il-gruppo-sale-al-65-Leonardo-al-35.html",
+    "sito": "teleborsa.it",
+    "titolo": "Polo Strategico Nazionale, Poste entra con il 20%: con TIM il gruppo sale al 65%. Leonardo al 35%"
+   },
+   {
+    "url": "https://www.teleborsa.it/DettaglioNews/155_2026-12-29_TLB/Leonardo-sale-al-35-del-Polo-Strategico-Nazionale-con-acquisto-del-10-da-Sogei-per-85-milioni-di-euro.html",
+    "sito": "teleborsa.it",
+    "titolo": "Leonardo sale al 35% del Polo Strategico Nazionale con acquisto del 10% da Sogei per 8,5 milioni di euro"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-29-490",
+  "sezione": "calcio",
+  "uscito": "2026-12-30T04:28",
+  "titolo": "Genoa, Messias fermo per un problema al polpaccio: salta Cagliari e Monza",
+  "sommario": "Il 29 dicembre l'attaccante non si è allenato per un problema muscolare. Secondo l'ANSA salta Cagliari e Monza, è in dubbio per Bologna e si teme uno stop più lungo.",
+  "paragrafi": [
+   "Il Genoa perde Junior Messias per un problema muscolare a un polpaccio. Il 29 dicembre il giocatore non si è allenato. Secondo l'ANSA farà accertamenti strumentali approfonditi e le notizie ufficiali sono ancora in attesa.",
+   "Sempre secondo l'agenzia, Messias non sarà sicuramente disponibile per Cagliari-Genoa di sabato 2 gennaio e per Genoa-Monza di martedì 5 gennaio. È in dubbio per Bologna-Genoa di sabato 9 gennaio. L'ANSA aggiunge che il timore è che lo stop sia più lungo.",
+   "Messias finora ha giocato tutte le 16 partite di Serie A della stagione, con tre gol, ed è uno dei giocatori a disposizione dell'allenatore Daniele De Rossi. Per il giocatore i guai muscolari non sono una novità: secondo l'ANSA, nelle prime due stagioni al Genoa ha saltato oltre il 50% delle gare per problemi di questo tipo.",
+   "Sulla gravità del problema circolano indiscrezioni non confermate. Secondo Calciomercato.com, che cita Gianlucadimarzio.com, gli esami strumentali avrebbero già evidenziato una lesione di media entità al polpaccio. Lo stop sarebbe di circa due mesi, con rientro tra fine febbraio e inizio marzo 2027. Anche Fantacalcio.it, che cita Il Secolo XIX, scrive di una lesione che sarebbe di media entità e di uno stop di circa due mesi. Il Genoa non ha diffuso una diagnosi ufficiale.",
+   "Il prossimo impegno del Genoa è sabato 2 gennaio a Cagliari."
+  ],
+  "testate": 6,
+  "fonti": [
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/serie-a-messias-ferma-problema-polpaccio-salta-cagliari-2308176",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Genoa, si ferma Messias per un problema al polpaccio. Salta Cagliari"
+   },
+   {
+    "url": "https://www.genoacfc.it",
+    "sito": "Genoa",
+    "titolo": "Genoa Cricket and Football Club - Official Website"
+   },
+   {
+    "url": "https://www.calciomercato.com/notizie/genoa-infortunio-messias-le-sue-condizioni-quando-torna-e-quante-partite-salta/blt4ce2e8d7aaddbdda",
+    "sito": "Calciomercato.com",
+    "titolo": "Genoa, infortunio Messias: le sue condizioni, quando torna e quante partite salta"
+   },
+   {
+    "url": "https://www.fantacalcio.it/news/calcio-italia/29_12_2026/genoa-problema-muscolare-per-messias-si-teme-un-lungo-stop-502597",
+    "sito": "Fantacalcio",
+    "titolo": "Genoa, problema muscolare per Messias: si teme un lungo stop"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-29-474",
   "sezione": "economia",
   "uscito": "2026-12-29T23:38",
