@@ -1,5 +1,173 @@
 [
  {
+  "id": "f-2026-12-30-134",
+  "sezione": "economia",
+  "uscito": "2026-12-30T11:10",
+  "titolo": "Opas Intesa su Mps, le adesioni salgono al 21,9% del totale",
+  "sommario": "Al 29 dicembre hanno aderito all'offerta di Intesa Sanpaolo su Monte dei Paschi circa 665 milioni di strumenti, il 21,9% di quelli oggetto di offerta. Il periodo di adesione si chiude il 22 gennaio 2027.",
+  "paragrafi": [
+   "Continuano le adesioni all'offerta pubblica di acquisto e scambio (Opas) lanciata da Intesa Sanpaolo su Monte dei Paschi di Siena (Mps). Si tratta di un'offerta in cui gli azionisti ricevono in cambio delle loro azioni una parte in azioni dell'acquirente e una parte in contanti. Al 29 dicembre le adesioni totali sono circa 665 milioni, pari al 21,9% degli strumenti oggetto di offerta, secondo i dati riportati da Teleborsa.",
+   "Il giorno prima, il 28 dicembre, il totale era di circa 661 milioni, pari al 21,8%. Le richieste presentate in giornata sono state circa 2,8 milioni il 28 dicembre e circa 4,2 milioni il 29 dicembre.",
+   "Il periodo di adesione è iniziato il 24 novembre 2026. Secondo quanto riportato da Teleborsa citando Borsa Italiana, le azioni ordinarie Mps comprate sul mercato il 21 e il 22 gennaio 2027 non possono essere portate in adesione.",
+   "Intesa Sanpaolo ha annunciato l'offerta l'8 giugno 2026. Per ogni azione Mps offre 1 euro in contanti più 16 azioni Intesa ogni 10 azioni Mps. Il valore implicito è di circa 10 euro per azione Mps, per un totale di 30,6 miliardi di euro.",
+   "L'offerta è condizionata al raggiungimento di almeno il 66,67% del capitale di Mps. Intesa Sanpaolo si riserva di ridurre questa soglia. L'offerta non è quindi ancora conclusa e al momento le adesioni sono a poco più di un terzo della soglia indicata."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-30-134-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 13,
+  "fonti": [
+   {
+    "url": "https://www.teleborsa.it/DettaglioNews/153_2026-12-29_TLB/OPAS-MPS-le-adesioni-salgono-al-218.html",
+    "sito": "teleborsa.it",
+    "titolo": "OPAS MPS, le adesioni salgono al 21,8%"
+   },
+   {
+    "url": "https://group.intesasanpaolo.com/it/newsroom/tutte-le-news/news/2026/intesa-sanpaolo-opas-monte-paschi-siena-mps",
+    "sito": "group.intesasanpaolo.com",
+    "titolo": "Intesa Sanpaolo: l’OPAS su MPS per creare un nuovo campione bancario europeo"
+   },
+   {
+    "url": "https://www.teleborsa.it/DettaglioNews/163_2026-12-28_TLB/OPAS-MPS-le-adesioni-salgono-al-217.html",
+    "sito": "teleborsa.it",
+    "titolo": "OPAS MPS, le adesioni salgono al 21,7%"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-30-059",
+  "sezione": "economia",
+  "uscito": "2026-12-30T11:10",
+  "titolo": "La Cina estende i sussidi per auto elettriche a chi non rottama",
+  "sommario": "Il sussidio, finora fino a 20.000 yuan per chi cambiava la vecchia auto con una elettrica, vale ora anche per i privati che non la rottamano.",
+  "paragrafi": [
+   "La Cina ha annunciato l'estensione dei sussidi per l'acquisto di auto elettriche e ibride plug-in, cioè con batteria ricaricabile alla presa. L'annuncio, riportato da Handelsblatt e South China Morning Post, è della Commissione nazionale per lo sviluppo e le riforme (NDRC) e del Ministero delle Finanze.",
+   "Finora il sussidio, fino a 20.000 yuan (la moneta cinese), era riservato a chi cambiava la vecchia auto con una nuova elettrica, cioè la rottamava. Con la novità l'aiuto vale anche per gli acquirenti privati che non rottamano: per chi compra un'auto elettrica o ibrida plug-in, la consegna del vecchio veicolo non è più una condizione per ottenerlo."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-30-059-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 4,
+  "fonti": [
+   {
+    "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
+    "sito": "scmp.com",
+    "titolo": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.handelsblatt.com/unternehmen/industrie/asien-china-will-mit-kaufpraemien-den-absatz-von-e-autos-ankurbeln/100280957.html",
+    "sito": "handelsblatt.com",
+    "titolo": "Asien: China will mit Kaufprämien den Absatz von E-Autos ankurbeln",
+    "lingua": "in tedesco"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-30-014",
+  "sezione": "calcio",
+  "uscito": "2026-12-30T11:10",
+  "titolo": "Varela: «Resto», ma secondo le voci Juventus e Napoli restano vicine",
+  "sommario": "Secondo Fabrizio Romano, la frase detta ai tifosi non cambia il quadro: Juventus e Napoli continuano a sentire gli agenti dell'attaccante, mentre l'Inter guarda all'estate.",
+  "paragrafi": [
+   "Gustavo Varela, attaccante del Monza, ha detto «Resto» ai tifosi uscendo dall'ultimo allenamento. Lo riferisce Fabrizio Romano sul suo canale YouTube, come riportato da Sosfanta. Secondo Romano, però, la frase non è una novità, perché una partenza a gennaio conviene economicamente a tutti.",
+   "Il giocatore, sempre per Romano, non sta premendo per andare via subito. Varela darebbe invece apertura a un'operazione per l'estate: secondo Romano, è per questo che le squadre interessate non hanno cambiato strategia.",
+   "L'Inter, riferisce Romano, continua a ragionare in vista dell'estate. Juventus e Napoli, invece, continuano a parlare con gli agenti del giocatore: la Juventus li ha incontrati di nuovo per capire se un'operazione a gennaio sia fattibile, mentre il Napoli li ha già incontrati più volte.",
+   "Romano aggiunge che dall'estero può succedere qualcosa da un momento all'altro."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-30-014-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 5,
+  "fonti": [
+   {
+    "url": "https://www.sosfanta.com/news/futuro-varela-inter-juve-napoli-calciomercato-fantacalcio/",
+    "sito": "SOS Fanta",
+    "titolo": "Inter, Juve o Napoli? Cosa risulta a Romano sul futuro di Varela"
+   }
+  ]
+ },
+ {
+  "id": "f-2026-12-28-152",
+  "sezione": "calcio",
+  "uscito": "2026-12-30T11:10",
+  "titolo": "Cagliari su Vitinha del Genoa, secondo Sky Sport ha già il sì",
+  "sommario": "Secondo Sky Sport il Cagliari è pronto ad acquistare Vitinha a titolo definitivo. Tra i giocatori in uscita, secondo Gianluca Di Marzio, ci sono Yerry Mina, M'Bala Nzola e Kevin Carlos.",
+  "paragrafi": [
+   "Il Cagliari è interessato a Vitinha, giocatore del Genoa. Secondo Sky Sport, il club sardo è pronto ad acquistarlo a titolo definitivo e ha già incassato il sì del giocatore. Sempre secondo Sky Sport, gli altri club interessati hanno proposto al Genoa solo dei prestiti.",
+   "Sul fronte delle uscite, Gianluca Di Marzio scrive che tra i giocatori che possono lasciare il Cagliari ci sono Yerry Mina, M'Bala Nzola e Kevin Carlos. Per quanto riguarda Mina, secondo TuttoMercatoWeb il giocatore è di fatto «tagliato» dal club, nonostante un contratto fino al 2028.",
+   "Mina ha una lesione al soleo della gamba sinistra, come ha comunicato il Cagliari nel report ufficiale di allenamento del 22 dicembre. Non sarà disponibile nemmeno dopo la pausa natalizia e i tempi di recupero restano da valutare.",
+   "Il suo agente, Simone Rondanini, ha detto a Fabrizio Romano che è legittimo che il club decida in base al proprio progetto sportivo, ma che «quello che non posso condividere sono le modalità». Rondanini ha ricordato le volte in cui Mina ha giocato senza essere al 100% su richiesta di allenatore e dirigenza, e spera che l'eventuale addio avvenga nel segno del rispetto.",
+   "Diverso il discorso per Yanis Massolin, arrivato in prestito dall'Inter. Secondo Di Marzio, continua a far parte del progetto del Cagliari: società, allenatore e giocatore vogliono proseguire insieme. Sul suo utilizzo ci sono riflessioni in corso tra l'allenatore Fabio Pisacane e il direttore sportivo Pietro Accardi.",
+   "Secondo Romano, invece, Massolin va verso il ritorno all'Inter e poi verso un nuovo prestito a gennaio. Sempre secondo Romano, il Cagliari è pronto alla risoluzione del prestito."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-152-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 13,
+  "fonti": [
+   {
+    "url": "https://www.sosfanta.com/news/vitinha-genoa-futuro-serie-a/",
+    "sito": "SOS Fanta",
+    "titolo": "FLASH - Vitinha pronto a lasciare il Genoa ma può restare al fanta! I dettagli"
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/calciomercato/cagliari-yanis-massolin-progetto-club-501273",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Cagliari, Massolin ancora nel progetto: la situazione"
+   },
+   {
+    "url": "https://tuttomercatoweb.com/serie-a/cagliari-lesione-soleo-yerry-mina-lavoro-personalizzato-kevin-carlos-2306420",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Cagliari, lesione al soleo per Yerry Mina. Lavoro personalizzato per Kevin Carlos"
+   },
+   {
+    "url": "https://cagliaricalcio.com/en/news/press-room-pietro-accardis-presentation/",
+    "sito": "Cagliari",
+    "titolo": "PRESS ROOM | Pietro Accardi's presentation",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/cagliari-mina-tagliato-agente-non-posso-condividere-modalita-dato-tutto-2308101",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Cagliari, Mina \"tagliato\". L'agente: \"Non posso condividere le modalità. Ha sempre dato tutto\""
+   },
+   {
+    "url": "https://www.sosfanta.com/news/flash-cagliari-mina-e-non-solo-tre-giocatori-in-vendita-e-fuori-dal-progetto-tecnico-novita-massolin/",
+    "sito": "SOS Fanta",
+    "titolo": "FLASH - Cagliari, Mina e non solo: tre giocatori in vendita e fuori dal progetto! Novità Massolin"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-30-212",
   "sezione": "tecnologia",
   "uscito": "2026-12-30T11:02",
