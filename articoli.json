@@ -1,5 +1,43 @@
 [
  {
+  "id": "f-2026-12-30-212",
+  "sezione": "tecnologia",
+  "uscito": "2026-12-30T11:02",
+  "titolo": "Alexandr Wang, capo AI di Meta, si scusa per frasi su umani",
+  "sommario": "Il responsabile dell'intelligenza artificiale di Meta ha chiesto scusa su X dopo che il New York Times ha pubblicato estratti di un audio registrato a un incontro privato. Wang dice che le frasi sono state prese fuori contesto.",
+  "paragrafi": [
+   "Alexandr Wang, responsabile dell'intelligenza artificiale (chief AI officer) di Meta, si è scusato martedì 29 dicembre 2026 per alcune frasi pronunciate a un incontro privato l'estate scorsa. Le scuse sono arrivate dopo che il New York Times ha pubblicato estratti dell'evento, registrato in un audio di 45 minuti.",
+   "Nella registrazione Wang dice \"Humans are so stupid\", cioè che gli umani sono molto stupidi, e usa un termine offensivo verso le persone con disabilità cognitive. Dice anche che l'intelligenza artificiale sarà sicuramente migliore degli umani nel costruire aziende.",
+   "Su X Wang ha scritto: «Mi scuso per il linguaggio usato a un evento privato l'estate scorsa. Era totalmente stupido e sbagliato, e la responsabilità è mia». In una dichiarazione riportata da Fox Business ha aggiunto che gli estratti sono stati presi fuori contesto. Ha poi spiegato di prendere sul serio i rischi associati all'intelligenza artificiale e di essere convinto che si possano ridurre, con il lavoro che il suo laboratorio svolge ogni giorno.",
+   "Sull'evento Meta non ha commentato direttamente e ha rimandato a un post di Greenoaks, che lo ha ospitato. Neil Mehta, di Greenoaks, ha intervistato Wang e ha dichiarato di averlo sfidato deliberatamente a essere provocatorio. Secondo Greenoaks, è deludente che una discussione riservata sia stata presentata come la visione reale di Wang."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-30-212-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 3,
+  "fonti": [
+   {
+    "url": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726",
+    "sito": "channelnewsasia.com",
+    "titolo": "Meta AI chief apologises for using dehumanising slur in ‘humans are so stupid’ rant",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+    "sito": "foxbusiness.com",
+    "titolo": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-30-237",
   "sezione": "economia",
   "uscito": "2026-12-30T10:33",
