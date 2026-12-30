@@ -132,14 +132,14 @@
    "Il Sole 24 Ore scrive che non ci sono prove di un malware pensato per rubare dati. Per il quotidiano, però, si tratta di un componente di raccolta dati dichiarato in modo inadeguato. I ricercatori, aggiunge, non hanno trovato prove di registrazione dei tasti premuti."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-370.jpg",
-   "tipo": "foto",
-   "didascalia": "Schermata dell'app Claude per computer di Anthropic, 2025",
-   "inquadratura": "alto",
-   "autore": "Прикли (ritagliata)",
-   "licenza": "CC0",
-   "url_licenza": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Claude_ru_wiki.png"
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-370-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   },
   "testate": 4,
   "fonti": [
@@ -172,14 +172,14 @@
    "Heidy Khlaaf, chief scientist dell'AI Now Institute, ha spiegato che è difficile valutare il rischio perché Google non ha chiarito cosa sia stato preso. «Copie del codice» possono voler dire i pesi, oppure il codice per addestrare e rifinire i modelli. In quel caso l'attaccante avrebbe accesso alla proprietà intellettuale di Google su come costruisce i modelli di frontiera."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-369.png",
-   "tipo": "foto",
-   "didascalia": "Interfaccia di Gemini, il chatbot di Google, in una schermata del 2025",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-369-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "Google",
-   "licenza": "Public domain",
+   "autore": null,
+   "licenza": "",
    "url_licenza": null,
-   "pagina": "https://commons.wikimedia.org/wiki/File:Google_Gemini_Screenshot_(2026).png"
+   "pagina": null
   },
   "testate": 7,
   "fonti": [
@@ -481,14 +481,14 @@
    "Lo stesso giorno Bucci ha annunciato che l'inaugurazione del sestuplicamento del nodo ferroviario di Genova, cioè la sua moltiplicazione per sei, si terrà entro il 30 gennaio. La certificazione finale è attesa tra il 14 e il 15 gennaio. In una lettera ufficiale del 23 dicembre Rfi ha scritto di aver completato la richiesta di Autorizzazione alla Messa in Servizio. L'istruttoria è in corso e le condizioni per il rilascio potrebbero maturare entro metà gennaio 2027."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-214-ai.jpg",
-   "tipo": "illustrazione",
-   "didascalia": "Illustrazione AI",
-   "inquadratura": "centro",
-   "autore": null,
-   "licenza": "",
-   "url_licenza": null,
-   "pagina": null
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-214.jpg",
+   "tipo": "foto",
+   "didascalia": "Marco Bucci, presidente della Regione Liguria, a Sanremo nel 2026",
+   "inquadratura": "alto",
+   "autore": "Ferdinando Traversa",
+   "licenza": "CC BY-SA 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Marco_Bucci_a_Sanremo_2026.jpg"
   },
   "testate": 6,
   "fonti": [
@@ -542,12 +542,12 @@
   "immagine": {
    "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-257.jpg",
    "tipo": "foto",
-   "didascalia": "Fiamma di un fornello a gas, foto del 2024",
-   "inquadratura": "centro",
-   "autore": "BogTar201213",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Flame_from_a_gas_stove_burner_2.jpg"
+   "didascalia": "Donald Trump nello Studio Ovale della Casa Bianca, nel 2026",
+   "inquadratura": "alto",
+   "autore": "Daniel Torok (ritagliata)",
+   "licenza": "Public domain",
+   "url_licenza": null,
+   "pagina": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery_Portrait_of_President_Donald_J_Trump_2026_(HR).jpg"
   },
   "testate": 13,
   "fonti": [
@@ -916,14 +916,14 @@
    "Indiscrezione non confermata: secondo Quotidiano.net, che cita la stampa, tra gli obiettivi di Washington ci sarebbe quello di spingere Cuba ad aprire a privatizzazioni di porti, energia, miniere e immobiliare."
   ],
   "immagine": {
-   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-094.jpg",
-   "tipo": "foto",
-   "didascalia": "Boeing 787 di Neos a Milano Malpensa nel 2024",
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-28-094-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
    "inquadratura": "centro",
-   "autore": "Bahnfrend",
-   "licenza": "CC BY-SA 4.0",
-   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
-   "pagina": "https://commons.wikimedia.org/wiki/File:Neos_Boeing_787_EI-NEW_Milan_Malpensa_2024_(01).jpg"
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
   },
   "testate": 23,
   "fonti": [
