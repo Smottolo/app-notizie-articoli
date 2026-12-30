@@ -1,5 +1,55 @@
 [
  {
+  "id": "f-2026-12-29-476",
+  "sezione": "calcio",
+  "uscito": "2026-12-30T11:18",
+  "titolo": "Fiorentina, Alessandro Antonello nuovo amministratore delegato dal 4 gennaio",
+  "sommario": "Il club ha annunciato con un comunicato la nomina di Antonello, ex Inter e Marsiglia. Il direttore generale Ferrari e il direttore sportivo Paratici riporteranno direttamente a lui.",
+  "paragrafi": [
+   "La Fiorentina ha nominato Alessandro Antonello amministratore delegato (Chief Executive Officer). Lo ha annunciato il club il 29 dicembre con un comunicato ufficiale. L'incarico parte il 4 gennaio 2027: Antonello sarà responsabile della gestione del club e riferirà al presidente Giuseppe B. Commisso.",
+   "Cambia anche l'organizzazione interna. Il direttore generale Alessandro Ferrari e il direttore sportivo Fabio Paratici, in carica dal 4 febbraio 2026, riporteranno direttamente ad Antonello. Commisso ha ringraziato Mark E. Stephan per il lavoro svolto come amministratore delegato. Stephan e Ferrari restano nel Consiglio di Amministrazione.",
+   "Antonello è nato a Tradate nel 1965 ed è laureato in Economia all'Università di Bergamo. Ha lavorato in Deloitte & Touche e in Puma Italia, dove è stato CFO e General Manager. Nel 2015 è entrato all'Inter come Chief Financial Officer, poi è stato Chief Operating Officer, CEO dal 2017 e CEO Corporate dal 2018 al febbraio 2025. In quegli anni il club ha vinto sette trofei, tra cui due scudetti. È stato anche consigliere della Lega Serie A e membro del board dell'European Club Association. Da luglio 2025 ad agosto 2026 è stato direttore generale dell'Olympique de Marseille.",
+   "Commisso ha dichiarato: «Arriva in una fase difficile, in cui i nostri tifosi hanno ragione a essere delusi». Il presidente vuole riportare la Fiorentina dove merita e tornare, nel medio periodo, a essere un club sostenibile e ambizioso. Antonello ha detto: «Firenze non ha bisogno di promesse, ha bisogno di vedere la Fiorentina lottare con passione e determinazione». Il suo lavoro quotidiano, ha spiegato, sarà accanto a squadra, staff e persone del club.",
+   "Sul significato della nomina c'è un commento di TuttoMercatoWeb. Secondo il sito, Commisso avrebbe capito che serviva una scossa, perché il rischio retrocessione è reale, e prima del mercato invernale andava rimessa a posto una società che stava sbandando. Il commento definisce Antonello «un uomo di calcio e di conti» e sostiene che con un capo vero Paratici potrebbe tornare a fare la differenza nel suo ruolo.",
+   "Commisso e Antonello incontreranno la stampa lunedì 4 gennaio 2027 alle 9 al Rocco B. Commisso Viola Park."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2026-12-29-476-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 5,
+  "fonti": [
+   {
+    "url": "https://www.acffiorentina.com/news/acf-fiorentina,-alessandro-antonello-e-il-nuovo-ceo",
+    "sito": "Fiorentina",
+    "titolo": "ACF Fiorentina, Alessandro Antonello è il nuovo CEO"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/calcio-numeri-salvare-fiorentina-2308144",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Bravo Commisso: Antonello è la scelta giusta per una Fiorentina che deve salvarsi"
+   },
+   {
+    "url": "https://www.acffiorentina.com/en/news/conferenza-stampa-del-dg-ferrari-e-del-ds-paratici-180626",
+    "sito": "Fiorentina",
+    "titolo": "Ferrari and Paratici hold press conference",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.acffiorentina.com/en/news/benvenuto-fabio-paratici",
+    "sito": "Fiorentina",
+    "titolo": "Welcome, Fabio Paratici",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-30-134",
   "sezione": "economia",
   "uscito": "2026-12-30T11:10",
