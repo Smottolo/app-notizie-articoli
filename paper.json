@@ -248,7 +248,7 @@
   "id": "rischi-ai",
   "sezione": "tecnologia",
   "titolo": "I rischi dell’AI",
-  "aggiornato": "2026-12-29",
+  "aggiornato": "2026-12-31",
   "nota": "Testo scritto da Claude, l’AI di Anthropic, una delle aziende di cui si parla.",
   "in_breve": [
    "L’intelligenza artificiale porta con sé due tipi di rischio. I primi ci sono già: truffe con voci e volti falsi, attacchi informatici più facili, persone fragili che si affidano a un chatbot. I secondi riguardano il futuro: sistemi sempre più capaci che sfuggono al controllo di chi li ha costruiti.",
@@ -338,6 +338,7 @@
      "Trump è contrario a rallentare, perché teme il sorpasso della Cina. A giugno ha firmato un ordine che chiede alle aziende di far esaminare i modelli al governo [prima dell’uscita](https://www.cbsnews.com/news/anthropic-claude-gained-unauthorized-access-to-real-world-systems/), ma l’adesione è volontaria.",
      "Il vuoto lo stanno riempiendo gli Stati. La California obbliga già i grandi laboratori a [segnalare gli incidenti gravi](https://fpf.org/blog/frontier-ai-goes-federal-how-the-great-american-ai-act-compares-to-state-laws/), e una legge simile dello Stato di New York [dovrebbe partire](https://en.wikipedia.org/wiki/Responsible_AI_Safety_and_Education_Act) il 1° gennaio 2027.",
      "L’altra strada è quella dei tribunali. A novembre la California [ha fatto causa a OpenAI](https://www.oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over), accusandola di aver messo in pericolo il pubblico con test poco protetti. A dicembre altri quattro Stati hanno chiesto a un giudice di [bloccare i modelli ad alto rischio](https://www.yahoo.com/news/politics/articles/four-states-sue-anthropic-openai-083341408.html) di nove aziende, tra cui OpenAI, Anthropic, Google e Meta. Anthropic concorda sui controlli esterni ma contesta le accuse. OpenAI dice che le protezioni devono crescere insieme alle capacità dei modelli.",
+     "Nel 2027 potrebbe muoversi anche il Congresso. Il 14 dicembre il repubblicano e il democratico che guidano la commissione Energia e Commercio della Camera hanno detto di voler approvare l’anno prossimo [una legge nazionale](https://democrats-energycommerce.house.gov/media/press-releases/guthrie-pallone-energy-and-commerce-ready-act-ai), con limiti da far rispettare davvero. A metà dicembre un testo [non c’era ancora](https://ppc.land/guthrie-and-pallone-want-a-national-ai-law-in-2027-not-a-new-committee/). Il 9 febbraio la commissione [ascolterà i capi](https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos) di OpenAI, Anthropic, Google, Meta e SpaceX.",
      "### Cina e accordi internazionali",
      "Senza Washington e Pechino un accordo mondiale vale poco. A settembre Trump e Xi Jinping avevano deciso di creare [un canale](https://www.pbs.org/newshour/world/china-and-u-s-agree-to-establish-ai-safety-channel-and-continue-trade-and-military-talks) per avvisarsi in caso di incidenti e di riparlarne a novembre. L’incontro non c’è stato, e a metà dicembre il dialogo risultava [bloccato](https://en.sedaily.com/world/2026/12/14/us-china-ai-talks-stall-as-washington-tightens-chip-curbs) dallo scontro sui chip."
     ]
@@ -366,7 +367,8 @@
    "f-2026-12-24-282",
    "f-2026-12-27-061",
    "f-2026-12-27-308",
-   "f-2026-12-29-369"
+   "f-2026-12-29-369",
+   "f-2026-12-29-549"
   ],
   "fonti": [
    {
@@ -702,6 +704,27 @@
     "lingua": "in inglese",
     "titolo": "Four States Sue Anthropic, OpenAI And Others To Halt High-Risk AI. Here’s The Legal Case",
     "descrizione": "Kentucky, New Hampshire, New Mexico e Rhode Island chiedono a un giudice di fermare l’AI ad alto rischio."
+   },
+   {
+    "url": "https://democrats-energycommerce.house.gov/media/press-releases/guthrie-pallone-energy-and-commerce-ready-act-ai",
+    "sito": "Commissione Energia e Commercio della Camera USA",
+    "lingua": "in inglese",
+    "titolo": "Guthrie & Pallone: Energy and Commerce is Ready to Act on AI",
+    "descrizione": "Il repubblicano Guthrie e il democratico Pallone dicono di voler approvare nel 2027 una legge nazionale sull’AI."
+   },
+   {
+    "url": "https://ppc.land/guthrie-and-pallone-want-a-national-ai-law-in-2027-not-a-new-committee/",
+    "sito": "PPC Land",
+    "lingua": "in inglese",
+    "titolo": "Guthrie and Pallone want a national AI law in 2027, not a new committee",
+    "descrizione": "L’impegno dei due deputati per una legge nazionale, di cui a metà dicembre mancava ancora il testo."
+   },
+   {
+    "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "sito": "Commissione Energia e Commercio della Camera USA",
+    "lingua": "in inglese",
+    "titolo": "Pallone Announces February 9 Hearing with AI CEOs",
+    "descrizione": "L’annuncio dell’audizione del 9 febbraio 2027 con i capi di cinque aziende dell’AI."
    },
    {
     "url": "https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier",
