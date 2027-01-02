@@ -1,5 +1,186 @@
 [
  {
+  "id": "f-2027-01-02-206",
+  "sezione": "economia",
+  "uscito": "2027-01-02T11:58",
+  "titolo": "Pedaggi autostradali, dal 1° gennaio aumento generale del 2,1%",
+  "sommario": "L'adeguamento deciso dal Mit è in vigore dal 1° gennaio. Cinque concessioni non aumentano, mentre Pedemontana lombarda, Tangenziale esterna di Milano e Sat salgono di più.",
+  "paragrafi": [
+   "Dal 1° gennaio 2027 i pedaggi autostradali aumentano in generale del 2,1%. L'adeguamento è stato stabilito dal Ministero delle Infrastrutture e dei Trasporti (Mit) d'intesa con il Ministero dell'Economia e delle Finanze. Il Mit lo definisce «contenuto» e in linea con l'inflazione programmata per il 2027. Nel 2026 l'aumento medio era stato dell'1,5%, secondo Il Fatto Quotidiano e Tgcom24.",
+   "Il 2,1% non vale per ogni tratta. L'aumento riguarda le concessionarie con contratto in vigore e Piani economico-finanziari in corso di aggiornamento. Restano invece senza rincari Autostrade Alto Adriatico, Concessioni Autostradali Venete (Cav), Concessioni del Tirreno (tronchi A10 e A12), Ivrea Torino Piacenza (tronchi A5 e A21) e Strada dei Parchi.",
+   "Altrove i rincari sono più alti. La Tangenziale esterna di Milano sale del 12,96% e la Pedemontana lombarda del 6,62%. Secondo il Mit, questi adeguamenti derivano dal sistema tariffario dell'Autorità di regolazione dei trasporti e riguardano le concessioni di Concessioni Autostradali Lombarde. La Sat (Autostrada Tirrenica) aumenta del 7,10% e si paga per intero anche la tratta Tarquinia-Civitavecchia, lunga 14,6 km. Sulla Salerno-Pompei-Napoli il rincaro è del 2,361%.",
+   "Le associazioni dei consumatori criticano gli aumenti. Il Codacons sottolinea che arrivano dopo un anno di rincari pesanti per gli automobilisti, a causa della guerra in Medio Oriente e di benzina e gasolio molto cari. Il presidente nazionale di Assoutenti, Gabriele Melluso, sostiene che gli aumenti si giustificano solo con servizi migliori. Propone un tavolo permanente tra Aiscat, l'associazione delle società concessionarie, i concessionari e le associazioni dei consumatori."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2027-01-02-206.jpg",
+   "tipo": "foto",
+   "didascalia": "Il casello di Rovigo sulla A13 nel 2022: la barriera dove si paga il pedaggio",
+   "inquadratura": "centro",
+   "autore": "Threecharlie",
+   "licenza": "CC BY-SA 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Autostrada_A13,_casello_Rovigo_01.jpg"
+  },
+  "testate": 11,
+  "fonti": [
+   {
+    "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21_9cbe91ec-c8dc-499f-98b5-f5a1a53e3003.html",
+    "sito": "ANSA",
+    "titolo": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%"
+   },
+   {
+    "url": "https://www.adnkronos.com/economia/autostrade-aumento-pedaggi-scatta-oggi-ultime-notizie_5W8KsUeAldvClfGWAo97JK",
+    "sito": "Adnkronos",
+    "titolo": "Autostrade, scatta aumento pedaggi: da oggi +2,1%"
+   },
+   {
+    "url": "https://www.tgcom24.mediaset.it/economia/rincari-gennaio-autostrade-pedaggio_120762743-202702k.shtml",
+    "sito": "tgcom24.mediaset.it",
+    "titolo": "Rincari di gennaio, per le autostrade aumento dei pedaggi del 2,1%"
+   }
+  ]
+ },
+ {
+  "id": "f-2027-01-02-134",
+  "sezione": "tecnologia",
+  "uscito": "2027-01-02T11:58",
+  "titolo": "Il CES 2027 apre il 6 gennaio a Las Vegas",
+  "sommario": "La fiera dell'elettronica di consumo si tiene dal 6 al 9 gennaio. Finora non è stato presentato nulla: ci sono programmi e anticipazioni, da LG Onspire per le auto ai robot domestici.",
+  "paragrafi": [
+   "Il CES 2027, la grande fiera dell'elettronica di consumo, si tiene a Las Vegas dal 6 al 9 gennaio. Per ora non è stato presentato niente: prodotti, prezzi e date di uscita non sono stati annunciati, e quello che si sa viene dai programmi e dalle anticipazioni. Secondo The Verge, la fiera apre mercoledì 6, dopo un primo evento lunedì sera e le conferenze stampa di martedì.",
+   "Il calendario della CTA, l'associazione che organizza il CES, indica gli interventi principali. Martedì 5 alle 18:30 c'è il keynote di Waymo, con la co-CEO Tekedra Mawakana. Mercoledì 6 alle 10:40 Cristiano Amon, CEO di Qualcomm, parla al Fontainebleau in dialogo con Ed Ludlow di Bloomberg. Alle 17:00 Yuanqing Yang, CEO di Lenovo, tiene il suo keynote allo Sphere; serve un biglietto separato.",
+   "Il Sole 24 Ore legge questa edizione come una prova del prezzo dell'intelligenza artificiale (AI). Secondo il quotidiano, i data center assorbono una quota crescente della produzione di memorie e lasciano meno margine a chi fa elettronica di consumo. Il giornale riporta una stima di IDC, società di analisi del mercato: nel 2027 le consegne mondiali di pc potrebbero calare dell'11,2%, a 227 milioni di unità, e quelle di smartphone del 12,6%, sotto il miliardo.",
+   "Per le auto, il 31 dicembre LG ha annunciato da Seul LG Onspire. È un marchio che riunisce AI, hardware e software per aiutare i costruttori a sviluppare veicoli progettati attorno all'AI, le cosiddette soluzioni \"AI Native Mobility\". Ha cinque aree: monitoraggio del conducente, calcolo ad alte prestazioni, connettività, display e un \"master agent\" che coordina più agenti AI. LG lavora con NVIDIA, con Qualcomm su un unico chip per infotainment e guida assistita, e con Google su agenti AI in auto con la tecnologia App Function di Gemini. Le dimostrazioni al CES sono riservate ai clienti automotive invitati e il comunicato non indica prezzi né date di uscita.",
+   "Sui robot, Il Sole 24 Ore osserva che un umanoide fa notizia se piega una maglietta, ma un robot domestico si vende solo se finisce il lavoro ogni giorno. Per il quotidiano il vero banco di prova saranno il prezzo e la data di vendita.",
+   "Tra le indiscrezioni, The Verge scrive che Samsung debutterebbe con il suo primo umanoide per la casa. È una voce non confermata."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2027-01-02-134.jpg",
+   "tipo": "foto",
+   "didascalia": "La fiera CES del 1982 a Chicago, con stand di elettronica di consumo",
+   "inquadratura": "centro",
+   "autore": "Alan Light",
+   "licenza": "CC BY 2.0",
+   "url_licenza": "https://creativecommons.org/licenses/by/2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:1982_Consumer_Electronics_Show_Chicago_(4507228591).jpg"
+  },
+  "testate": 3,
+  "fonti": [
+   {
+    "url": "https://www.ces.tech/keynote",
+    "sito": "ces.tech",
+    "titolo": "Keynotes",
+    "lingua": "in inglese"
+   },
+   {
+    "url": "https://www.lg.com/global/newsroom/news/vehicle-solutions/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle/",
+    "sito": "lg.com"
+   },
+   {
+    "url": "https://www.ilsole24ore.com/art/dai-chip-robot-consumer-electronic-show-si-misura-prezzo-dell-intelligenza-artificiale-AJ7OQf0C",
+    "sito": "Il Sole 24 Ore",
+    "titolo": "Dai chip ai robot, al Consumer Electronic show si misura il prezzo dell’intelligenza artificiale"
+   },
+   {
+    "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+    "sito": "The Verge",
+    "titolo": "What to expect at CES 2027",
+    "lingua": "in inglese"
+   }
+  ]
+ },
+ {
+  "id": "f-2027-01-02-009",
+  "sezione": "calcio",
+  "uscito": "2027-01-02T11:58",
+  "titolo": "Milan, dopo Endrick la Gazzetta indica Palma, Ganiou e Diallo",
+  "sommario": "Dopo la frattura al piede di Endrick, secondo la Gazzetta dello Sport il Milan guarda a due difensori, Palma e Ganiou, e all'attaccante Amad Diallo. Il Real Madrid ha comunicato che Endrick sarà operato nei prossimi giorni.",
+  "paragrafi": [
+   "Il Milan deve rivedere i piani di mercato dopo l'infortunio di Endrick. Secondo la Gazzetta dello Sport, la frattura al primo metatarso del piede sinistro, subita in allenamento mercoledì 30 dicembre, ha tolto il brasiliano dal mercato di gennaio del club. Sempre secondo la Gazzetta, il Milan vuole ora rinforzare difesa e attacco.",
+   "Il Real Madrid ha comunicato il 31 dicembre che Endrick sarà operato nei prossimi giorni. Il comunicato non indica i tempi di recupero.",
+   "Il Milan seguiva il giocatore da tempo. Il 17 dicembre Endrick, dopo Real Ávila-Real Madrid 3-1 di Coppa del Re, aveva detto: \"Voglio andare via\". Secondo la Gazzetta, per lui sarebbero stati bonificati al Real Madrid 60-70 milioni più bonus.",
+   "La difesa è la priorità, scrive la Gazzetta, dopo il grave infortunio di Gila e con Gabbia di ritorno solo a fine gennaio. I primi nomi sarebbero Matteo Palma, 18 anni, dell'Udinese, in leggero vantaggio, e Ismaelo Ganiou, 21 anni, del Lens. I due club li valuterebbero circa 50 milioni ciascuno.",
+   "In attacco, sempre secondo la Gazzetta, il Milan non cerca un centravanti puro perché ha fiducia in Gonçalo Ramos. Il nome è Amad Diallo, del Manchester United, che può giocare da trequartista di destra o da esterno a destra. Lo United chiederebbe inizialmente 60 milioni di sterline (circa 70 milioni di euro), troppi per il Milan, e dovrebbe abbassare la richiesta.",
+   "Secondo Gianluca Di Marzio, da quando Amorim è arrivato allo United, a novembre 2024, Diallo ha fatto 10 gol e 11 assist in 43 presenze."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2027-01-02-009-ai.jpg",
+   "tipo": "illustrazione",
+   "didascalia": "Illustrazione AI",
+   "inquadratura": "centro",
+   "autore": null,
+   "licenza": "",
+   "url_licenza": null,
+   "pagina": null
+  },
+  "testate": 10,
+  "fonti": [
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Milan/02-01-2027/milan-palma-ganiou-diallo-nomi-mercato.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "I primi obiettivi del Milan post-Endrick? Palma e Ganiou per la difesa, Diallo in attacco"
+   },
+   {
+    "url": "https://www.eldebate.com/deportes/futbol/20261231/endrick-sufre-fractura-base-primer-metatarso-pie-izquierdo-estara-entre-3-5-meses-baja_497083.html",
+    "sito": "eldebate.com",
+    "titolo": "Endrick sufre una fractura en la base del primer metatarso del pie izquierdo y estará entre 3 y 5 meses de baja",
+    "lingua": "in spagnolo"
+   },
+   {
+    "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/18-153373896/endrick_esce_allo_scoperto_voglio_lasciare_il_real_madrid_cosa_succede_con_il_milan",
+    "sito": "tuttosport.com",
+    "titolo": "Endrick esce allo scoperto! \"Voglio lasciare il Real Madrid\", cosa succede con il Milan"
+   },
+   {
+    "url": "https://www.gianlucadimarzio.com/news-calcio/milan-diallo-manchester-united-amorim-news-501395",
+    "sito": "Gianluca Di Marzio",
+    "titolo": "Milan, Diallo e il fattore Amorim: con il portoghese la sua miglior versione"
+   }
+  ]
+ },
+ {
+  "id": "f-2027-01-02-001",
+  "sezione": "calcio",
+  "uscito": "2027-01-02T11:58",
+  "titolo": "Serie A riparte con la 17ª giornata: la Lazio capolista a Firenze",
+  "sommario": "Il campionato torna in campo sabato 2 e domenica 3 gennaio 2027. La Lazio, prima in classifica, affronta la Fiorentina alle 15, mentre l'Inter ospita il Sassuolo domenica.",
+  "paragrafi": [
+   "La Serie A riprende dopo le feste con la 17ª giornata, che si gioca tra sabato 2 e domenica 3 gennaio 2027. La capolista Lazio apre il turno sabato alle 15 a Firenze contro la Fiorentina.",
+   "Sabato alle 18 è in programma Roma-Frosinone. Domenica 3 gennaio l'Inter ospita il Sassuolo alle 12.30, mentre alle 15 il Como riceve il Lecce. Gli orari sono quelli indicati da Sky Sport, con la Gazzetta dello Sport che conferma i giorni.",
+   "L'ultima classifica disponibile nella bozza è quella del 20 dicembre, quindi non tiene conto delle partite giocate dopo. Allora la Lazio aveva 42 punti, cinque in più dell'Inter, seconda a 37. Il Milan era terzo con 35 punti, mentre Roma e Como erano a 33. Le prime cinque squadre avevano giocato 16 partite.",
+   "Secondo la Gazzetta, per la Lazio la Fiorentina, a caccia di punti salvezza, può essere l'insidia più grande del trittico con Inter e Como. Il quotidiano scrive anche che l'Inter non può permettersi passi falsi contro il Sassuolo. Sempre secondo la Gazzetta, il Milan è forse l'inseguitore che può recuperare più punti.",
+   "La Gazzetta dello Sport scrive inoltre che entro le ultime partite della 19ª giornata, il 10 e 11 gennaio, si conoscerà la campione d'inverno."
+  ],
+  "immagine": {
+   "url": "https://raw.githubusercontent.com/Smottolo/app-notizie-articoli/main/immagini/f-2027-01-02-001.jpg",
+   "tipo": "foto",
+   "didascalia": "La Lazio in campo contro il Cagliari in Serie A, 3 novembre 2025",
+   "inquadratura": "centro",
+   "autore": "Fra Casa",
+   "licenza": "CC BY 4.0",
+   "url_licenza": "https://creativecommons.org/licenses/by/4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lazio_Cagliari_Serie_A_3_Nov_2025_2.jpg"
+  },
+  "testate": 6,
+  "fonti": [
+   {
+    "url": "https://sport.sky.it/calcio/serie-a/2026/12/31/serie-a-giornata-17-presentazione-partite",
+    "sito": "Sky Sport",
+    "titolo": "La presentazione della 17^ giornata di Serie A"
+   },
+   {
+    "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/02-01-2027/lazio-per-la-fuga-inter-senza-scelta-in-9-giorni-si-decide-lo-scudetto.shtml",
+    "sito": "La Gazzetta dello Sport",
+    "titolo": "La Lazio cerca la fuga, Inter senza scelta e il Milan... In 9 giorni si decide mezzo scudetto"
+   },
+   {
+    "url": "https://www.tuttomercatoweb.com/serie-a/monza-torino-guidano-destra-venezia-laggiu-classifica-serie-2305730",
+    "sito": "TuttoMercatoWeb",
+    "titolo": "Monza e Torino guidano la parte destra, Venezia ancora laggiù: la classifica di Serie A"
+   }
+  ]
+ },
+ {
   "id": "f-2026-12-29-476",
   "sezione": "calcio",
   "uscito": "2026-12-30T11:18",
